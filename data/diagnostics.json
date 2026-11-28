@@ -1,35 +1,48 @@
 {
- "generated_at": "2026-11-28T07:53:18.938957+00:00",
+ "generated_at": "2026-11-28T20:08:41.384635+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
    "name": "EUR-Lex — Diario Oficial de la UE",
    "country": "EU",
    "section_url": null,
-   "method": "sparql_sin_respuesta",
+   "method": "sparql",
    "sparql": [
     {
      "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
+     "http": 200,
+     "seconds": 64.6,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.3
+       "seconds": 90.5
       }
      ],
-     "query": "por_titulo"
+     "query": "por_titulo",
+     "rows": 24,
+     "skipped_sample": [
+      "C/2026/05648 | New national side of euro coins intended for circulation",
+      "C/2026/05635 | New national side of euro coins intended for circulation",
+      "C/2026/05652 | New national side of euro coins intended for circulation",
+      "C/2026/05645 | New national side of euro coins intended for circulation",
+      "C/2026/05644 | New national side of euro coins intended for circulation",
+      "C/2026/05663 | New national side of euro coins intended for circulation",
+      "C/2026/05660 | New national side of euro coins intended for circulation",
+      "C/2026/05642 | New national side of euro coins intended for circulation"
+     ],
+     "relevant": 0,
+     "skipped_not_notice": 24
     },
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
+     "seconds": 90.6,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.4
+       "seconds": 90.1
       }
      ],
      "query": "por_celex"
@@ -127,9 +140,13 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-11-27",
+     "newest": "2026-11-28",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Boris Vujčić: Interview with Kurier",
+       "ok": false
+      },
       {
        "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
        "ok": false
@@ -185,10 +202,6 @@
       {
        "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
        "ok": false
-      },
-      {
-       "title": "Isabel Schnabel: Made in Europe",
-       "ok": false
       }
      ]
     }
@@ -212,223 +225,40 @@
     },
     {
      "url": "https://www.muenzeoesterreich.at/feed",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "text/html",
      "entries": 0
     },
     {
      "url": "https://www.muenzeoesterreich.at/feed.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "text/html",
      "entries": 0
     },
     {
      "url": "https://www.muenzeoesterreich.at/rss",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "text/html",
      "entries": 0
     },
     {
      "url": "https://www.muenzeoesterreich.at/atom.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "text/html",
      "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 237,
-    "accepted": 2,
+    "anchors": 0,
+    "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [
-     "€ 3.420,85",
-     "€ 1.776,85",
-     "€ 1.565,42"
-    ],
-    "coin_links": [
-     {
-      "t": "Ansparkassetten 18 Stück Philharmoniker-Münzen",
-      "u": "https://www.muenzeoesterreich.at/wiener-philharmoniker/kassetten-und-etuis/ansparkassetten-18-stueck-philharmoniker-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Holzetuis für Anlagemünzen",
-      "u": "https://www.muenzeoesterreich.at/wiener-philharmoniker/kassetten-und-etuis/holzetuis-fuer-anlagemuenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Anlagemünzen",
-      "u": "https://www.muenzeoesterreich.at/anlegen/anlagemuenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Goldmünzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/sammlermuenzen/goldmuenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Silbermünzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/sammlermuenzen/silbermuenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Kupfermünzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/sammlermuenzen/kupfermuenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Silber-Niob-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/sammlermuenzen/silber-niob-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "2-Euro-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/2-euro-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "3-Euro-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/3-euro-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "5-Euro-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/5-euro-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "10-Euro-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/10-euro-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "20-Euro-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/20-euro-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "50-Euro-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/50-euro-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "100-Euro-Münzen",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/100-euro-muenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro-Münzensätze",
-      "u": "https://www.muenzeoesterreich.at/sammeln/euro-muenzen/euro-muenzensaetze",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Für unter 50 Euro",
-      "u": "https://www.muenzeoesterreich.at/schenken/geschenkideen/fuer-unter-50-euro",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Für unter 100 Euro",
-      "u": "https://www.muenzeoesterreich.at/schenken/geschenkideen/fuer-unter-100-euro",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Für unter 200 Euro",
-      "u": "https://www.muenzeoesterreich.at/schenken/geschenkideen/fuer-unter-200-euro",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Für unter 500 Euro",
-      "u": "https://www.muenzeoesterreich.at/schenken/geschenkideen/fuer-unter-500-euro",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Für über 500 Euro",
-      "u": "https://www.muenzeoesterreich.at/schenken/geschenkideen/fuer-ueber-500-euro",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Münzen für Unternehmen",
-      "u": "https://www.muenzeoesterreich.at/infothek/fuer-unternehmen/muenzen-fuer-unternehmen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Falschmünzen",
-      "u": "https://www.muenzeoesterreich.at/kundenservice/faqs/falschmuenzen",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Jetzt kostenlos MünzeClub Mitglied werden!",
-      "u": "https://www.muenzeoesterreich.at/muenzeclub",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "€ 3.420,85",
-      "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
-      "ok": false
-     },
-     {
-      "t": "€ 1.776,85",
-      "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
-      "ok": false
-     },
-     {
-      "t": "€ 1.565,42",
-      "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
-      "ok": false
-     },
-     {
-      "t": "20-Euro-Silbermünze Schütze PP",
-      "u": "https://www.muenzeoesterreich.at/produkte/20-euro-silbermuenze-schuetze-pp",
-      "ok": true,
-      "via": "attr"
-     },
-     {
-      "t": "100-Euro-Goldmünze Symbole des Göttlichen PP",
-      "u": "https://www.muenzeoesterreich.at/produkte/100-euro-goldmuenze-symbole-des-goettlichen-pp",
-      "ok": true,
-      "via": "attr"
-     }
-    ],
-    "http": 200,
-    "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 158899,
-    "skipped_menu": 208,
-    "skipped_menu_sample": [
-     "Ansparkassetten 18 Stück Philharmoniker-Münzen",
-     "Holzetuis für Anlagemünzen",
-     "Anlagemünzen",
-     "Goldmünzen",
-     "Silbermünzen",
-     "Kupfermünzen",
-     "Silber-Niob-Münzen",
-     "2-Euro-Münzen"
-    ]
+    "rejected_sample": [],
+    "coin_links": [],
+    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.muenzeoesterreich.at/"
    },
    "method": "scraping",
-   "relevant": 2
+   "relevant": 0
   },
   "belgium_federal_news": {
    "name": "Gobierno federal belga — news.belgium.be",
@@ -705,7 +535,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286000,
+    "html_chars": 286006,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1361,7 +1191,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 179843,
+    "html_chars": 179845,
     "coin_filter": "news",
     "skipped_menu": 91,
     "skipped_menu_sample": [
@@ -1608,7 +1438,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 323742,
+    "html_chars": 322319,
     "skipped_menu": 22,
     "skipped_menu_sample": [
      "Foreign coins"
@@ -1823,7 +1653,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 468855,
+    "html_chars": 467991,
     "child_links": {
      "count": 309,
      "no_text": 60,
@@ -3607,7 +3437,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 140877,
+    "html_chars": 140878,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -4211,7 +4041,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 239589,
+    "html_chars": 239588,
     "skipped_menu": 505,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4343,14 +4173,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4369,7 +4199,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33902
+    "html_chars": 44363
    },
    "method": "scraping",
    "relevant": 0
@@ -4533,7 +4363,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:219: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:139: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4551,7 +4381,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 436019,
+    "html_chars": 437761,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4651,52 +4481,57 @@
    "country": "AD",
    "section_url": "https://www.govern.ad/",
    "section_http": 200,
-   "section_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
+   "section_title": "Lloc web en manteniment | Govern d'Andorra",
    "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.govern.ad/rss.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "http": 200,
+     "type": "text/html",
+     "entries": 0,
+     "bozo": "<unknown>:72:2: mismatched tag"
     },
     {
      "url": "https://www.govern.ad/feed",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "http": 200,
+     "type": "text/html",
+     "entries": 0,
+     "bozo": "<unknown>:72:2: mismatched tag"
     },
     {
      "url": "https://www.govern.ad/feed.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "http": 200,
+     "type": "text/html",
+     "entries": 0,
+     "bozo": "<unknown>:72:2: mismatched tag"
     },
     {
      "url": "https://www.govern.ad/rss",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "http": 200,
+     "type": "text/html",
+     "entries": 0,
+     "bozo": "<unknown>:72:2: mismatched tag"
     },
     {
      "url": "https://www.govern.ad/atom.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "http": 200,
+     "type": "text/html",
+     "entries": 0,
+     "bozo": "<unknown>:72:2: mismatched tag"
     }
    ],
    "scrape": {
-    "anchors": 998,
+    "anchors": 0,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [],
     "coin_links": [],
     "http": 200,
-    "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 898234,
+    "page_title": "Lloc web en manteniment | Govern d'Andorra",
+    "html_chars": 87812,
     "coin_filter": "news",
-    "skipped_menu": 963
+    "warning": "la página respondió pero sin enlaces utilizables: ¿mantenimiento, bloqueo o página que se pinta con JavaScript? (mira page_title)"
    },
    "method": "scraping",
    "relevant": 0
