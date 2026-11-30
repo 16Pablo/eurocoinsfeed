@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:38:35.369121+00:00",
+ "generated_at": "2026-11-30T08:22:31.971643+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,12 +11,12 @@
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.5,
+     "seconds": 90.6,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.4
+       "seconds": 90.6
       }
      ],
      "query": "por_titulo"
@@ -24,12 +24,12 @@
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
+     "seconds": 90.6,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.4
+       "seconds": 90.6
       }
      ],
      "query": "por_celex"
@@ -104,7 +104,7 @@
     ],
     "http": 200,
     "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156077,
+    "html_chars": 156076,
     "coin_filter": "news",
     "skipped_menu": 36,
     "skipped_menu_sample": [
@@ -239,9 +239,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.509,37",
-     "€ 1.822,84",
-     "€ 1.589,99"
+     "€ 3.454,05",
+     "€ 1.794,10",
+     "€ 1.600,60"
     ],
     "coin_links": [
      {
@@ -383,17 +383,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.509,37",
+      "t": "€ 3.454,05",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.822,84",
+      "t": "€ 1.794,10",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.589,99",
+      "t": "€ 1.600,60",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -412,7 +412,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 158920,
+    "html_chars": 158903,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -1266,6 +1266,12 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-11-30",
+     "http": 200,
+     "items": 266,
+     "relevant": 0
+    },
+    {
      "day": "2026-11-29",
      "http": 404
     },
@@ -1279,12 +1285,6 @@
      "day": "2026-11-27",
      "http": 200,
      "items": 227,
-     "relevant": 0
-    },
-    {
-     "day": "2026-11-26",
-     "http": 200,
-     "items": 285,
      "relevant": 0
     }
    ],
@@ -1819,7 +1819,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 466536,
+    "html_chars": 466224,
     "child_links": {
      "count": 309,
      "no_text": 60,
@@ -2283,7 +2283,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163720,
+    "html_chars": 163695,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -3522,7 +3522,7 @@
    ],
    "scrape": {
     "anchors": 57,
-    "accepted": 6,
+    "accepted": 5,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -3535,17 +3535,17 @@
     "coin_links": [
      {
       "t": "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
-      "u": "https://www.mint.sk/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "u": "https://www.mint.sk/index.php/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
       "ok": true
      },
      {
       "t": "Emisný plán Mincovne Kremnica 2027",
-      "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
+      "u": "https://www.mint.sk/index.php/novinky/emisny-plan-mincovne-kremnica-2027",
       "ok": false
      },
      {
       "t": "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10.",
-      "u": "https://www.mint.sk/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
+      "u": "https://www.mint.sk/index.php/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
       "ok": true
      },
      {
@@ -3564,18 +3564,13 @@
       "ok": false
      },
      {
-      "t": "Strieborná minca 20€ (2026) proof - Chránená krajinná oblasť Malé Karpaty",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-proof-chranena-krajinna-oblast-male-karpaty",
-      "ok": true
-     },
-     {
       "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
       "ok": true
      },
      {
       "t": "Strieborná minca 20€ (2026) BU - Chránená krajinná oblasť Malé Karpaty",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-chranena-krajinna-oblast-male-karpaty",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-chranena-krajinna-oblast-male-karpaty",
       "ok": true
      },
      {
@@ -3603,7 +3598,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 140876,
+    "html_chars": 138790,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3616,7 +3611,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 6
+   "relevant": 5
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -4207,7 +4202,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 239591,
+    "html_chars": 239587,
     "skipped_menu": 505,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4339,14 +4334,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4529,7 +4524,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:206: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:153: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4547,7 +4542,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 435978,
+    "html_chars": 437814,
     "skipped_menu": 30
    },
    "method": "scraping",
