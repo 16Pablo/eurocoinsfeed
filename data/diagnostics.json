@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:22:31.971643+00:00",
+ "generated_at": "2026-12-01T02:06:47.986913+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -16,7 +16,7 @@
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
+       "seconds": 90.5
       }
      ],
      "query": "por_titulo"
@@ -29,7 +29,7 @@
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
+       "seconds": 90.5
       }
      ],
      "query": "por_celex"
@@ -44,75 +44,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_http": 200,
-   "section_title": "Commemorative coins - Economy and Finance - European Commission",
-   "link_feeds": [],
-   "scrape": {
-    "anchors": 82,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Euro coins and notes",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156076,
-    "coin_filter": "news",
-    "skipped_menu": 36,
-    "skipped_menu_sample": [
-     "Euro coins and notes",
-     "Euro coins"
-    ]
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -125,9 +127,17 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-11-28",
+     "newest": "2026-11-30",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+       "ok": false
+      },
+      {
+       "title": "Piero Cipollone: Interview with The Asian Banker",
+       "ok": false
+      },
       {
        "title": "Boris Vujčić: Interview with Kurier",
        "ok": false
@@ -178,14 +188,6 @@
       },
       {
        "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-       "ok": false
-      },
-      {
-       "title": "Frank Elderson: Smart supervision for small banks",
-       "ok": false
-      },
-      {
-       "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
        "ok": false
       }
      ]
@@ -239,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.454,05",
-     "€ 1.794,10",
-     "€ 1.600,60"
+     "€ 3.402,71",
+     "€ 1.767,44",
+     "€ 1.556,76"
     ],
     "coin_links": [
      {
@@ -383,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.454,05",
+      "t": "€ 3.402,71",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.794,10",
+      "t": "€ 1.767,44",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.600,60",
+      "t": "€ 1.556,76",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -412,7 +414,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 158903,
+    "html_chars": 159073,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -558,9 +560,21 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-11-27",
+     "newest": "2026-11-30",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Federal Treasury discount paper (Bubills) – Auction result",
+       "ok": false
+      },
+      {
+       "title": "Invitation to bid for 3-months Bills of the European Stability Mechanism (ESM)",
+       "ok": false
+      },
+      {
+       "title": "Invitation to bid by auction – Reopening of five-year Federal notes (Bundesobligationen – “Bobls”) series 194",
+       "ok": false
+      },
       {
        "title": "Announcement of auction – 3-months Bills of the European Stability Mechanism (ESM)",
        "ok": false
@@ -588,24 +602,12 @@
       {
        "title": "Announcement – Federal Treasury discount paper (Bubills)",
        "ok": false
-      },
-      {
-       "title": "Auction result – Federal Treasury discount paper (Bubills)",
-       "ok": false
-      },
-      {
-       "title": "Invitation to bid – Federal Treasury discount paper (Bubills)",
-       "ok": false
-      },
-      {
-       "title": "Announcement of auction – Reopening 10-year Federal bond",
-       "ok": false
       }
      ]
     }
    ],
    "scrape": {
-    "anchors": 505,
+    "anchors": 506,
     "accepted": 2,
     "second_chance": 0,
     "detail_errors": 0,
@@ -703,8 +705,8 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286000,
-    "skipped_menu": 497,
+    "html_chars": 286350,
+    "skipped_menu": 498,
     "skipped_menu_sample": [
      "Euro pavilion",
      "Digital euro",
@@ -1045,9 +1047,17 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-11-27",
+     "newest": "2026-11-30",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Gobernador. 9th Annual Research Conference BdE",
+       "ok": false
+      },
+      {
+       "title": "La capacidad de financiación de la economía española se situó en septiembre de 2026 en el 3,6% del PIB",
+       "ok": false
+      },
       {
        "title": "Comunicado de la Comisión Ejecutiva del Banco de España",
        "ok": false
@@ -1098,14 +1108,6 @@
       },
       {
        "title": "Informe trimestral de la economía española y Proyecciones macroeconómicas (cuarto trimestre de 2026)",
-       "ok": false
-      },
-      {
-       "title": "Los pagos con tarjeta superan ligeramente al efectivo en los comercios; los consumidores de la zona del euro d",
-       "ok": false
-      },
-      {
-       "title": "Deuda de las Administraciones Públicas según el Protocolo de Déficit Excesivo. Avance mensual (octubre de 2026",
        "ok": false
       }
      ]
@@ -1266,6 +1268,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-01",
+     "http": 404
+    },
+    {
      "day": "2026-11-30",
      "http": 200,
      "items": 266,
@@ -1279,12 +1285,6 @@
      "day": "2026-11-28",
      "http": 200,
      "items": 328,
-     "relevant": 0
-    },
-    {
-     "day": "2026-11-27",
-     "http": 200,
-     "items": 227,
      "relevant": 0
     }
    ],
@@ -1419,7 +1419,7 @@
     }
    ],
    "scrape": {
-    "anchors": 86,
+    "anchors": 83,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1428,17 +1428,17 @@
      "Bullion Coins",
      "Gold Coins",
      "Silver Coins",
-     "Finnish Coins",
      "Foreign coins",
      "Annual Set Finland 2026 Proof Quality €109.95 Out of stock",
      "Finland 20 Euro ‘Women’s Rights’ Silver 2026",
      "Finland 20 Euro ‘Women’s Rights’ Silver 2026 €139.95 Add to Cart",
-     "Finland 30 years member of the EU Special Price €7.96 Regular Price €9.95 Add to Cart",
+     "Finland 30 years member of the EU €9.95 Add to Cart",
      "Finland 20 Euro “Erik Allardt 100 years – Social Sciences in Finland” 2025",
-     "Finland 20 Euro “Erik Allardt 100 years – Social Sciences in Finland” 2025 Special Price €111.20 Regular Price",
+     "Finland 20 Euro “Erik Allardt 100 years – Social Sciences in Finland” 2025 €139.00 Add to Cart",
      "Finland 2 Euro “Raili & Reima Pietilä” BU Quality in Coincard EN",
      "Finland 2 Euro “Raili & Reima Pietilä” BU Quality in Coincard EN €12.50 Add to Cart",
-     "Finland 2 Euro “Raili & Reima Pietilä” BU Quality in Coincard FI/SE"
+     "Finland 2 Euro “Raili & Reima Pietilä” BU Quality in Coincard FI/SE",
+     "Finland 2 Euro “Raili & Reima Pietilä” BU Quality in Coincard FI/SE €12.50 Add to Cart"
     ],
     "coin_links": [
      {
@@ -1468,11 +1468,6 @@
       "ok": false
      },
      {
-      "t": "Finnish Coins",
-      "u": "https://www.helsinkimint.com/finland/black-week-2026/finnish-coins",
-      "ok": false
-     },
-     {
       "t": "Foreign coins",
       "u": "https://www.helsinkimint.com/finland/black-week-2026/foreign-coins",
       "ok": false
@@ -1489,7 +1484,7 @@
       "via": "attr"
      },
      {
-      "t": "Finland 30 years member of the EU Special Price €7.96 Regular Price €9.95 Add to Cart",
+      "t": "Finland 30 years member of the EU €9.95 Add to Cart",
       "u": "https://www.helsinkimint.com/finland-30-years-member-of-the-eu",
       "ok": false
      },
@@ -1604,7 +1599,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 322319,
+    "html_chars": 317808,
     "skipped_menu": 22,
     "skipped_menu_sample": [
      "Foreign coins"
@@ -1702,7 +1697,7 @@
     }
    ],
    "scrape": {
-    "anchors": 370,
+    "anchors": 372,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1819,9 +1814,9 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 466224,
+    "html_chars": 469171,
     "child_links": {
-     "count": 309,
+     "count": 311,
      "no_text": 60,
      "sample": [
       {
@@ -1850,7 +1845,7 @@
       }
      ]
     },
-    "skipped_menu": 293,
+    "skipped_menu": 295,
     "skipped_menu_sample": [
      "euros or 2",
      "Euros Argent",
@@ -2204,7 +2199,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133654,
+    "html_chars": 133785,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2283,7 +2278,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163695,
+    "html_chars": 163770,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2303,11 +2298,35 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-11-27",
+     "newest": "2026-11-30",
      "relevant": 0,
      "sample": [
       {
-       "title": "Une première Semaine de l’inclusion numérique couronnée de succès",
+       "title": "Vierte Ausgabe des \"Dag vun der Landwirtschaft\" mit Martine Hansen",
+       "ok": false
+      },
+      {
+       "title": "Assermentation de 12 agents au ministère de la Fonction publique",
+       "ok": false
+      },
+      {
+       "title": "Environmental Statement 2026",
+       "ok": false
+      },
+      {
+       "title": "Déclaration concernant l'agression violente d'un journaliste luxembourgeois en Cisjordanie",
+       "ok": false
+      },
+      {
+       "title": "Finance as deterrence: Speech by Luc Frieden at the Signing Ceremony of the Founding Statutes of the Defence, ",
+       "ok": false
+      },
+      {
+       "title": "Luc Frieden et Gilles Roth ont accueilli la cérémonie de signature des Statuts fondateurs de la Banque pour la",
+       "ok": false
+      },
+      {
+       "title": "Une première Semaine de l'inclusion numérique couronnée de succès",
        "ok": false
       },
       {
@@ -2340,30 +2359,6 @@
       },
       {
        "title": "Conférence dans le cadre des 50 ans de l'aide à la presse au Luxembourg",
-       "ok": false
-      },
-      {
-       "title": "Eric Thill présente la modernisation du Focuna: un nouvel élan pour le mécénat culturel au Luxembourg",
-       "ok": false
-      },
-      {
-       "title": "Infections respiratoires: rétrospective de la semaine du 16 au 22 novembre 2026",
-       "ok": false
-      },
-      {
-       "title": "\"Journée de la politique urbaine 2026\" de la Cellule nationale d'information pour la politique urbaine – bilan",
-       "ok": false
-      },
-      {
-       "title": "Le Comité de Sélection du Film Fund Luxembourg s'est réuni pour sa quatrième et dernière session de l'année 20",
-       "ok": false
-      },
-      {
-       "title": "Orange Week: renforcer la prévention et l'accès à l'information grâce à la refonte de violence.lu",
-       "ok": false
-      },
-      {
-       "title": "Xavier Bettel en visite de travail au Mexique",
        "ok": false
       }
      ]
@@ -2467,7 +2462,7 @@
     }
    ],
    "scrape": {
-    "anchors": 231,
+    "anchors": 223,
     "accepted": 20,
     "second_chance": 0,
     "detail_errors": 1,
@@ -2483,10 +2478,10 @@
      "Coin sets Europe",
      "Coin bars with face value",
      "Non European coins",
-     "Dutch Coins",
-     "Foreign Coins",
      "NGC Graded Foreign Coins",
-     "Craft of Coin making"
+     "Craft of Coin making",
+     "JEEJ x Royal Dutch Mint – Silver €245.00 Add to Cart",
+     "JEEJ x Royal Dutch Mint – Medal in Coincard €9.95 Add to Cart"
     ],
     "coin_links": [
      {
@@ -2554,16 +2549,6 @@
       "ok": false
      },
      {
-      "t": "Dutch Coins",
-      "u": "https://www.royaldutchmint.com/dutch-coins/black-friday-2026/dutch-coins",
-      "ok": false
-     },
-     {
-      "t": "Foreign Coins",
-      "u": "https://www.royaldutchmint.com/dutch-coins/black-friday-2026/foreign-coins",
-      "ok": false
-     },
-     {
       "t": "NGC Graded Foreign Coins",
       "u": "https://www.royaldutchmint.com/dutch-coins/ngc-graded/ngc-graded-foreign-coins",
       "ok": false
@@ -2592,18 +2577,6 @@
       "t": "Maastricht Treaty 5 Euro Coin",
       "u": "https://www.royaldutchmint.com/nederland/herdenkingsmunten/verdrag-van-maastricht",
       "ok": true
-     },
-     {
-      "t": "Malta 3 Euro 2026 “Game of Thrones” Silver ½ Ounce Prooflike",
-      "u": "https://www.royaldutchmint.com/malta-3-euro-2026-game-of-thrones-silver-ounce-prooflike",
-      "ok": false,
-      "via": "attr"
-     },
-     {
-      "t": "Malta 2 ½ Euro 2026 “Game of Thrones” in Coincard",
-      "u": "https://www.royaldutchmint.com/malta-2-euro-2026-game-of-thrones-in-coincard",
-      "ok": false,
-      "via": "attr"
      },
      {
       "t": "JEEJ x Royal Dutch Mint – Silver €245.00 Add to Cart",
@@ -2647,11 +2620,34 @@
       "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-5-euro-coin-2026-bu-quality-in-coincard",
       "ok": true,
       "via": "attr"
+     },
+     {
+      "t": "Eise Eisinga Planetarium 5 Euro Coin 2026 Silver Coin",
+      "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-5-euro-coin-2026-silver-coin",
+      "ok": true,
+      "via": "attr"
+     },
+     {
+      "t": "Eise Eisinga Planetarium 10 Euro Coin 2026 Gold Proof",
+      "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-10-euro-coin-2026-gold-proof",
+      "ok": true,
+      "via": "attr"
+     },
+     {
+      "t": "75 years TV – 75 cents in Coincard",
+      "u": "https://www.royaldutchmint.com/75-years-tv-75-cents-in-coincard",
+      "ok": false,
+      "via": "attr"
+     },
+     {
+      "t": "75 years TV – Silver Medal €150.00 Out of stock",
+      "u": "https://www.royaldutchmint.com/75-years-tv-silver-medal",
+      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 657833,
+    "html_chars": 635976,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2916,7 +2912,7 @@
     ],
     "http": 200,
     "page_title": "Numismatics | Banka Slovenije",
-    "html_chars": 241785,
+    "html_chars": 242087,
     "coin_filter": "news",
     "skipped_menu": 25,
     "child_links": {
@@ -2998,7 +2994,7 @@
     }
    ],
    "scrape": {
-    "anchors": 821,
+    "anchors": 822,
     "accepted": 22,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3203,7 +3199,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 463982,
+    "html_chars": 464472,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3211,9 +3207,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 796,
-     "no_text": 795,
+     "count": 797,
+     "no_text": 796,
      "sample": [
+      {
+       "t": "",
+       "u": "uncements/ship-management-survey-for-the-first-half-of-2026-30-11-2026"
+      },
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/mfis-26-11-20226"
@@ -3233,10 +3233,6 @@
       {
        "t": "",
        "u": "-bank-of-cyprus-balance-sheet-as-at-the-end-of-october-2026-18-11-2026"
-      },
-      {
-       "t": "",
-       "u": "centralbank.cy/en/announcements/investment-funds-statistics-16-11-2026"
       }
      ]
     }
@@ -3309,9 +3305,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-11-27",
+     "newest": "2026-11-30",
      "relevant": 1,
      "sample": [
+      {
+       "title": "Správa o finančnej stabilite – november 2026",
+       "ok": false
+      },
       {
        "title": "Posviacka Veľkého evanjelického kostola na Panenskej ulici v Bratislave – 250. výročie",
        "ok": false
@@ -3346,10 +3346,6 @@
       },
       {
        "title": "HOW IT WORKS / AKO TO FUNGUJE: Svet podľa Michala Černušáka nie je taký, ako sa na prvý pohľad zdá",
-       "ok": false
-      },
-      {
-       "title": "HOW IT WORKS / AKO TO FUNGUJE",
        "ok": false
       }
      ]
@@ -3565,12 +3561,12 @@
      },
      {
       "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
-      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
       "ok": true
      },
      {
       "t": "Strieborná minca 20€ (2026) BU - Chránená krajinná oblasť Malé Karpaty",
-      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-chranena-krajinna-oblast-male-karpaty",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-chranena-krajinna-oblast-male-karpaty",
       "ok": true
      },
      {
@@ -3598,7 +3594,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 138790,
+    "html_chars": 138761,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -4360,7 +4356,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33902
+    "html_chars": 44363
    },
    "method": "scraping",
    "relevant": 0
@@ -4450,9 +4446,13 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-11-27",
+     "newest": "2026-11-30",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Appels et courriels frauduleux : la Sûreté Publique appelle à la vigilance",
+       "ok": false
+      },
       {
        "title": "Priorité nationale : la Commission mixte d'orientation et d'accompagnement est instituée, les vacances d'emplo",
        "ok": false
@@ -4488,10 +4488,6 @@
       {
        "title": "Les plongeurs se mobilisent pour nettoyer les fonds marins du Toulonnais durant la SERD",
        "ok": false
-      },
-      {
-       "title": "Le Gouvernement Princier renforce l’aide à l’achat des vélos à assistance électrique",
-       "ok": false
       }
      ]
     },
@@ -4524,7 +4520,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:153: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4542,7 +4538,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 437814,
+    "html_chars": 433043,
     "skipped_menu": 30
    },
    "method": "scraping",
