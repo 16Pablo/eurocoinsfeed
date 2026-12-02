@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:06:47.986913+00:00",
+ "generated_at": "2026-12-02T02:28:20.107123+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,12 +11,12 @@
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.6,
+     "seconds": 90.5,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
+       "seconds": 90.6
       }
      ],
      "query": "por_titulo"
@@ -29,7 +29,7 @@
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
+       "seconds": 90.6
       }
      ],
      "query": "por_celex"
@@ -127,9 +127,13 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-11-30",
+     "newest": "2026-12-01",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Piero Cipollone: Interview with The Banker",
+       "ok": false
+      },
       {
        "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
        "ok": false
@@ -185,10 +189,6 @@
       {
        "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
        "ok": false
-      },
-      {
-       "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-       "ok": false
       }
      ]
     }
@@ -236,14 +236,14 @@
     }
    ],
    "scrape": {
-    "anchors": 237,
+    "anchors": 238,
     "accepted": 2,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.402,71",
-     "€ 1.767,44",
-     "€ 1.556,76"
+     "€ 3.395,98",
+     "€ 1.763,94",
+     "€ 1.553,77"
     ],
     "coin_links": [
      {
@@ -385,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.402,71",
+      "t": "€ 3.395,98",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.767,44",
+      "t": "€ 1.763,94",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.556,76",
+      "t": "€ 1.553,77",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -414,7 +414,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 159073,
+    "html_chars": 157133,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -560,9 +560,21 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-11-30",
+     "newest": "2026-12-01",
      "relevant": 0,
      "sample": [
+      {
+       "title": "3-months Billsof the European Stability Mechanism (ESM) – Auction result",
+       "ok": false
+      },
+      {
+       "title": "Reopening of five-year Federal notes (Bundesobligationen – “Bobls”) – Auction result",
+       "ok": false
+      },
+      {
+       "title": "Auction announcement – Reopening Treasury discount paper of the Federal Republic of Germany (Unverzinsliche Sc",
+       "ok": false
+      },
       {
        "title": "Federal Treasury discount paper (Bubills) – Auction result",
        "ok": false
@@ -589,18 +601,6 @@
       },
       {
        "title": "Reopening Federal bond issue – Auction result",
-       "ok": false
-      },
-      {
-       "title": "Auction announcement – Reopening of five-year Federal notes (Bundesobligationen – “Bobls”) series 194 by aucti",
-       "ok": false
-      },
-      {
-       "title": "Invitation to bid by auction – Reopening 10-year Federal bond",
-       "ok": false
-      },
-      {
-       "title": "Announcement – Federal Treasury discount paper (Bubills)",
        "ok": false
       }
      ]
@@ -921,121 +921,53 @@
    "feeds_tried": [
     {
      "url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Pressemitteilungen/RSSPressemitteilungen.xml",
-     "http": 200,
-     "type": "text/xml;charset=utf-8",
-     "entries": 20,
-     "newest": "2026-11-18",
-     "relevant": 5,
-     "sample": [
-      {
-       "title": "Bundesregierung beschließt erste Finanzbildungsstrategie des Bundes: Mehr Finanzkompetenz für mehr Chancengere",
-       "ok": false
-      },
-      {
-       "title": "Stabile Entwicklung 2026, insgesamt keine Spielräume in 2027 und weiterhin Konsolidierungsbedarf",
-       "ok": false
-      },
-      {
-       "title": "Sonderpostwertzeichen „Immaterielles Kulturerbe -Spitzenklöppeln\"",
-       "ok": false
-      },
-      {
-       "title": "Gemeinsames Eckpunktepapier des Bundes und der Energieministerkonferenz zur Finanzierung von Stromverteil- und",
-       "ok": false
-      },
-      {
-       "title": "Bundeskabinett bringt Gesetzentwurf für Zuckergetränkesteuer auf den Weg",
-       "ok": false
-      },
-      {
-       "title": "36. Sitzung des Stabilitätsrates am 12. Oktober 2026",
-       "ok": false
-      },
-      {
-       "title": "50-Euro-Sammlermünze „Alle Jahre wieder“",
-       "ok": true
-      },
-      {
-       "title": "100-Euro-Sammlermünze „Dies Buch gehört dem König“",
-       "ok": true
-      },
-      {
-       "title": "2-Euro-Gedenkmünze „Hans-Dietrich Genscher“",
-       "ok": true
-      },
-      {
-       "title": "Digitale Belege und digitale Kassen: Bundesregierung baut Bürokratie ab und bekämpft Steuerhinterziehung",
-       "ok": false
-      },
-      {
-       "title": "Bund und Berlin unterzeichnen neuen Hauptstadtfinanzierungsvertrag",
-       "ok": false
-      },
-      {
-       "title": "Bundesregierung stärkt Transparenz: Bundeshaushalt wird mit Nachhaltigkeitszielen verknüpft",
-       "ok": false
-      },
-      {
-       "title": "Bundesregierung bringt Einkommensteuerreform auf den Weg: Insbesondere Familien mit Kindern werden entlastet",
-       "ok": false
-      },
-      {
-       "title": "Vorstellung der Sonderbriefmarke „Alexandria Blue Boy“ aus der Serie „Tag der Briefmarke“",
-       "ok": false
-      },
-      {
-       "title": "Vorstellung der Sonderbriefmarke „Anpassung an den Klimawandel“ aus der Serie „Für den Umweltschutz“",
-       "ok": false
-      }
-     ]
+     "http": 503,
+     "type": "text/html",
+     "entries": 0
+    },
+    {
+     "url": "https://www.bundesfinanzministerium.de/rss.xml",
+     "http": 503,
+     "type": "text/html",
+     "entries": 0
+    },
+    {
+     "url": "https://www.bundesfinanzministerium.de/feed",
+     "http": 503,
+     "type": "text/html",
+     "entries": 0
+    },
+    {
+     "url": "https://www.bundesfinanzministerium.de/feed.xml",
+     "http": 503,
+     "type": "text/html",
+     "entries": 0
+    },
+    {
+     "url": "https://www.bundesfinanzministerium.de/rss",
+     "http": 503,
+     "type": "text/html",
+     "entries": 0
+    },
+    {
+     "url": "https://www.bundesfinanzministerium.de/atom.xml",
+     "http": 503,
+     "type": "text/html",
+     "entries": 0
     }
    ],
+   "section_error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/pressemitteilungen.html",
    "scrape": {
-    "anchors": 172,
-    "accepted": 3,
+    "anchors": 0,
+    "accepted": 0,
     "second_chance": 0,
-    "detail_errors": 3,
+    "detail_errors": 0,
     "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Zurück Briefmarken & Sammlermünzen Weiter",
-      "u": "https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/Web/DE/Themen/Briefmarken-Sammlermuenzen/briefmarken-sammlermuenzen.html",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Sammlermünzen",
-      "u": "https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/Web/DE/Themen/Briefmarken-Sammlermuenzen/Sammlermuenzen/sammlermuenzen.html",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "50-Euro-Sammlermünze „Alle Jahre wieder“",
-      "u": "https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/Content/DE/Pressemitteilungen/Briefmarken/2026/2026-10-07-50-euro-sammlermuenze-alle-jahre-wieder.html",
-      "ok": true
-     },
-     {
-      "t": "100-Euro-Sammlermünze „Dies Buch gehört dem König“",
-      "u": "https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/Content/DE/Pressemitteilungen/Briefmarken/2026/2026-10-07-100-euro-sammlermuenze.html",
-      "ok": true
-     },
-     {
-      "t": "2-Euro-Gedenkmünze „Hans-Dietrich Genscher“",
-      "u": "https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/Content/DE/Pressemitteilungen/Briefmarken/2026/2026-10-07-gedenkmuenze-hans-dietrich-genscher.html",
-      "ok": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Bundesfinanzministerium  - Pressemitteilungen",
-    "html_chars": 209311,
-    "skipped_menu": 140,
-    "skipped_menu_sample": [
-     "Zurück Briefmarken & Sammlermünzen Weiter",
-     "Sammlermünzen"
-    ]
+    "coin_links": [],
+    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/pressemitteilungen.html"
    },
-   "method": "feeds_a_mano+scraping",
-   "relevant": 8
+   "method": "scraping",
+   "relevant": 0
   },
   "spain_bde": {
    "name": "Banco de España",
@@ -1047,11 +979,23 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-11-30",
+     "newest": "2026-12-01",
      "relevant": 0,
      "sample": [
       {
-       "title": "Gobernador. 9th Annual Research Conference BdE",
+       "title": "Estado financiero consolidado del Eurosistema a 27 de noviembre de 2026",
+       "ok": false
+      },
+      {
+       "title": "El euríbor se sitúa en el 3,314% en noviembre, 1,097 puntos más que hace un año",
+       "ok": false
+      },
+      {
+       "title": "El Banco de España explica en Tenerife el euro digital y sus beneficios para la ciudadanía",
+       "ok": false
+      },
+      {
+       "title": "Gobernador. Banco de España 9th Annual Research Conference",
        "ok": false
       },
       {
@@ -1096,18 +1040,6 @@
       },
       {
        "title": "Indicadores de cambio climático: noviembre de 2026",
-       "ok": false
-      },
-      {
-       "title": "El BCE y el Sveriges Riksbank suscriben un acuerdo para la incorporación de Suecia a T2",
-       "ok": false
-      },
-      {
-       "title": "Informe de Estabilidad Financiera (Otoño 2026)",
-       "ok": false
-      },
-      {
-       "title": "Informe trimestral de la economía española y Proyecciones macroeconómicas (cuarto trimestre de 2026)",
        "ok": false
       }
      ]
@@ -1268,8 +1200,14 @@
    "method": "boe",
    "boe": [
     {
-     "day": "2026-12-01",
+     "day": "2026-12-02",
      "http": 404
+    },
+    {
+     "day": "2026-12-01",
+     "http": 200,
+     "items": 258,
+     "relevant": 0
     },
     {
      "day": "2026-11-30",
@@ -1280,12 +1218,6 @@
     {
      "day": "2026-11-29",
      "http": 404
-    },
-    {
-     "day": "2026-11-28",
-     "http": 200,
-     "items": 328,
-     "relevant": 0
     }
    ],
    "relevant": 0
@@ -1357,7 +1289,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 179846,
+    "html_chars": 181404,
     "coin_filter": "news",
     "skipped_menu": 91,
     "skipped_menu_sample": [
@@ -1599,7 +1531,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 317808,
+    "html_chars": 319034,
     "skipped_menu": 22,
     "skipped_menu_sample": [
      "Foreign coins"
@@ -1814,10 +1746,10 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 469171,
+    "html_chars": 468194,
     "child_links": {
-     "count": 311,
-     "no_text": 60,
+     "count": 314,
+     "no_text": 62,
      "sample": [
       {
        "t": "en",
@@ -1845,7 +1777,7 @@
       }
      ]
     },
-    "skipped_menu": 295,
+    "skipped_menu": 293,
     "skipped_menu_sample": [
      "euros or 2",
      "Euros Argent",
@@ -1939,7 +1871,7 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 125209,
+    "html_chars": 124229,
     "skipped_menu": 304,
     "skipped_menu_sample": [
      "Money, notes and coins",
@@ -2199,7 +2131,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133785,
+    "html_chars": 133448,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2278,7 +2210,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163770,
+    "html_chars": 163695,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2298,9 +2230,37 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-11-30",
+     "newest": "2026-12-01",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Elisabeth Margue au Conseil \"Transports, télécommunications et énergie\" de l'Union européenne à Bruxelles",
+       "ok": false
+      },
+      {
+       "title": "Lancement d'une consultation publique sur le projet de Plan national de rénovation des bâtiments",
+       "ok": false
+      },
+      {
+       "title": "Présentation du paquet \"Indépendants – La liberté d'entreprendre. La sécurité pour avancer\"",
+       "ok": false
+      },
+      {
+       "title": "La liberté d'entreprendre, la sécurité pour avancer − le gouvernement renforce le soutien aux travailleurs ind",
+       "ok": false
+      },
+      {
+       "title": "Xavier Bettel au Conseil des Affaires étrangères dans sa formation \"Commerce\"",
+       "ok": false
+      },
+      {
+       "title": "Journée mondiale de lutte contre le sida: les nouvelles infections reculent globalement, mais le profil des pe",
+       "ok": false
+      },
+      {
+       "title": "50 ans de l'ADEM: un demi-siècle au service de l'emploi, des citoyens et des entreprises",
+       "ok": false
+      },
       {
        "title": "Vierte Ausgabe des \"Dag vun der Landwirtschaft\" mit Martine Hansen",
        "ok": false
@@ -2331,34 +2291,6 @@
       },
       {
        "title": "Présentation des résultats de l'inventaire phytosanitaire 2026 des forêts luxembourgeoises",
-       "ok": false
-      },
-      {
-       "title": "Ouverture de la Fête des vins & crémants 2026 à Luxembourg en présence de la ministre Martine Hansen: un événe",
-       "ok": false
-      },
-      {
-       "title": "Appel à projets pour l'inclusion numérique 2027-2028",
-       "ok": false
-      },
-      {
-       "title": "Retours organisés vers le Maghreb - Bilan depuis juin 2026",
-       "ok": false
-      },
-      {
-       "title": "Le Luxembourg renforce le droit à la réparation et lance la campagne LëtzFixit.lu",
-       "ok": false
-      },
-      {
-       "title": "Deuxième rencontre nationale du réseau \"Meng Gemeng lieft Sport\": échanger et avancer ensemble pour promouvoir",
-       "ok": false
-      },
-      {
-       "title": "De la COP31 à la salle de classe: les Climate Youth Delegates partagent leur expérience avec les jeunes",
-       "ok": false
-      },
-      {
-       "title": "Conférence dans le cadre des 50 ans de l'aide à la presse au Luxembourg",
        "ok": false
       }
      ]
@@ -2462,7 +2394,7 @@
     }
    ],
    "scrape": {
-    "anchors": 223,
+    "anchors": 226,
     "accepted": 20,
     "second_chance": 0,
     "detail_errors": 1,
@@ -2480,8 +2412,8 @@
      "Non European coins",
      "NGC Graded Foreign Coins",
      "Craft of Coin making",
-     "JEEJ x Royal Dutch Mint – Silver €245.00 Add to Cart",
-     "JEEJ x Royal Dutch Mint – Medal in Coincard €9.95 Add to Cart"
+     "Silver Ducat “Pieckepoort” 2026 €149.95 Add to Cart",
+     "Silver Ducat “Bentheimerpoort” 2026 €139.95 Add to Cart"
     ],
     "coin_links": [
      {
@@ -2579,6 +2511,33 @@
       "ok": true
      },
      {
+      "t": "Silver Ducat “Pieckepoort” 2026 €149.95 Add to Cart",
+      "u": "https://www.royaldutchmint.com/silver-ducat-pieckepoort-2026",
+      "ok": false
+     },
+     {
+      "t": "Silver Ducat “Bentheimerpoort” 2026 €139.95 Add to Cart",
+      "u": "https://www.royaldutchmint.com/silver-ducat-bentheimerpoort-2026",
+      "ok": false
+     },
+     {
+      "t": "Silver Ducat “Poelepoort” 2025 €104.95 Add to Cart",
+      "u": "https://www.royaldutchmint.com/silver-ducat-poelepoort-2025",
+      "ok": false
+     },
+     {
+      "t": "Malta 3 Euro 2026 “Game of Thrones” Silver ½ Ounce Prooflike",
+      "u": "https://www.royaldutchmint.com/malta-3-euro-2026-game-of-thrones-silver-ounce-prooflike",
+      "ok": false,
+      "via": "attr"
+     },
+     {
+      "t": "Malta 2 ½ Euro 2026 “Game of Thrones” in Coincard",
+      "u": "https://www.royaldutchmint.com/malta-2-euro-2026-game-of-thrones-in-coincard",
+      "ok": false,
+      "via": "attr"
+     },
+     {
       "t": "JEEJ x Royal Dutch Mint – Silver €245.00 Add to Cart",
       "u": "https://www.royaldutchmint.com/jeej-x-royal-dutch-mint-silver",
       "ok": false
@@ -2614,40 +2573,11 @@
       "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-5-euro-coin-2026-unc-quality-in-coincard",
       "ok": true,
       "via": "attr"
-     },
-     {
-      "t": "Eise Eisinga Planetarium 5 Euro Coin 2026 BU Quality in Coincard",
-      "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-5-euro-coin-2026-bu-quality-in-coincard",
-      "ok": true,
-      "via": "attr"
-     },
-     {
-      "t": "Eise Eisinga Planetarium 5 Euro Coin 2026 Silver Coin",
-      "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-5-euro-coin-2026-silver-coin",
-      "ok": true,
-      "via": "attr"
-     },
-     {
-      "t": "Eise Eisinga Planetarium 10 Euro Coin 2026 Gold Proof",
-      "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-10-euro-coin-2026-gold-proof",
-      "ok": true,
-      "via": "attr"
-     },
-     {
-      "t": "75 years TV – 75 cents in Coincard",
-      "u": "https://www.royaldutchmint.com/75-years-tv-75-cents-in-coincard",
-      "ok": false,
-      "via": "attr"
-     },
-     {
-      "t": "75 years TV – Silver Medal €150.00 Out of stock",
-      "u": "https://www.royaldutchmint.com/75-years-tv-silver-medal",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 635976,
+    "html_chars": 646858,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -3531,17 +3461,17 @@
     "coin_links": [
      {
       "t": "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
-      "u": "https://www.mint.sk/index.php/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
       "ok": true
      },
      {
       "t": "Emisný plán Mincovne Kremnica 2027",
-      "u": "https://www.mint.sk/index.php/novinky/emisny-plan-mincovne-kremnica-2027",
+      "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
       "ok": false
      },
      {
       "t": "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10.",
-      "u": "https://www.mint.sk/index.php/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
       "ok": true
      },
      {
@@ -3594,7 +3524,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 138761,
+    "html_chars": 142174,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -4198,7 +4128,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 239587,
+    "html_chars": 239589,
     "skipped_menu": 505,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4446,9 +4376,21 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-11-30",
+     "newest": "2026-12-01",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Climat : Monaco participe à la COP 31 des Nations Unies en Türkiye",
+       "ok": false
+      },
+      {
+       "title": "Le Père Noël a ouvert son secrétariat à La Poste Monaco",
+       "ok": false
+      },
+      {
+       "title": "Les Services de l’État mobilisés pour nettoyer les fonds marins de la Digue Rainier III",
+       "ok": false
+      },
       {
        "title": "Appels et courriels frauduleux : la Sûreté Publique appelle à la vigilance",
        "ok": false
@@ -4475,18 +4417,6 @@
       },
       {
        "title": "Soirée autour de la campagne « Survivre aux violences »",
-       "ok": false
-      },
-      {
-       "title": "MONACOPHIL 2026 - Le rendez-vous incontournable de la philatélie",
-       "ok": false
-      },
-      {
-       "title": "Bourse de stage : une nouvelle démarche accessible en ligne",
-       "ok": false
-      },
-      {
-       "title": "Les plongeurs se mobilisent pour nettoyer les fonds marins du Toulonnais durant la SERD",
        "ok": false
       }
      ]
@@ -4538,7 +4468,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 433043,
+    "html_chars": 431364,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4638,57 +4568,52 @@
    "country": "AD",
    "section_url": "https://www.govern.ad/",
    "section_http": 200,
-   "section_title": "Lloc web en manteniment | Govern d'Andorra",
+   "section_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
    "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.govern.ad/rss.xml",
-     "http": 200,
-     "type": "text/html",
-     "entries": 0,
-     "bozo": "<unknown>:72:2: mismatched tag"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.govern.ad/feed",
-     "http": 200,
-     "type": "text/html",
-     "entries": 0,
-     "bozo": "<unknown>:72:2: mismatched tag"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.govern.ad/feed.xml",
-     "http": 200,
-     "type": "text/html",
-     "entries": 0,
-     "bozo": "<unknown>:72:2: mismatched tag"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.govern.ad/rss",
-     "http": 200,
-     "type": "text/html",
-     "entries": 0,
-     "bozo": "<unknown>:72:2: mismatched tag"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.govern.ad/atom.xml",
-     "http": 200,
-     "type": "text/html",
-     "entries": 0,
-     "bozo": "<unknown>:72:2: mismatched tag"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
+    "anchors": 998,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [],
     "coin_links": [],
     "http": 200,
-    "page_title": "Lloc web en manteniment | Govern d'Andorra",
-    "html_chars": 87812,
+    "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
+    "html_chars": 898179,
     "coin_filter": "news",
-    "warning": "la página respondió pero sin enlaces utilizables: ¿mantenimiento, bloqueo o página que se pinta con JavaScript? (mira page_title)"
+    "skipped_menu": 963
    },
    "method": "scraping",
    "relevant": 0
