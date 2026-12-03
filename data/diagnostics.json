@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:28:20.107123+00:00",
+ "generated_at": "2026-12-03T07:18:47.652650+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,12 +11,12 @@
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.5,
+     "seconds": 90.4,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
+       "seconds": 90.5
       }
      ],
      "query": "por_titulo"
@@ -24,12 +24,12 @@
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.6,
+     "seconds": 90.5,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
+       "seconds": 90.4
       }
      ],
      "query": "por_celex"
@@ -127,9 +127,29 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+       "ok": false
+      },
+      {
+       "title": "Philip R. Lane: Interview with Die Zeit",
+       "ok": false
+      },
+      {
+       "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+       "ok": false
+      },
+      {
+       "title": "ECB publishes new digital euro progress report",
+       "ok": false
+      },
+      {
+       "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+       "ok": false
+      },
       {
        "title": "Piero Cipollone: Interview with The Banker",
        "ok": false
@@ -168,26 +188,6 @@
       },
       {
        "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-       "ok": false
-      },
-      {
-       "title": "Philip R. Lane: Climate change and monetary policy",
-       "ok": false
-      },
-      {
-       "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-       "ok": false
-      },
-      {
-       "title": "Christine Lagarde: Acting in time",
-       "ok": false
-      },
-      {
-       "title": "Boris Vujčić: Financial Stability Review - November 2026",
-       "ok": false
-      },
-      {
-       "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
        "ok": false
       }
      ]
@@ -236,14 +236,14 @@
     }
    ],
    "scrape": {
-    "anchors": 238,
+    "anchors": 237,
     "accepted": 2,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.395,98",
-     "€ 1.763,94",
-     "€ 1.553,77"
+     "€ 3.508,17",
+     "€ 1.822,21",
+     "€ 1.657,28"
     ],
     "coin_links": [
      {
@@ -385,36 +385,36 @@
       "menu": true
      },
      {
-      "t": "€ 3.395,98",
+      "t": "€ 3.508,17",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.763,94",
+      "t": "€ 1.822,21",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.553,77",
+      "t": "€ 1.657,28",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "20-Euro-Silbermünze Schütze PP",
-      "u": "https://www.muenzeoesterreich.at/produkte/20-euro-silbermuenze-schuetze-pp",
+      "t": "5-Euro-Kupfermünze Guten Rutsch NP",
+      "u": "https://www.muenzeoesterreich.at/produkte/5-euro-kupfermuenze-guten-rutsch-np",
       "ok": true,
       "via": "attr"
      },
      {
-      "t": "100-Euro-Goldmünze Symbole des Göttlichen PP",
-      "u": "https://www.muenzeoesterreich.at/produkte/100-euro-goldmuenze-symbole-des-goettlichen-pp",
+      "t": "5-Euro-Silbermünze Guten Rutsch HGH",
+      "u": "https://www.muenzeoesterreich.at/produkte/5-euro-silbermuenze-guten-rutsch-hgh",
       "ok": true,
       "via": "attr"
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157133,
+    "html_chars": 156717,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -560,9 +560,13 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Announcement of auction – Reopening of Federal Treasury notes",
+       "ok": false
+      },
       {
        "title": "3-months Billsof the European Stability Mechanism (ESM) – Auction result",
        "ok": false
@@ -597,10 +601,6 @@
       },
       {
        "title": "Funded Pensions: A Game Changer for Society | Guest Lecture at the Centre for Central Banking, Frankfurt Schoo",
-       "ok": false
-      },
-      {
-       "title": "Reopening Federal bond issue – Auction result",
        "ok": false
       }
      ]
@@ -979,9 +979,21 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "relevant": 0,
      "sample": [
+      {
+       "title": "El Banco de España designa una entidad de importancia sistémica mundial y establece su colchón de capital macr",
+       "ok": false
+      },
+      {
+       "title": "Estadísticas de los tipos de interés aplicados por las entidades de crédito de la zona del euro: octubre de 20",
+       "ok": false
+      },
+      {
+       "title": "El BCE publica un nuevo informe de progreso sobre el euro digital",
+       "ok": false
+      },
       {
        "title": "Estado financiero consolidado del Eurosistema a 27 de noviembre de 2026",
        "ok": false
@@ -1028,18 +1040,6 @@
       },
       {
        "title": "Account of the monetary policy meeting of the Governing Council of the European Central Bank held in Frankfurt",
-       "ok": false
-      },
-      {
-       "title": "Evolución monetaria de la zona del euro: octubre de 2026",
-       "ok": false
-      },
-      {
-       "title": "Indicadores de cambio climático. Noviembre de 2026",
-       "ok": false
-      },
-      {
-       "title": "Indicadores de cambio climático: noviembre de 2026",
        "ok": false
       }
      ]
@@ -1200,8 +1200,16 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-03",
+     "http": 200,
+     "items": 225,
+     "relevant": 0
+    },
+    {
      "day": "2026-12-02",
-     "http": 404
+     "http": 200,
+     "items": 162,
+     "relevant": 0
     },
     {
      "day": "2026-12-01",
@@ -1214,10 +1222,6 @@
      "http": 200,
      "items": 266,
      "relevant": 0
-    },
-    {
-     "day": "2026-11-29",
-     "http": 404
     }
    ],
    "relevant": 0
@@ -1262,7 +1266,7 @@
     }
    ],
    "scrape": {
-    "anchors": 124,
+    "anchors": 125,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1289,9 +1293,9 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 181404,
+    "html_chars": 182364,
     "coin_filter": "news",
-    "skipped_menu": 91,
+    "skipped_menu": 92,
     "skipped_menu_sample": [
      "Moneda Circulante",
      "Emisiones de 2 Euro",
@@ -1650,8 +1654,8 @@
       "menu": true
      },
      {
-      "t": "Euros Argent",
-      "u": "https://www.monnaiedeparis.fr/fr/monnaies/euros-argent",
+      "t": "Euros Argent & Métaux courants",
+      "u": "https://www.monnaiedeparis.fr/fr/monnaies/euros-argent-metaux-courants",
       "ok": false,
       "menu": true
      },
@@ -1746,7 +1750,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 468194,
+    "html_chars": 466313,
     "child_links": {
      "count": 314,
      "no_text": 62,
@@ -1780,7 +1784,7 @@
     "skipped_menu": 293,
     "skipped_menu_sample": [
      "euros or 2",
-     "Euros Argent",
+     "Euros Argent & Métaux courants",
      "Monnaies de collection classiques",
      "Découvrir toutes les monnaies",
      "Guide du collectionneur L'univers de la monnaie Découvrir",
@@ -1871,7 +1875,7 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 124229,
+    "html_chars": 125229,
     "skipped_menu": 304,
     "skipped_menu_sample": [
      "Money, notes and coins",
@@ -2096,6 +2100,8 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "La BCE pubblica un nuovo rapporto sui progressi del progetto dell'euro digitale",
+     "€-coin è sceso in novembre",
      "La BCE pubblica il rapporto sulle abitudini di pagamento dei consumatori nell'area dell'euro"
     ],
     "coin_links": [
@@ -2124,6 +2130,16 @@
       "menu": true
      },
      {
+      "t": "La BCE pubblica un nuovo rapporto sui progressi del progetto dell'euro digitale",
+      "u": "https://www.bancaditalia.it/media/notizia/la-bce-pubblica-un-nuovo-rapporto-sui-progressi-del-progetto-dell-euro-digitale/",
+      "ok": false
+     },
+     {
+      "t": "€-coin è sceso in novembre",
+      "u": "https://www.bancaditalia.it/media/notizia/coin-sceso-in-novembre/",
+      "ok": false
+     },
+     {
       "t": "La BCE pubblica il rapporto sulle abitudini di pagamento dei consumatori nell'area dell'eu",
       "u": "https://www.bancaditalia.it/media/notizia/la-bce-pubblica-il-rapporto-sulle-abitudini-di-pagamento-dei-consumatori-nell-area-dell-euro/",
       "ok": false
@@ -2131,7 +2147,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133448,
+    "html_chars": 133276,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2230,9 +2246,33 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Landwirtschaftsdësch: soutenir une production agricole durable et renforcer la résilience alimentaire",
+       "ok": false
+      },
+      {
+       "title": "Présentation du Data Escape Game",
+       "ok": false
+      },
+      {
+       "title": "Réseau RGTR – adaptations des horaires sur 23 lignes à partir du 13 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Inscription des coutumes et traditions autour de la fête de la Sainte-Barbe sur la Liste représentative du pat",
+       "ok": false
+      },
+      {
+       "title": "Xavier Bettel au Sommet des Exécutifs de la Grande Région à Namur",
+       "ok": false
+      },
+      {
+       "title": "Le Luxembourg soumet à la Commission européenne sa feuille de route nationale révisée pour la Décennie numériq",
+       "ok": false
+      },
       {
        "title": "Elisabeth Margue au Conseil \"Transports, télécommunications et énergie\" de l'Union européenne à Bruxelles",
        "ok": false
@@ -2267,30 +2307,6 @@
       },
       {
        "title": "Assermentation de 12 agents au ministère de la Fonction publique",
-       "ok": false
-      },
-      {
-       "title": "Environmental Statement 2026",
-       "ok": false
-      },
-      {
-       "title": "Déclaration concernant l'agression violente d'un journaliste luxembourgeois en Cisjordanie",
-       "ok": false
-      },
-      {
-       "title": "Finance as deterrence: Speech by Luc Frieden at the Signing Ceremony of the Founding Statutes of the Defence, ",
-       "ok": false
-      },
-      {
-       "title": "Luc Frieden et Gilles Roth ont accueilli la cérémonie de signature des Statuts fondateurs de la Banque pour la",
-       "ok": false
-      },
-      {
-       "title": "Une première Semaine de l'inclusion numérique couronnée de succès",
-       "ok": false
-      },
-      {
-       "title": "Présentation des résultats de l'inventaire phytosanitaire 2026 des forêts luxembourgeoises",
        "ok": false
       }
      ]
@@ -3235,9 +3251,21 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-11-30",
+     "newest": "2026-12-03",
      "relevant": 1,
      "sample": [
+      {
+       "title": "Fauna a flóra na Slovensku – svišť vrchovský",
+       "ok": false
+      },
+      {
+       "title": "Svišť vrchovský približuje krásu vysokohorskej prírody na novej zberateľskej eurominci",
+       "ok": false
+      },
+      {
+       "title": "Slovakia and the green transition: a technological capability gap [Analytická štúdia č. 27]",
+       "ok": false
+      },
       {
        "title": "Správa o finančnej stabilite – november 2026",
        "ok": false
@@ -3259,23 +3287,11 @@
        "ok": true
       },
       {
-       "title": "Fauna a flóra na Slovensku – svišť vrchovský",
-       "ok": false
-      },
-      {
        "title": "Platby kartou v obchodoch tesne predbehli hotovosť, spotrebitelia v eurozóne chcú obe možnosti (v angličtine)",
        "ok": false
       },
       {
        "title": "Slovensko potrebuje sústrediť pozornosť na zdroje budúceho rastu",
-       "ok": false
-      },
-      {
-       "title": "Komuniké z 21. rokovania Bankovej rady NBS",
-       "ok": false
-      },
-      {
-       "title": "HOW IT WORKS / AKO TO FUNGUJE: Svet podľa Michala Černušáka nie je taký, ako sa na prvý pohľad zdá",
        "ok": false
       }
      ]
@@ -3395,15 +3411,16 @@
     }
    },
    "method": "feeds_a_mano+scraping",
-   "relevant": 6,
+   "relevant": 7,
    "watch": [
     {
      "url": "https://nbs.sk/en/banknotes-and-coins/euro-coins/issue-plan/",
      "http": 200,
      "lines": 144,
      "title": "Issuance schedule for commemorative and collector coins - Národná banka Slovenska",
-     "added": 0,
-     "removed": 0
+     "added": 1,
+     "removed": 1,
+     "ref": "8a0a1a08"
     }
    ]
   },
@@ -3448,7 +3465,7 @@
    ],
    "scrape": {
     "anchors": 57,
-    "accepted": 5,
+    "accepted": 4,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -3491,12 +3508,7 @@
      },
      {
       "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
-      "ok": true
-     },
-     {
-      "t": "Strieborná minca 20€ (2026) BU - Chránená krajinná oblasť Malé Karpaty",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-chranena-krajinna-oblast-male-karpaty",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
       "ok": true
      },
      {
@@ -3524,7 +3536,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142174,
+    "html_chars": 137019,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3537,7 +3549,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 5
+   "relevant": 4
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3785,9 +3797,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-11-25",
+     "newest": "2026-12-02",
      "relevant": 1,
      "sample": [
+      {
+       "title": "Latvijas Banka is issuing two licences to Depa Latvia SIA",
+       "ok": false
+      },
       {
        "title": "The Nordic-Baltic Macroprudential Forum (NBMF) has published a report on macroprudential capital requirements ",
        "ok": false
@@ -3822,10 +3838,6 @@
       },
       {
        "title": "Working paper: Causal Macroeconomic Effects of Public Investment",
-       "ok": false
-      },
-      {
-       "title": "Turning Europe's scale into impact",
        "ok": false
       }
      ]
@@ -3995,7 +4007,7 @@
     }
    ],
    "scrape": {
-    "anchors": 536,
+    "anchors": 538,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -4128,8 +4140,8 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 239589,
-    "skipped_menu": 505,
+    "html_chars": 240076,
+    "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
      "Euro banknotes",
@@ -4260,14 +4272,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4376,9 +4388,13 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-01",
+     "newest": "2026-12-02",
      "relevant": 0,
      "sample": [
+      {
+       "title": "49ème Festival du Cirque de Monte-Carlo et 14ème New Generation",
+       "ok": false
+      },
       {
        "title": "Climat : Monaco participe à la COP 31 des Nations Unies en Türkiye",
        "ok": false
@@ -4413,10 +4429,6 @@
       },
       {
        "title": "Visite de S.E. Mme Evelyne Genta à l’International University of Monaco aux côtés de représentants des Émirats",
-       "ok": false
-      },
-      {
-       "title": "Soirée autour de la campagne « Survivre aux violences »",
        "ok": false
       }
      ]
@@ -4468,7 +4480,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 431364,
+    "html_chars": 430729,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4611,7 +4623,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 898179,
+    "html_chars": 896693,
     "coin_filter": "news",
     "skipped_menu": 963
    },
