@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:18:47.652650+00:00",
+ "generated_at": "2026-12-04T08:03:56.074079+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
+     "seconds": 90.6,
      "earlier_attempts": [
       {
        "method": "POST",
@@ -29,7 +29,7 @@
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.4
+       "seconds": 90.5
       }
      ],
      "query": "por_celex"
@@ -241,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.508,17",
-     "€ 1.822,21",
-     "€ 1.657,28"
+     "€ 3.473,86",
+     "€ 1.804,39",
+     "€ 1.589,02"
     ],
     "coin_links": [
      {
@@ -385,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.508,17",
+      "t": "€ 3.473,86",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.822,21",
+      "t": "€ 1.804,39",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.657,28",
+      "t": "€ 1.589,02",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -414,7 +414,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156717,
+    "html_chars": 156815,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -705,7 +705,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286350,
+    "html_chars": 286344,
     "skipped_menu": 498,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -898,7 +898,7 @@
     ],
     "http": 200,
     "page_title": "Münze Deutschland | Startseite | Sammler- und Gedenkmünzen",
-    "html_chars": 113703,
+    "html_chars": 114920,
     "skipped_menu": 44,
     "skipped_menu_sample": [
      "Alle Münzen",
@@ -979,9 +979,21 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-02",
+     "newest": "2026-12-03",
      "relevant": 0,
      "sample": [
+      {
+       "title": "El Banco de España nombra a Alfonso Cárcamo como nuevo secretario general",
+       "ok": false
+      },
+      {
+       "title": "Conclusiones de la 64.ª reunión de la Junta General de la Junta Europea de Riesgo Sistémico del 26 de noviembr",
+       "ok": false
+      },
+      {
+       "title": "DG de Estabilidad Financiera, Regulación y Resolución. Informe de Estabilidad Financiera - Otoño de 2026",
+       "ok": false
+      },
       {
        "title": "El Banco de España designa una entidad de importancia sistémica mundial y establece su colchón de capital macr",
        "ok": false
@@ -1028,18 +1040,6 @@
       },
       {
        "title": "Nota informativa sobre autorizaciones tras la publicación del Real Decreto-ley 44/2026",
-       "ok": false
-      },
-      {
-       "title": "Resultados de la encuesta del BCE sobre las expectativas de los consumidores – octubre de 2026",
-       "ok": false
-      },
-      {
-       "title": "Avance de la balanza de pagos (octubre de 2026)",
-       "ok": false
-      },
-      {
-       "title": "Account of the monetary policy meeting of the Governing Council of the European Central Bank held in Frankfurt",
        "ok": false
       }
      ]
@@ -1200,6 +1200,12 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-04",
+     "http": 200,
+     "items": 213,
+     "relevant": 0
+    },
+    {
      "day": "2026-12-03",
      "http": 200,
      "items": 225,
@@ -1215,12 +1221,6 @@
      "day": "2026-12-01",
      "http": 200,
      "items": 258,
-     "relevant": 0
-    },
-    {
-     "day": "2026-11-30",
-     "http": 200,
-     "items": 266,
      "relevant": 0
     }
    ],
@@ -1293,7 +1293,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 182364,
+    "html_chars": 182255,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1750,7 +1750,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 466313,
+    "html_chars": 466798,
     "child_links": {
      "count": 314,
      "no_text": 62,
@@ -1875,7 +1875,7 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 125229,
+    "html_chars": 125350,
     "skipped_menu": 304,
     "skipped_menu_sample": [
      "Money, notes and coins",
@@ -2147,7 +2147,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133276,
+    "html_chars": 133342,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2209,6 +2209,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentino Garavani",
      "Nuove Emissioni Zecca dello Stato: la Divisionale 12 pezzi 2026 porta il fascino del Reverse Proof sulle 2 eur"
     ],
     "coin_links": [
@@ -2219,6 +2220,11 @@
       "menu": true
      },
      {
+      "t": "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentin",
+      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/03/zecca-dello-stato--due-monete-della-repubblica-italiana--celebrano-valentino-garavani",
+      "ok": false
+     },
+     {
       "t": "Nuove Emissioni Zecca dello Stato: la Divisionale 12 pezzi 2026 porta il fascino del Rever",
       "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/11/24/zecca-dello-stato--la-divisionale-12-pezzi-2026-porta-il-fascino-del-reverse-proof-sulle-2-euro",
       "ok": false
@@ -2226,7 +2232,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163695,
+    "html_chars": 163664,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2246,9 +2252,33 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-02",
+     "newest": "2026-12-04",
      "relevant": 0,
      "sample": [
+      {
+       "title": "\"Grâce à la réforme fiscale, nous voulons faire en sorte que le travail soit davantage récompensé\"",
+       "ok": false
+      },
+      {
+       "title": "La Chambre des députés donne son feu vert à dix projets d'infrastructure stratégiques",
+       "ok": false
+      },
+      {
+       "title": "Léon Gloden au Conseil \"Justice et affaires intérieures\" à Bruxelles",
+       "ok": false
+      },
+      {
+       "title": "Première partie de la visite de travail en République populaire de Chine: entrevue de Xavier Bettel avec son h",
+       "ok": false
+      },
+      {
+       "title": "L'Industrial Accelerator Act, le marché intérieur et les marchés publics au coeur du Conseil \"Compétitivité\" à",
+       "ok": false
+      },
+      {
+       "title": "Infections respiratoires: rétrospective de la semaine du 23 au 29 novembre 2026",
+       "ok": false
+      },
       {
        "title": "Landwirtschaftsdësch: soutenir une production agricole durable et renforcer la résilience alimentaire",
        "ok": false
@@ -2283,30 +2313,6 @@
       },
       {
        "title": "Présentation du paquet \"Indépendants – La liberté d'entreprendre. La sécurité pour avancer\"",
-       "ok": false
-      },
-      {
-       "title": "La liberté d'entreprendre, la sécurité pour avancer − le gouvernement renforce le soutien aux travailleurs ind",
-       "ok": false
-      },
-      {
-       "title": "Xavier Bettel au Conseil des Affaires étrangères dans sa formation \"Commerce\"",
-       "ok": false
-      },
-      {
-       "title": "Journée mondiale de lutte contre le sida: les nouvelles infections reculent globalement, mais le profil des pe",
-       "ok": false
-      },
-      {
-       "title": "50 ans de l'ADEM: un demi-siècle au service de l'emploi, des citoyens et des entreprises",
-       "ok": false
-      },
-      {
-       "title": "Vierte Ausgabe des \"Dag vun der Landwirtschaft\" mit Martine Hansen",
-       "ok": false
-      },
-      {
-       "title": "Assermentation de 12 agents au ministère de la Fonction publique",
        "ok": false
       }
      ]
@@ -2410,7 +2416,7 @@
     }
    ],
    "scrape": {
-    "anchors": 226,
+    "anchors": 229,
     "accepted": 20,
     "second_chance": 0,
     "detail_errors": 1,
@@ -2428,8 +2434,8 @@
      "Non European coins",
      "NGC Graded Foreign Coins",
      "Craft of Coin making",
-     "Silver Ducat “Pieckepoort” 2026 €149.95 Add to Cart",
-     "Silver Ducat “Bentheimerpoort” 2026 €139.95 Add to Cart"
+     "Silver Ducat “Groothoofdspoort” 2026 €149.95 Add to Cart",
+     "Silver Ducat “Pieckepoort” 2026 €149.95 Add to Cart"
     ],
     "coin_links": [
      {
@@ -2527,6 +2533,11 @@
       "ok": true
      },
      {
+      "t": "Silver Ducat “Groothoofdspoort” 2026 €149.95 Add to Cart",
+      "u": "https://www.royaldutchmint.com/silver-ducat-groothoofdspoort-2026",
+      "ok": false
+     },
+     {
       "t": "Silver Ducat “Pieckepoort” 2026 €149.95 Add to Cart",
       "u": "https://www.royaldutchmint.com/silver-ducat-pieckepoort-2026",
       "ok": false
@@ -2583,17 +2594,11 @@
       "u": "https://www.royaldutchmint.com/wonder-women-50-dollar-cents-in-coincard",
       "ok": false,
       "via": "attr"
-     },
-     {
-      "t": "Eise Eisinga Planetarium 5 Euro Coin 2026 UNC Quality in Coincard",
-      "u": "https://www.royaldutchmint.com/eise-eisinga-planetarium-5-euro-coin-2026-unc-quality-in-coincard",
-      "ok": true,
-      "via": "attr"
      }
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 646858,
+    "html_chars": 653940,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2668,9 +2673,13 @@
      "http": 200,
      "type": "application/rss+xml",
      "entries": 10,
-     "newest": "2026-11-16",
-     "relevant": 2,
+     "newest": "2026-12-03",
+     "relevant": 3,
      "sample": [
+      {
+       "title": "Gravadores portugueses e italianos vão partilhar projetos de design de moedas",
+       "ok": true
+      },
       {
        "title": "INCM marca presença no segundo Colóquio Internacional TREASURES",
        "ok": false
@@ -2706,16 +2715,12 @@
       {
        "title": "Imprensa Nacional participa no Festival FÓLIO 2026",
        "ok": false
-      },
-      {
-       "title": "Secretário de Estado da Presidência do Conselho de Ministros visita a INCM",
-       "ok": false
       }
      ]
     }
    ],
    "method": "feeds_a_mano",
-   "relevant": 2
+   "relevant": 3
   },
   "greece": {
    "name": "Bank of Greece",
@@ -2807,7 +2812,7 @@
    ],
    "scrape": {
     "anchors": 94,
-    "accepted": 6,
+    "accepted": 7,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -2815,6 +2820,11 @@
      "ECB: Coins"
     ],
     "coin_links": [
+     {
+      "t": "December 3, 2026 Results of tender for designing drafts of collector coins to be issued in",
+      "u": "https://www.bsi.si/en/media/posts/results-of-tender-for-designing-drafts-of-collector-coins-to-be-issued-in-2027",
+      "ok": true
+     },
      {
       "t": "August 6, 2026 Call for proposals for events to be commemorated by issuing occasional coin",
       "u": "https://www.bsi.si/en/media/posts/call-for-proposals-for-events-to-be-commemorated-by-issuing-occasional-coins-3",
@@ -2858,7 +2868,7 @@
     ],
     "http": 200,
     "page_title": "Numismatics | Banka Slovenije",
-    "html_chars": 242087,
+    "html_chars": 242149,
     "coin_filter": "news",
     "skipped_menu": 25,
     "child_links": {
@@ -2893,7 +2903,7 @@
     }
    },
    "method": "scraping",
-   "relevant": 6
+   "relevant": 7
   },
   "cyprus": {
    "name": "Central Bank of Cyprus",
@@ -2940,7 +2950,7 @@
     }
    ],
    "scrape": {
-    "anchors": 822,
+    "anchors": 823,
     "accepted": 22,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3145,7 +3155,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 464472,
+    "html_chars": 464994,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3153,9 +3163,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 797,
-     "no_text": 796,
+     "count": 798,
+     "no_text": 797,
      "sample": [
+      {
+       "t": "",
+       "u": "tatistics-on-interest-rates-applied-by-banking-institutions-03-12-2026"
+      },
       {
        "t": "",
        "u": "uncements/ship-management-survey-for-the-first-half-of-2026-30-11-2026"
@@ -3175,10 +3189,6 @@
       {
        "t": "",
        "u": "tralbank.cy/en/announcements/foreign-direct-investment-2025-20-11-2026"
-      },
-      {
-       "t": "",
-       "u": "-bank-of-cyprus-balance-sheet-as-at-the-end-of-october-2026-18-11-2026"
       }
      ]
     }
@@ -3411,16 +3421,15 @@
     }
    },
    "method": "feeds_a_mano+scraping",
-   "relevant": 7,
+   "relevant": 6,
    "watch": [
     {
      "url": "https://nbs.sk/en/banknotes-and-coins/euro-coins/issue-plan/",
      "http": 200,
      "lines": 144,
      "title": "Issuance schedule for commemorative and collector coins - Národná banka Slovenska",
-     "added": 1,
-     "removed": 1,
-     "ref": "8a0a1a08"
+     "added": 0,
+     "removed": 0
     }
    ]
   },
@@ -3536,7 +3545,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 137019,
+    "html_chars": 137052,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3797,9 +3806,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-02",
+     "newest": "2026-12-03",
      "relevant": 1,
      "sample": [
+      {
+       "title": "Working paper: Measuring Firms’ Latent Demand for External Finance with Linked Survey and Administrative Data",
+       "ok": false
+      },
       {
        "title": "Latvijas Banka is issuing two licences to Depa Latvia SIA",
        "ok": false
@@ -3834,10 +3847,6 @@
       },
       {
        "title": "​The EBA appoints Kristīne Černaja-Mežmale as its new Vice-Chair (eba.europa.eu)",
-       "ok": false
-      },
-      {
-       "title": "Working paper: Causal Macroeconomic Effects of Public Investment",
        "ok": false
       }
      ]
@@ -4140,7 +4149,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240076,
+    "html_chars": 240078,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4272,21 +4281,21 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4298,7 +4307,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 44363
+    "html_chars": 33902
    },
    "method": "scraping",
    "relevant": 0
@@ -4388,9 +4397,25 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-02",
+     "newest": "2026-12-03",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Adoption du projet de loi relatif à l’imposition minimale des groupes d’entreprises multinationales",
+       "ok": false
+      },
+      {
+       "title": "La Principauté se dote d’une loi qui garantit aux créateurs artistiques un environnement protecteur",
+       "ok": false
+      },
+      {
+       "title": "Isabelle BERRO-AMADEÏ participe au Forum Economique International de Tokyo",
+       "ok": false
+      },
+      {
+       "title": "Soirée de gala « Monaco » à Tokyo le 30 novembre 2026",
+       "ok": false
+      },
       {
        "title": "49ème Festival du Cirque de Monte-Carlo et 14ème New Generation",
        "ok": false
@@ -4413,22 +4438,6 @@
       },
       {
        "title": "Priorité nationale : la Commission mixte d'orientation et d'accompagnement est instituée, les vacances d'emplo",
-       "ok": false
-      },
-      {
-       "title": "Monaco et le Conseil de l’Europe prolongent leur coopération en faveur de la protection des enfants dans l’env",
-       "ok": false
-      },
-      {
-       "title": "Union pour la Méditerranée : Monaco participe au 11ème Forum régional à Barcelone",
-       "ok": false
-      },
-      {
-       "title": "BEKING Monaco 2026 : quels aménagements routiers sont prévus ?",
-       "ok": false
-      },
-      {
-       "title": "Visite de S.E. Mme Evelyne Genta à l’International University of Monaco aux côtés de représentants des Émirats",
        "ok": false
       }
      ]
@@ -4462,7 +4471,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:222: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4480,7 +4489,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 430729,
+    "html_chars": 433032,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4615,17 +4624,25 @@
     }
    ],
    "scrape": {
-    "anchors": 998,
+    "anchors": 996,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
+    "rejected_sample": [
+     "El Govern destina més d’1,3 milions d’euros a recuperar 22 espècies de fauna en perill d’extinció"
+    ],
+    "coin_links": [
+     {
+      "t": "El Govern destina més d’1,3 milions d’euros a recuperar 22 espècies de fauna en perill d’e",
+      "u": "https://www.govern.ad/ca/w/el-govern-destina-mes-d-1-3-milions-d-euros-a-recuperar-22-especies-de-fauna-en-perill-d-extincio",
+      "ok": false
+     }
+    ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 896693,
+    "html_chars": 890605,
     "coin_filter": "news",
-    "skipped_menu": 963
+    "skipped_menu": 962
    },
    "method": "scraping",
    "relevant": 0
