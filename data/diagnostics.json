@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:03:56.074079+00:00",
+ "generated_at": "2026-12-04T20:56:55.922257+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -16,7 +16,7 @@
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
+       "seconds": 90.6
       }
      ],
      "query": "por_titulo"
@@ -24,12 +24,12 @@
     {
      "method": "GET",
      "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.5,
+     "seconds": 90.6,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
+       "seconds": 90.6
       }
      ],
      "query": "por_celex"
@@ -44,77 +44,75 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 200,
-     "type": "application/rss+xml; charset=utf-8",
-     "entries": 30,
-     "newest": "2026-10-14",
-     "relevant": 0,
-     "sample": [
-      {
-       "title": "35 years of the Erasmus programme - Finland",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovakia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovenia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Portugal",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Austria",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Netherlands",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Malta",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Luxembourg",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Lithuania",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Latvia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Cyprus",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Italy",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - France",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Spain",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Greece",
-       "ok": true
-      }
-     ],
-     "skipped_old": 30
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss.xml",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/atom.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
     }
    ],
-   "method": "feeds_a_mano",
+   "section_http": 200,
+   "section_title": "Commemorative coins - Economy and Finance - European Commission",
+   "link_feeds": [],
+   "scrape": {
+    "anchors": 82,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [
+     {
+      "t": "Euro coins and notes",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Commemorative coins - Economy and Finance - European Commission",
+    "html_chars": 156077,
+    "coin_filter": "news",
+    "skipped_menu": 36,
+    "skipped_menu_sample": [
+     "Euro coins and notes",
+     "Euro coins"
+    ]
+   },
+   "method": "scraping",
    "relevant": 0
   },
   "ecb": {
@@ -127,9 +125,17 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-02",
+     "newest": "2026-12-04",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal inst",
+       "ok": false
+      },
+      {
+       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+       "ok": false
+      },
       {
        "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
        "ok": false
@@ -180,14 +186,6 @@
       },
       {
        "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-       "ok": false
-      },
-      {
-       "title": "Card payments edge past cash in shops; euro area consumers want both",
-       "ok": false
-      },
-      {
-       "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
        "ok": false
       }
      ]
@@ -241,9 +239,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.473,86",
-     "€ 1.804,39",
-     "€ 1.589,02"
+     "€ 3.605,19",
+     "€ 1.872,61",
+     "€ 1.653,49"
     ],
     "coin_links": [
      {
@@ -385,17 +383,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.473,86",
+      "t": "€ 3.605,19",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.804,39",
+      "t": "€ 1.872,61",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.589,02",
+      "t": "€ 1.653,49",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -560,9 +558,13 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-02",
+     "newest": "2026-12-04",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Invitation to bid – Reopening Treasury discount paper of the Federal Republic of Germany (Unverzinsliche Schat",
+       "ok": false
+      },
       {
        "title": "Announcement of auction – Reopening of Federal Treasury notes",
        "ok": false
@@ -597,10 +599,6 @@
       },
       {
        "title": "Invitation to bid – Federal Treasury discount paper (Bubills)",
-       "ok": false
-      },
-      {
-       "title": "Funded Pensions: A Game Changer for Society | Guest Lecture at the Centre for Central Banking, Frankfurt Schoo",
        "ok": false
       }
      ]
@@ -921,53 +919,106 @@
    "feeds_tried": [
     {
      "url": "https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Pressemitteilungen/RSSPressemitteilungen.xml",
-     "http": 503,
-     "type": "text/html",
-     "entries": 0
-    },
-    {
-     "url": "https://www.bundesfinanzministerium.de/rss.xml",
-     "http": 503,
-     "type": "text/html",
-     "entries": 0
-    },
-    {
-     "url": "https://www.bundesfinanzministerium.de/feed",
-     "http": 503,
-     "type": "text/html",
-     "entries": 0
-    },
-    {
-     "url": "https://www.bundesfinanzministerium.de/feed.xml",
-     "http": 503,
-     "type": "text/html",
-     "entries": 0
-    },
-    {
-     "url": "https://www.bundesfinanzministerium.de/rss",
-     "http": 503,
-     "type": "text/html",
-     "entries": 0
-    },
-    {
-     "url": "https://www.bundesfinanzministerium.de/atom.xml",
-     "http": 503,
-     "type": "text/html",
-     "entries": 0
+     "http": 200,
+     "type": "text/xml;charset=utf-8",
+     "entries": 20,
+     "newest": "2026-12-03",
+     "relevant": 3,
+     "sample": [
+      {
+       "title": "37. Sitzung des Stabilitätsrates am 3. Dezember 2026",
+       "ok": false
+      },
+      {
+       "title": "Erfolgreicher Abschluss des Deutschen Aufbau- und Resilienzplans",
+       "ok": false
+      },
+      {
+       "title": "Fokus auf Wachstum und Innovation: Investitions- und Innovationsbeirat übergibt zweiten Bericht an Bundesfinan",
+       "ok": false
+      },
+      {
+       "title": "Sonderpostwertzeichenprogramm 2028",
+       "ok": false
+      },
+      {
+       "title": "Bundesregierung beschließt erste Finanzbildungsstrategie des Bundes: Mehr Finanzkompetenz für mehr Chancengere",
+       "ok": false
+      },
+      {
+       "title": "Stabile Entwicklung 2026, insgesamt keine Spielräume in 2027 und weiterhin Konsolidierungsbedarf",
+       "ok": false
+      },
+      {
+       "title": "Sonderpostwertzeichen „Immaterielles Kulturerbe -Spitzenklöppeln\"",
+       "ok": false
+      },
+      {
+       "title": "Gemeinsames Eckpunktepapier des Bundes und der Energieministerkonferenz zur Finanzierung von Stromverteil- und",
+       "ok": false
+      },
+      {
+       "title": "Bundeskabinett bringt Gesetzentwurf für Zuckergetränkesteuer auf den Weg",
+       "ok": false
+      },
+      {
+       "title": "36. Sitzung des Stabilitätsrates am 12. Oktober 2026",
+       "ok": false
+      },
+      {
+       "title": "50-Euro-Sammlermünze „Alle Jahre wieder“",
+       "ok": true
+      },
+      {
+       "title": "100-Euro-Sammlermünze „Dies Buch gehört dem König“",
+       "ok": true
+      },
+      {
+       "title": "2-Euro-Gedenkmünze „Hans-Dietrich Genscher“",
+       "ok": true
+      },
+      {
+       "title": "Digitale Belege und digitale Kassen: Bundesregierung baut Bürokratie ab und bekämpft Steuerhinterziehung",
+       "ok": false
+      },
+      {
+       "title": "Bund und Berlin unterzeichnen neuen Hauptstadtfinanzierungsvertrag",
+       "ok": false
+      }
+     ]
     }
    ],
-   "section_error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/pressemitteilungen.html",
    "scrape": {
-    "anchors": 0,
+    "anchors": 176,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [],
-    "coin_links": [],
-    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/pressemitteilungen.html"
+    "coin_links": [
+     {
+      "t": "Zurück Briefmarken & Sammlermünzen Weiter",
+      "u": "https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/Web/DE/Themen/Briefmarken-Sammlermuenzen/briefmarken-sammlermuenzen.html",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Sammlermünzen",
+      "u": "https://www.bundesfinanzministerium.de/Web/DE/Presse/Pressemitteilungen/Web/DE/Themen/Briefmarken-Sammlermuenzen/Sammlermuenzen/sammlermuenzen.html",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Bundesfinanzministerium  - Pressemitteilungen",
+    "html_chars": 224526,
+    "skipped_menu": 141,
+    "skipped_menu_sample": [
+     "Zurück Briefmarken & Sammlermünzen Weiter",
+     "Sammlermünzen"
+    ]
    },
-   "method": "scraping",
-   "relevant": 0
+   "method": "feeds_a_mano+scraping",
+   "relevant": 3
   },
   "spain_bde": {
    "name": "Banco de España",
@@ -992,6 +1043,18 @@
       },
       {
        "title": "DG de Estabilidad Financiera, Regulación y Resolución. Informe de Estabilidad Financiera - Otoño de 2026",
+       "ok": false
+      },
+      {
+       "title": "Firma de convenio de colaboración entre el Ayuntamiento de Barcelona y el Banco de España",
+       "ok": false
+      },
+      {
+       "title": "David López Salido. Presentación del Observatorio Trimestral del Mercado Laboral 2026-T3",
+       "ok": false
+      },
+      {
+       "title": "José Luis Escrivá. Cercle Financer “Espanya i Europa, en els grans reptes econòmics”",
        "ok": false
       },
       {
@@ -1028,18 +1091,6 @@
       },
       {
        "title": "Comunicado de la Comisión Ejecutiva del Banco de España",
-       "ok": false
-      },
-      {
-       "title": "Decisiones adoptadas por el Consejo de Gobierno del BCE (distintas de las decisiones por las que se establecen",
-       "ok": false
-      },
-      {
-       "title": "El Banco de España, el FMI y el BID debaten en Sevilla sobre política fiscal, inflación y sostenibilidad de la",
-       "ok": false
-      },
-      {
-       "title": "Nota informativa sobre autorizaciones tras la publicación del Real Decreto-ley 44/2026",
        "ok": false
       }
      ]
@@ -1293,7 +1344,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 182255,
+    "html_chars": 180694,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1750,7 +1801,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 466798,
+    "html_chars": 466966,
     "child_links": {
      "count": 314,
      "no_text": 62,
@@ -2147,7 +2198,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133342,
+    "html_chars": 133372,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2256,6 +2307,30 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "125 ans de la Sécurité sociale au Luxembourg: un anniversaire placé sous le signe de la solidarité et de l'ave",
+       "ok": false
+      },
+      {
+       "title": "Elisabeth Margue a participé au Conseil \"Justice et affaires intérieures\" à Bruxelles",
+       "ok": false
+      },
+      {
+       "title": "Résumé des travaux du 4 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Stéphanie Obertin à Bruxelles et à Munich: renforcer la coopération européenne en matière de recherche et d'in",
+       "ok": false
+      },
+      {
+       "title": "Ried vum Luc Frieden am Kader vum 125. Anniversaire vun der Sécurité sociale",
+       "ok": false
+      },
+      {
+       "title": "La Journée de la simplification 2026 : Un espace d’échange et de co-création au service d’une administration s",
+       "ok": false
+      },
+      {
        "title": "\"Grâce à la réforme fiscale, nous voulons faire en sorte que le travail soit davantage récompensé\"",
        "ok": false
       },
@@ -2289,30 +2364,6 @@
       },
       {
        "title": "Réseau RGTR – adaptations des horaires sur 23 lignes à partir du 13 décembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Inscription des coutumes et traditions autour de la fête de la Sainte-Barbe sur la Liste représentative du pat",
-       "ok": false
-      },
-      {
-       "title": "Xavier Bettel au Sommet des Exécutifs de la Grande Région à Namur",
-       "ok": false
-      },
-      {
-       "title": "Le Luxembourg soumet à la Commission européenne sa feuille de route nationale révisée pour la Décennie numériq",
-       "ok": false
-      },
-      {
-       "title": "Elisabeth Margue au Conseil \"Transports, télécommunications et énergie\" de l'Union européenne à Bruxelles",
-       "ok": false
-      },
-      {
-       "title": "Lancement d'une consultation publique sur le projet de Plan national de rénovation des bâtiments",
-       "ok": false
-      },
-      {
-       "title": "Présentation du paquet \"Indépendants – La liberté d'entreprendre. La sécurité pour avancer\"",
        "ok": false
       }
      ]
@@ -3517,7 +3568,7 @@
      },
      {
       "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
-      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
       "ok": true
      },
      {
@@ -3545,7 +3596,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 137052,
+    "html_chars": 137021,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3747,7 +3798,7 @@
     ],
     "http": 200,
     "page_title": "Eesti Pank",
-    "html_chars": 146450,
+    "html_chars": 146474,
     "coin_filter": "news",
     "skipped_menu": 5,
     "child_links": {
@@ -4281,21 +4332,21 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4397,9 +4448,25 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-03",
+     "newest": "2026-12-04",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Avec le compte épargne-temps, la Principauté renforce la dimension sociale dans l’organisation du travail au s",
+       "ok": false
+      },
+      {
+       "title": "GRECO : adoption du premier rapport de conformité de la Principauté de Monaco au titre du cinquième cycle d’év",
+       "ok": false
+      },
+      {
+       "title": "Soirée officielle « Monaco » à Kyoto le 2 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "3ème édition d’Handipact : La Principauté poursuit son engagement en faveur de l’inclusion",
+       "ok": false
+      },
       {
        "title": "Adoption du projet de loi relatif à l’imposition minimale des groupes d’entreprises multinationales",
        "ok": false
@@ -4422,22 +4489,6 @@
       },
       {
        "title": "Climat : Monaco participe à la COP 31 des Nations Unies en Türkiye",
-       "ok": false
-      },
-      {
-       "title": "Le Père Noël a ouvert son secrétariat à La Poste Monaco",
-       "ok": false
-      },
-      {
-       "title": "Les Services de l’État mobilisés pour nettoyer les fonds marins de la Digue Rainier III",
-       "ok": false
-      },
-      {
-       "title": "Appels et courriels frauduleux : la Sûreté Publique appelle à la vigilance",
-       "ok": false
-      },
-      {
-       "title": "Priorité nationale : la Commission mixte d'orientation et d'accompagnement est instituée, les vacances d'emplo",
        "ok": false
       }
      ]
@@ -4471,7 +4522,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:222: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4489,7 +4540,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 433032,
+    "html_chars": 434495,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4628,19 +4679,11 @@
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [
-     "El Govern destina més d’1,3 milions d’euros a recuperar 22 espècies de fauna en perill d’extinció"
-    ],
-    "coin_links": [
-     {
-      "t": "El Govern destina més d’1,3 milions d’euros a recuperar 22 espècies de fauna en perill d’e",
-      "u": "https://www.govern.ad/ca/w/el-govern-destina-mes-d-1-3-milions-d-euros-a-recuperar-22-especies-de-fauna-en-perill-d-extincio",
-      "ok": false
-     }
-    ],
+    "rejected_sample": [],
+    "coin_links": [],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 890605,
+    "html_chars": 892064,
     "coin_filter": "news",
     "skipped_menu": 962
    },
