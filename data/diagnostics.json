@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:56:55.922257+00:00",
+ "generated_at": "2026-12-05T07:43:57.379646+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -10,26 +10,30 @@
    "sparql": [
     {
      "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.6,
+     "http": 502,
+     "seconds": 0.1,
+     "body_head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n",
      "earlier_attempts": [
       {
        "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
+       "http": 502,
+       "seconds": 0.6,
+       "body_head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
       }
      ],
      "query": "por_titulo"
     },
     {
      "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.6,
+     "http": 502,
+     "seconds": 0.1,
+     "body_head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n",
      "earlier_attempts": [
       {
        "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
+       "http": 502,
+       "seconds": 0.1,
+       "body_head": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
       }
      ],
      "query": "por_celex"
@@ -56,8 +60,8 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
      "entries": 0
     },
     {
@@ -239,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.605,19",
-     "€ 1.872,61",
-     "€ 1.653,49"
+     "€ 3.628,04",
+     "€ 1.884,47",
+     "€ 1.669,25"
     ],
     "coin_links": [
      {
@@ -383,17 +387,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.605,19",
+      "t": "€ 3.628,04",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.872,61",
+      "t": "€ 1.884,47",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.653,49",
+      "t": "€ 1.669,25",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -1251,6 +1255,12 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-05",
+     "http": 200,
+     "items": 236,
+     "relevant": 0
+    },
+    {
      "day": "2026-12-04",
      "http": 200,
      "items": 213,
@@ -1266,12 +1276,6 @@
      "day": "2026-12-02",
      "http": 200,
      "items": 162,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-01",
-     "http": 200,
-     "items": 258,
      "relevant": 0
     }
    ],
@@ -1344,7 +1348,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180694,
+    "html_chars": 180691,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1801,7 +1805,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 466966,
+    "html_chars": 466878,
     "child_links": {
      "count": 314,
      "no_text": 62,
@@ -2307,10 +2311,6 @@
      "relevant": 0,
      "sample": [
       {
-       "title": "125 ans de la Sécurité sociale au Luxembourg: un anniversaire placé sous le signe de la solidarité et de l'ave",
-       "ok": false
-      },
-      {
        "title": "Elisabeth Margue a participé au Conseil \"Justice et affaires intérieures\" à Bruxelles",
        "ok": false
       },
@@ -2364,6 +2364,10 @@
       },
       {
        "title": "Réseau RGTR – adaptations des horaires sur 23 lignes à partir du 13 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Inscription des coutumes et traditions autour de la fête de la Sainte-Barbe sur la Liste représentative du pat",
        "ok": false
       }
      ]
@@ -3596,7 +3600,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 137021,
+    "html_chars": 137022,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -4200,7 +4204,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240078,
+    "html_chars": 240080,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4332,14 +4336,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4358,7 +4362,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33902
+    "html_chars": 44363
    },
    "method": "scraping",
    "relevant": 0
@@ -4460,11 +4464,11 @@
        "ok": false
       },
       {
-       "title": "Soirée officielle « Monaco » à Kyoto le 2 décembre 2026",
+       "title": "3ème édition d’Handipact : La Principauté poursuit son engagement en faveur de l’inclusion",
        "ok": false
       },
       {
-       "title": "3ème édition d’Handipact : La Principauté poursuit son engagement en faveur de l’inclusion",
+       "title": "Soirée officielle « Monaco » à Kyoto le 2 décembre 2026",
        "ok": false
       },
       {
@@ -4522,7 +4526,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:161: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4540,7 +4544,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 434495,
+    "html_chars": 433997,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4683,7 +4687,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 892064,
+    "html_chars": 893550,
     "coin_filter": "news",
     "skipped_menu": 962
    },
