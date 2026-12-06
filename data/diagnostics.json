@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:33:29.250605+00:00",
+ "generated_at": "2026-12-06T07:32:54.429205+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 77.5,
+     "seconds": 61.5,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,16 +28,9 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "GET",
+     "method": "POST",
      "http": 200,
-     "seconds": 50.3,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
-      }
-     ],
+     "seconds": 49.3,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -714,7 +707,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286350,
+    "html_chars": 286344,
     "skipped_menu": 498,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1262,6 +1255,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-06",
+     "http": 404
+    },
+    {
      "day": "2026-12-05",
      "http": 200,
      "items": 236,
@@ -1277,12 +1274,6 @@
      "day": "2026-12-03",
      "http": 200,
      "items": 225,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-02",
-     "http": 200,
-     "items": 162,
      "relevant": 0
     }
    ],
@@ -1355,7 +1346,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180694,
+    "html_chars": 180695,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1812,7 +1803,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 466546,
+    "html_chars": 467218,
     "child_links": {
      "count": 314,
      "no_text": 62,
@@ -2294,7 +2285,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163714,
+    "html_chars": 163689,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2317,10 +2308,6 @@
      "newest": "2026-12-04",
      "relevant": 0,
      "sample": [
-      {
-       "title": "125 ans de la Sécurité sociale au Luxembourg: un anniversaire placé sous le signe de la solidarité et de l'ave",
-       "ok": false
-      },
       {
        "title": "Elisabeth Margue a participé au Conseil \"Justice et affaires intérieures\" à Bruxelles",
        "ok": false
@@ -2375,6 +2362,10 @@
       },
       {
        "title": "Réseau RGTR – adaptations des horaires sur 23 lignes à partir du 13 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Inscription des coutumes et traditions autour de la fête de la Sainte-Barbe sur la Liste représentative du pat",
        "ok": false
       }
      ]
@@ -3607,7 +3598,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 138806,
+    "html_chars": 138805,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -4211,7 +4202,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240003,
+    "html_chars": 240079,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4343,7 +4334,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
@@ -4357,7 +4348,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4369,7 +4360,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33902
+    "html_chars": 44363
    },
    "method": "scraping",
    "relevant": 0
@@ -4533,7 +4524,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:159: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4551,7 +4542,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 434398,
+    "html_chars": 433990,
     "skipped_menu": 30
    },
    "method": "scraping",
