@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:54:42.902575+00:00",
+ "generated_at": "2026-12-09T20:58:56.220677+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 61.4,
+     "seconds": 43.0,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 49.6,
+     "seconds": 32.5,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -46,77 +46,75 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 200,
-     "type": "application/rss+xml; charset=utf-8",
-     "entries": 30,
-     "newest": "2026-10-14",
-     "relevant": 0,
-     "sample": [
-      {
-       "title": "35 years of the Erasmus programme - Finland",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovakia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovenia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Portugal",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Austria",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Netherlands",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Malta",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Luxembourg",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Lithuania",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Latvia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Cyprus",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Italy",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - France",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Spain",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Greece",
-       "ok": true
-      }
-     ],
-     "skipped_old": 30
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/atom.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
     }
    ],
-   "method": "feeds_a_mano",
+   "section_http": 200,
+   "section_title": "Commemorative coins - Economy and Finance - European Commission",
+   "link_feeds": [],
+   "scrape": {
+    "anchors": 82,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [
+     {
+      "t": "Euro coins and notes",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Commemorative coins - Economy and Finance - European Commission",
+    "html_chars": 156076,
+    "coin_filter": "news",
+    "skipped_menu": 36,
+    "skipped_menu_sample": [
+     "Euro coins and notes",
+     "Euro coins"
+    ]
+   },
+   "method": "scraping",
    "relevant": 0
   },
   "ecb": {
@@ -129,9 +127,13 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-08",
+     "newest": "2026-12-09",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+       "ok": false
+      },
       {
        "title": "Philip R. Lane: Interview with Le Monde",
        "ok": false
@@ -187,10 +189,6 @@
       {
        "title": "ECB Consumer Expectations Survey results – October 2026",
        "ok": false
-      },
-      {
-       "title": "Meeting of 28-29 October 2026",
-       "ok": false
       }
      ]
     }
@@ -243,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.585,10",
-     "€ 1.862,17",
-     "€ 1.624,06"
+     "€ 3.619,11",
+     "€ 1.879,84",
+     "€ 1.653,26"
     ],
     "coin_links": [
      {
@@ -387,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.585,10",
+      "t": "€ 3.619,11",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.862,17",
+      "t": "€ 1.879,84",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.624,06",
+      "t": "€ 1.653,26",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -416,7 +414,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156928,
+    "html_chars": 156830,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -562,9 +560,13 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-08",
+     "newest": "2026-12-09",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Have you done a good job, Mr Nagel? | Interview with WirtschaftsWoche",
+       "ok": false
+      },
       {
        "title": "Reopening of Federal Treasury notes – Auction result",
        "ok": false
@@ -599,10 +601,6 @@
       },
       {
        "title": "Federal Treasury discount paper (Bubills) – Auction result",
-       "ok": false
-      },
-      {
-       "title": "Invitation to bid for 3-months Bills of the European Stability Mechanism (ESM)",
        "ok": false
       }
      ]
@@ -707,7 +705,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286030,
+    "html_chars": 286036,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -981,9 +979,21 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-03",
+     "newest": "2026-12-09",
      "relevant": 0,
      "sample": [
+      {
+       "title": "El Banco de España y el Ayuntamiento de Barcelona impulsarán un Polo de Actividad Económica especializado en f",
+       "ok": false
+      },
+      {
+       "title": "Estado financiero consolidado del Eurosistema a 4 de diciembre de 2026",
+       "ok": false
+      },
+      {
+       "title": "Entrevista al director general de Operaciones, Mercados y Sistemas de Pago en Diario de Avisos",
+       "ok": false
+      },
       {
        "title": "El Banco de España nombra a Alfonso Cárcamo como nuevo secretario general",
        "ok": false
@@ -1030,18 +1040,6 @@
       },
       {
        "title": "El Banco de España explica en Tenerife el euro digital y sus beneficios para la ciudadanía",
-       "ok": false
-      },
-      {
-       "title": "Gobernador. Banco de España 9th Annual Research Conference",
-       "ok": false
-      },
-      {
-       "title": "La capacidad de financiación de la economía española se situó en septiembre de 2026 en el 3,6% del PIB",
-       "ok": false
-      },
-      {
-       "title": "Comunicado de la Comisión Ejecutiva del Banco de España",
        "ok": false
       }
      ]
@@ -1203,7 +1201,9 @@
    "boe": [
     {
      "day": "2026-12-09",
-     "http": 404
+     "http": 200,
+     "items": 204,
+     "relevant": 0
     },
     {
      "day": "2026-12-08",
@@ -1636,6 +1636,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "semeuse les mythes de l or monnaie de 5 000eur en or cresus qualite bu millesime 2026",
      "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la Monnaie de Paris co",
      "Nouveauté 2025-2026 Histoire de l'automobile L’histoire de l’automobile s’écrit aussi en monnaies. Lancée en 2",
      "Nouveauté 2019-...-2026 UNESCO : Patrimoine Mondial La collection UNESCO Patrimoine Mondial nous fait voyager ",
@@ -1693,6 +1694,12 @@
       "menu": true
      },
      {
+      "t": "semeuse les mythes de l or monnaie de 5 000eur en or cresus qualite bu millesime 2026",
+      "u": "https://www.monnaiedeparis.fr/fr/semeuse-les-mythes-de-l-or-monnaie-de-5-000eur-en-or-cresus-qualite-bu-millesime-2026",
+      "ok": false,
+      "via": "slug"
+     },
+     {
       "t": "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la",
       "u": "https://www.monnaiedeparis.fr/batman",
       "ok": false
@@ -1723,11 +1730,6 @@
       "ok": true
      },
      {
-      "t": "Semeuse - Les Mythes de l'Or Monnaie de 5 000€ en Or - Crésus - Qualité BU Millésime 2026",
-      "u": "https://www.monnaiedeparis.fr/fr/semeuse-les-mythes-de-l-or-monnaie-de-5-000eur-en-or-cresus-qualite-bu-millesime-2026",
-      "ok": true
-     },
-     {
       "t": "L'Odyssée Spatiale avec Thomas Pesquet Monnaie 25€ Argent 2 Oz Connectée - Qualité BE Mill",
       "u": "https://www.monnaiedeparis.fr/fr/l-odyssee-spatiale-avec-thomas-pesquet-monnaie-25eur-argent-2-oz-connectee-qualite-be-millesime-2025",
       "ok": false
@@ -1746,7 +1748,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 468273,
+    "html_chars": 468381,
     "child_links": {
      "count": 317,
      "no_text": 63,
@@ -1832,7 +1834,7 @@
     }
    ],
    "scrape": {
-    "anchors": 312,
+    "anchors": 311,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1871,8 +1873,8 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 125350,
-    "skipped_menu": 304,
+    "html_chars": 124722,
+    "skipped_menu": 303,
     "skipped_menu_sample": [
      "Money, notes and coins",
      "Single Euro Payments Area",
@@ -2143,7 +2145,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133379,
+    "html_chars": 133495,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2228,7 +2230,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163689,
+    "html_chars": 163341,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2248,11 +2250,23 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-08",
+     "newest": "2026-12-09",
      "relevant": 0,
      "sample": [
       {
-       "title": "Martine Deprez participe au Conseil EPSCO dédié à la santé.",
+       "title": "Luc Frieden à la conférence \"Humanity in War\" en Jordanie, et en visite officielle au Bahreïn",
+       "ok": false
+      },
+      {
+       "title": "9e réunion de la Commission intergouvernementale franco-luxembourgeoise pour le renforcement de la coopération",
+       "ok": false
+      },
+      {
+       "title": "Lex Delles renforce les relations entre le Luxembourg et le groupe Buzzi à Milan",
+       "ok": false
+      },
+      {
+       "title": "Martine Deprez au Conseil EPSCO dédié à la santé",
        "ok": false
       },
       {
@@ -2297,18 +2311,6 @@
       },
       {
        "title": "Elisabeth Margue a participé au Conseil \"Justice et affaires intérieures\" à Bruxelles",
-       "ok": false
-      },
-      {
-       "title": "Résumé des travaux du 4 décembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Stéphanie Obertin à Bruxelles et à Munich: renforcer la coopération européenne en matière de recherche et d'in",
-       "ok": false
-      },
-      {
-       "title": "Ried vum Luc Frieden am Kader vum 125. Anniversaire vun der Sécurité sociale",
        "ok": false
       }
      ]
@@ -2594,7 +2596,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 652504,
+    "html_chars": 652503,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2946,7 +2948,7 @@
     }
    ],
    "scrape": {
-    "anchors": 823,
+    "anchors": 824,
     "accepted": 22,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3151,7 +3153,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 464907,
+    "html_chars": 465333,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3159,9 +3161,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 798,
-     "no_text": 797,
+     "count": 799,
+     "no_text": 798,
      "sample": [
+      {
+       "t": "",
+       "u": "entralbank.cy/en/announcements/cir-statistics-november-2026-09-12-2026"
+      },
       {
        "t": "",
        "u": "ntralbank.cy/en/announcements/basic-banking-services-access-08-12-2026"
@@ -3181,10 +3187,6 @@
       {
        "t": "",
        "u": "s://www.centralbank.cy/en/announcements/npls-31-august-2026-25-11-2026"
-      },
-      {
-       "t": "",
-       "u": "tps://www.centralbank.cy/en/announcements/governor-insights-23-11-2026"
       }
      ]
     }
@@ -3257,9 +3259,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-03",
+     "newest": "2026-12-09",
      "relevant": 1,
      "sample": [
+      {
+       "title": "Reach me if you can: How a better survey design improves the measurement of wealth inequality [Analytická štúd",
+       "ok": false
+      },
       {
        "title": "Fauna a flóra na Slovensku – svišť vrchovský",
        "ok": false
@@ -3294,10 +3300,6 @@
       },
       {
        "title": "Platby kartou v obchodoch tesne predbehli hotovosť, spotrebitelia v eurozóne chcú obe možnosti (v angličtine)",
-       "ok": false
-      },
-      {
-       "title": "Slovensko potrebuje sústrediť pozornosť na zdroje budúceho rastu",
        "ok": false
       }
      ]
@@ -3394,7 +3396,7 @@
     ],
     "http": 200,
     "page_title": "Upcoming coin issues - Národná banka Slovenska",
-    "html_chars": 151980,
+    "html_chars": 151967,
     "coin_filter": "news",
     "skipped_menu": 12,
     "skipped_menu_sample": [
@@ -3433,144 +3435,40 @@
    "name": "Mincovňa Kremnica",
    "country": "SK",
    "section_url": "https://www.mint.sk/",
-   "section_http": 200,
-   "section_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-   "link_feeds": [],
+   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe6956926c0>, 'C",
    "feeds_tried": [
     {
      "url": "https://www.mint.sk/rss.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc3d"
     },
     {
      "url": "https://www.mint.sk/feed",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc27e0>"
     },
     {
      "url": "https://www.mint.sk/feed.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe694f89"
     },
     {
      "url": "https://www.mint.sk/rss",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe695495b80>,"
     },
     {
      "url": "https://www.mint.sk/atom.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc3"
     }
    ],
    "scrape": {
-    "anchors": 56,
-    "accepted": 6,
+    "anchors": 0,
+    "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [
-     "Emisný plán Mincovne Kremnica 2027",
-     "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
-     "Zlatá minca 10 Dollars - Fauna a flóra - motív flóra - Lomikameň okrúhlolistý",
-     "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
-     "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
-     "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec"
-    ],
-    "coin_links": [
-     {
-      "t": "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
-      "u": "https://www.mint.sk/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
-      "ok": true
-     },
-     {
-      "t": "Emisný plán Mincovne Kremnica 2027",
-      "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
-      "ok": false
-     },
-     {
-      "t": "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10.",
-      "u": "https://www.mint.sk/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
-      "ok": true
-     },
-     {
-      "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
-      "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
-      "ok": false
-     },
-     {
-      "t": "Zlatá minca 10 Dollars - Fauna a flóra - motív flóra - Lomikameň okrúhlolistý",
-      "u": "https://www.mint.sk/eshop/zlata-minca-10-dollars-fauna-flora-motiv-flora-lomikamen-okruhlolisty",
-      "ok": false
-     },
-     {
-      "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-proof-50-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
-      "ok": true
-     },
-     {
-      "t": "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
-      "u": "https://www.mint.sk/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
-      "ok": false
-     },
-     {
-      "t": "Minca 5€ (2026) - svišť vrchovský",
-      "u": "https://www.mint.sk/eshop/minca-5eur-2026-svist-vrchovsky",
-      "ok": true
-     },
-     {
-      "t": "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
-      "u": "https://www.mint.sk/eshop/zlata-minca-50-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
-      "ok": false
-     },
-     {
-      "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
-      "ok": true
-     },
-     {
-      "t": "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-1000-francs-cfa-pribehy-zeme-viii-nosorozec",
-      "ok": false
-     },
-     {
-      "t": "Album na mince - 5€ (2026-2030)",
-      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
-      "ok": true
-     },
-     {
-      "t": "Emisný plán mincovne 2026",
-      "u": "https://www.mint.sk/emisny-plan-mincovne-2026",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "História mincovne",
-      "u": "https://www.mint.sk/historia-mincovni",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 141836,
-    "skipped_menu": 21,
-    "accepted_in_menu": 2,
-    "accepted_in_menu_sample": [
-     "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
-     "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10."
-    ],
-    "skipped_menu_sample": [
-     "Emisný plán mincovne 2026",
-     "História mincovne"
-    ]
+    "rejected_sample": [],
+    "coin_links": [],
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc3470>, 'C"
    },
    "method": "scraping",
-   "relevant": 6
+   "relevant": 0
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3818,9 +3716,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-08",
+     "newest": "2026-12-09",
      "relevant": 2,
      "sample": [
+      {
+       "title": "Working paper: Micro and Macro Effects of Bank Credit Supply Shocks",
+       "ok": false
+      },
       {
        "title": "Latvijas Banka's plans in the field of statistics until 2030 have been approved",
        "ok": false
@@ -3855,10 +3757,6 @@
       },
       {
        "title": "Working paper: Oil Price Pass-Through and Inflation Expectations: Insights from Time-Varying and Real-Time App",
-       "ok": false
-      },
-      {
-       "title": "Working paper: How Tax Incentives Shape Participation and Contributions in Tax-Favoured Saving Schemes: Eviden",
        "ok": false
       }
      ]
@@ -3992,44 +3890,228 @@
    "name": "Croatian National Bank",
    "country": "HR",
    "section_url": "https://www.hnb.hr/en/currency/euro-coins",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at",
+   "section_http": 200,
+   "section_title": "Euro coins",
+   "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.hnb.hr/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x72bbb6110f50"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.hnb.hr/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x72bbb6bc8ce0>, "
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.hnb.hr/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x72bbb611206"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.hnb.hr/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x72bbb6113e90>, '"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.hnb.hr/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x72bbb57f594"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
-    "accepted": 0,
+    "anchors": 538,
+    "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at"
+    "rejected_sample": [
+     "Euro banknotes",
+     "Euro coins",
+     "Euro coin denominations",
+     "Euro coins of other countries",
+     "Replacement of stained euro banknotes at the Croatian National Bank",
+     "Commemorative coins in circulation",
+     "Demonetisation of damaged kuna coins",
+     "Numismatic coins",
+     "Commemorative gold and silver kuna coins"
+    ],
+    "coin_links": [
+     {
+      "t": "Digital euro",
+      "u": "https://www.hnb.hr/en/core-functions/payment-system/digital-euro",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro banknotes",
+      "u": "https://www.hnb.hr/en/currency/euro-banknotes",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins",
+      "u": "https://www.hnb.hr/en/currency/euro-coins",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coin denominations",
+      "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Issuance of commemorative and collector euro coins",
+      "u": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Commemorative euro coins",
+      "u": "https://www.hnb.hr/en/currency/euro-coins/commemorative-euro-coins",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins of other countries",
+      "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coins-of-other-countries",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Numismatic coins",
+      "u": "https://www.hnb.hr/en/currency/numismatics/numismatic-coins",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Commemorative gold and silver kuna coins",
+      "u": "https://www.hnb.hr/en/currency/numismatics/commemorative-gold-and-silver-kuna-coins",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Replacement of stained euro banknotes at the Croatian National Bank",
+      "u": "https://www.hnb.hr/en/currency/replacement-of-cash/replacement-of-stained-euro-banknotes-at-the-croatian-national-bank",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro area bank lending survey",
+      "u": "https://www.hnb.hr/en/statistics/statistical-surveys/euro-area-bank-lending-survey",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coin issuance plan",
+      "u": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Commemorative coins in circulation",
+      "u": "https://www.hnb.hr/en/currency/kuna/coins/commemorative-coins-in-circulation",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Demonetisation of damaged kuna coins",
+      "u": "https://www.hnb.hr/en/currency/kuna/coins/demonetisation-of-damaged-kuna-coins",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Republic of Croatia contribution to euro area monetary aggregates",
+      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/republic-of-croatia-contribution-to-euro-area-monetary-aggregates",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro foreign exchange reference rates",
+      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/central-bank-cnb/exchange-rates/euro-foreign-exchange-reference-rates",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Exchange rates of other currencies for the euro (CNB)",
+      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/central-bank-cnb/exchange-rates/exchange-rates-of-other-currencies-for-the-euro-cnb",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "The results of the euro area bank lending survey",
+      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/other-monetary-financial-institutions/credit-institutions/the-results-of-the-euro-area-bank-lending-survey",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Digital euro",
+      "u": "https://www.hnb.hr/en/public-relations/explainers/by-topic/digital-euro",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Euro coins",
+    "html_chars": 240078,
+    "skipped_menu": 507,
+    "skipped_menu_sample": [
+     "Digital euro",
+     "Euro banknotes",
+     "Euro coins",
+     "Euro coin denominations",
+     "Issuance of commemorative and collector euro coins",
+     "Commemorative euro coins",
+     "Euro coins of other countries",
+     "Numismatic coins"
+    ],
+    "child_links": {
+     "count": 14,
+     "no_text": 0,
+     "sample": [
+      {
+       "t": "Euro coin denominations",
+       "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations"
+      },
+      {
+       "t": "Issuance of commemorative and collector euro coins",
+       "u": "currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins"
+      },
+      {
+       "t": "Commemorative euro coins",
+       "u": "https://www.hnb.hr/en/currency/euro-coins/commemorative-euro-coins"
+      },
+      {
+       "t": "Euro coins of other countries",
+       "u": "ttps://www.hnb.hr/en/currency/euro-coins/euro-coins-of-other-countries"
+      },
+      {
+       "t": "Euro coin denominations",
+       "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations"
+      },
+      {
+       "t": "Issuance of commemorative and collector euro coins",
+       "u": "currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins"
+      }
+     ]
+    }
    },
    "method": "scraping",
-   "relevant": 0,
+   "relevant": 3,
    "watch": [
     {
      "url": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan (Cau"
+     "http": 200,
+     "lines": 34,
+     "title": "Euro coin issuance plan",
+     "added": 0,
+     "removed": 0
     }
    ]
   },
@@ -4109,14 +4191,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4225,9 +4307,21 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-07",
+     "newest": "2026-12-09",
      "relevant": 0,
      "sample": [
+      {
+       "title": "U Giru de Natale 2026 : quels aménagements routiers prévus ?",
+       "ok": false
+      },
+      {
+       "title": "Cinquième réunion de la Commission consultative des archives d’intérêt public",
+       "ok": false
+      },
+      {
+       "title": "Participation de la Principauté de Monaco à la 27e session de la Conférence permanente des ministres de l’Éduc",
+       "ok": false
+      },
       {
        "title": "Session d’information à l’attention des membres du Collège 2 du Comité stratégique LBC/FT",
        "ok": false
@@ -4254,18 +4348,6 @@
       },
       {
        "title": "Soirée officielle « Monaco » à Kyoto le 2 décembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Adoption du projet de loi relatif à l’imposition minimale des groupes d’entreprises multinationales",
-       "ok": false
-      },
-      {
-       "title": "La Principauté se dote d’une loi qui garantit aux créateurs artistiques un environnement protecteur",
-       "ok": false
-      },
-      {
-       "title": "Isabelle BERRO-AMADEÏ participe au Forum Economique International de Tokyo",
        "ok": false
       }
      ]
@@ -4299,7 +4381,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:161: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4317,7 +4399,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 434327,
+    "html_chars": 433641,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4452,15 +4534,35 @@
     }
    ],
    "scrape": {
-    "anchors": 996,
+    "anchors": 995,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
+    "rejected_sample": [
+     "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb una subvenció mitjana",
+     "Llum verda a les obres de conservació i restauració de l’església de Sant Miquel de Prats per més de 157.000 e",
+     "Es destinen més de 673.600 euros a la primera fase de les obres de rehabilitació de la Farga Rosell"
+    ],
+    "coin_links": [
+     {
+      "t": "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb u",
+      "u": "https://www.govern.ad/ca/w/42-families-han-rebut-ajuts-del-govern-per-facilitar-la-compra-del-primer-habitatge-amb-una-subvencio-mitjana-de-61-000-",
+      "ok": false
+     },
+     {
+      "t": "Llum verda a les obres de conservació i restauració de l’església de Sant Miquel de Prats ",
+      "u": "https://www.govern.ad/ca/w/llum-verda-a-les-obres-de-conservacio-i-restauracio-de-l-esglesia-de-sant-miquel-de-prats-per-mes-de-157-000-euros",
+      "ok": false
+     },
+     {
+      "t": "Es destinen més de 673.600 euros a la primera fase de les obres de rehabilitació de la Far",
+      "u": "https://www.govern.ad/ca/w/es-destinen-mes-de-673-600-euros-a-la-primera-fase-de-les-obres-de-rehabilitacio-de-la-farga-rosell",
+      "ok": false
+     }
+    ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 893599,
+    "html_chars": 893741,
     "coin_filter": "news",
     "skipped_menu": 962
    },
