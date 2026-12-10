@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:58:56.220677+00:00",
+ "generated_at": "2026-12-10T14:31:17.112640+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 43.0,
+     "seconds": 51.0,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 32.5,
+     "seconds": 29.3,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -52,14 +52,14 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
      "entries": 0
     },
     {
      "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     },
     {
@@ -127,9 +127,13 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-09",
+     "newest": "2026-12-10",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Frank Elderson: Interview with Milano Finanza",
+       "ok": false
+      },
       {
        "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
        "ok": false
@@ -185,10 +189,6 @@
       {
        "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
        "ok": false
-      },
-      {
-       "title": "ECB Consumer Expectations Survey results – October 2026",
-       "ok": false
       }
      ]
     }
@@ -241,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.619,11",
-     "€ 1.879,84",
-     "€ 1.653,26"
+     "€ 3.598,88",
+     "€ 1.869,33",
+     "€ 1.624,26"
     ],
     "coin_links": [
      {
@@ -385,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.619,11",
+      "t": "€ 3.598,88",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.879,84",
+      "t": "€ 1.869,33",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.653,26",
+      "t": "€ 1.624,26",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -414,7 +414,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156830,
+    "html_chars": 156815,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -564,7 +564,7 @@
      "relevant": 0,
      "sample": [
       {
-       "title": "Have you done a good job, Mr Nagel? | Interview with WirtschaftsWoche",
+       "title": "Joachim Nagel: “2% inflation target is getting across in markets” | Interview with WirtschaftsWoche",
        "ok": false
       },
       {
@@ -939,9 +939,7 @@
     },
     {
      "url": "https://www.bundesfinanzministerium.de/feed.xml",
-     "http": 503,
-     "type": "text/html",
-     "entries": 0
+     "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
      "url": "https://www.bundesfinanzministerium.de/rss",
@@ -1200,6 +1198,12 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-10",
+     "http": 200,
+     "items": 194,
+     "relevant": 0
+    },
+    {
      "day": "2026-12-09",
      "http": 200,
      "items": 204,
@@ -1216,10 +1220,6 @@
      "http": 200,
      "items": 120,
      "relevant": 0
-    },
-    {
-     "day": "2026-12-06",
-     "http": 404
     }
    ],
    "relevant": 0
@@ -1291,7 +1291,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180693,
+    "html_chars": 180695,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1748,7 +1748,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 468381,
+    "html_chars": 468111,
     "child_links": {
      "count": 317,
      "no_text": 63,
@@ -1834,7 +1834,7 @@
     }
    ],
    "scrape": {
-    "anchors": 311,
+    "anchors": 312,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1873,8 +1873,8 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 124722,
-    "skipped_menu": 303,
+    "html_chars": 125200,
+    "skipped_menu": 304,
     "skipped_menu_sample": [
      "Money, notes and coins",
      "Single Euro Payments Area",
@@ -2098,9 +2098,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "Banche e moneta: serie nazionali - Ottobre 2026",
      "La BCE pubblica un nuovo rapporto sui progressi del progetto dell'euro digitale",
-     "€-coin è sceso in novembre",
-     "La BCE pubblica il rapporto sulle abitudini di pagamento dei consumatori nell'area dell'euro"
+     "€-coin è sceso in novembre"
     ],
     "coin_links": [
      {
@@ -2128,6 +2128,11 @@
       "menu": true
      },
      {
+      "t": "Banche e moneta: serie nazionali - Ottobre 2026",
+      "u": "https://www.bancaditalia.it/media/notizia/banche-e-moneta-serie-nazionali-ottobre-2026/",
+      "ok": false
+     },
+     {
       "t": "La BCE pubblica un nuovo rapporto sui progressi del progetto dell'euro digitale",
       "u": "https://www.bancaditalia.it/media/notizia/la-bce-pubblica-un-nuovo-rapporto-sui-progressi-del-progetto-dell-euro-digitale/",
       "ok": false
@@ -2136,16 +2141,11 @@
       "t": "€-coin è sceso in novembre",
       "u": "https://www.bancaditalia.it/media/notizia/coin-sceso-in-novembre/",
       "ok": false
-     },
-     {
-      "t": "La BCE pubblica il rapporto sulle abitudini di pagamento dei consumatori nell'area dell'eu",
-      "u": "https://www.bancaditalia.it/media/notizia/la-bce-pubblica-il-rapporto-sulle-abitudini-di-pagamento-dei-consumatori-nell-area-dell-euro/",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133495,
+    "html_chars": 133294,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2230,7 +2230,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163341,
+    "html_chars": 163316,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2250,9 +2250,25 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-09",
+     "newest": "2026-12-10",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Lancement du PAIP: une nouvelle plateforme numérique pour découvrir et documenter le patrimoine architectural ",
+       "ok": false
+      },
+      {
+       "title": "Deux coproductions luxembourgeoises sélectionnées au Festival du film de Sundance",
+       "ok": false
+      },
+      {
+       "title": "Infections respiratoires: rétrospective de la semaine du 30 novembre au 6 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Remise des Lëtzebuerger Musekspräisser 2026 – le secteur musical à l’honneur",
+       "ok": false
+      },
       {
        "title": "Luc Frieden à la conférence \"Humanity in War\" en Jordanie, et en visite officielle au Bahreïn",
        "ok": false
@@ -2262,7 +2278,7 @@
        "ok": false
       },
       {
-       "title": "Lex Delles renforce les relations entre le Luxembourg et le groupe Buzzi à Milan",
+       "title": "Lex Delles renforce les relations entre le Luxembourg et le groupe Buzzi en Italie",
        "ok": false
       },
       {
@@ -2295,22 +2311,6 @@
       },
       {
        "title": "Signature du \"Gemengepakt vum interkulturellen Zesummeliewen\" par les communes du canton de Remich",
-       "ok": false
-      },
-      {
-       "title": "Fêtes de fin d'année 2026 - Modification des heures d’ouverture de l'accueil",
-       "ok": false
-      },
-      {
-       "title": "Deuxième étape de la visite de Xavier Bettel en République populaire de Chine à Zhengzhou",
-       "ok": false
-      },
-      {
-       "title": "125 ans de la Sécurité sociale au Luxembourg: un anniversaire placé sous le signe de la solidarité et de l'ave",
-       "ok": false
-      },
-      {
-       "title": "Elisabeth Margue a participé au Conseil \"Justice et affaires intérieures\" à Bruxelles",
        "ok": false
       }
      ]
@@ -2948,7 +2948,7 @@
     }
    ],
    "scrape": {
-    "anchors": 824,
+    "anchors": 825,
     "accepted": 22,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3153,7 +3153,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 465333,
+    "html_chars": 465917,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3161,8 +3161,8 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 799,
-     "no_text": 798,
+     "count": 800,
+     "no_text": 799,
      "sample": [
       {
        "t": "",
@@ -3259,9 +3259,21 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-09",
-     "relevant": 1,
+     "newest": "2026-12-10",
+     "relevant": 0,
      "sample": [
+      {
+       "title": "Komuniké z 22. rokovania Bankovej rady NBS",
+       "ok": false
+      },
+      {
+       "title": "Nový formulár na oznamovanie zmien informácií poskytovateľmi služieb kryptoaktív",
+       "ok": false
+      },
+      {
+       "title": "Jednotné pravidlá, nové výzvy. NBS diskutovala o budúcnosti európskeho verejného obstarávania",
+       "ok": false
+      },
       {
        "title": "Reach me if you can: How a better survey design improves the measurement of wealth inequality [Analytická štúd",
        "ok": false
@@ -3288,18 +3300,6 @@
       },
       {
        "title": "Makroekonomické predikcie vybraných bánk – november 2026",
-       "ok": false
-      },
-      {
-       "title": "Andrej Cupák: Úspory Slovákov a vyhliadky k Vianociam [stvr.sk]",
-       "ok": false
-      },
-      {
-       "title": "Dve a pol storočia histórie Veľkého evanjelického kostola na novej zberateľskej minci",
-       "ok": true
-      },
-      {
-       "title": "Platby kartou v obchodoch tesne predbehli hotovosť, spotrebitelia v eurozóne chcú obe možnosti (v angličtine)",
        "ok": false
       }
      ]
@@ -3396,7 +3396,7 @@
     ],
     "http": 200,
     "page_title": "Upcoming coin issues - Národná banka Slovenska",
-    "html_chars": 151967,
+    "html_chars": 151980,
     "coin_filter": "news",
     "skipped_menu": 12,
     "skipped_menu_sample": [
@@ -3419,7 +3419,7 @@
     }
    },
    "method": "feeds_a_mano+scraping",
-   "relevant": 6,
+   "relevant": 5,
    "watch": [
     {
      "url": "https://nbs.sk/en/banknotes-and-coins/euro-coins/issue-plan/",
@@ -3435,40 +3435,145 @@
    "name": "Mincovňa Kremnica",
    "country": "SK",
    "section_url": "https://www.mint.sk/",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe6956926c0>, 'C",
+   "section_http": 200,
+   "section_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+   "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.mint.sk/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc3d"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc27e0>"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe694f89"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe695495b80>,"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc3"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
-    "accepted": 0,
+    "anchors": 56,
+    "accepted": 5,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7fe693fc3470>, 'C"
+    "rejected_sample": [
+     "Emisný plán Mincovne Kremnica 2027",
+     "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+     "Zlatá minca 10 Dollars - Fauna a flóra - motív flóra - Lomikameň okrúhlolistý",
+     "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+     "Autorská karta 5€ (2026) - svišť vrchovský",
+     "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
+     "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec"
+    ],
+    "coin_links": [
+     {
+      "t": "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Emisný plán Mincovne Kremnica 2027",
+      "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
+      "ok": false
+     },
+     {
+      "t": "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10.",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
+      "ok": true
+     },
+     {
+      "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+      "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
+      "ok": false
+     },
+     {
+      "t": "Zlatá minca 10 Dollars - Fauna a flóra - motív flóra - Lomikameň okrúhlolistý",
+      "u": "https://www.mint.sk/eshop/zlata-minca-10-dollars-fauna-flora-motiv-flora-lomikamen-okruhlolisty",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-proof-50-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+      "u": "https://www.mint.sk/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
+      "ok": false
+     },
+     {
+      "t": "Autorská karta 5€ (2026) - svišť vrchovský",
+      "u": "https://www.mint.sk/eshop/autorska-karta-5eur-2026-svist-vrchovsky",
+      "ok": false
+     },
+     {
+      "t": "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
+      "u": "https://www.mint.sk/eshop/zlata-minca-50-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Album na mince - 5€ (2026-2030)",
+      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
+      "ok": true
+     },
+     {
+      "t": "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-1000-francs-cfa-pribehy-zeme-viii-nosorozec",
+      "ok": false
+     },
+     {
+      "t": "Emisný plán mincovne 2026",
+      "u": "https://www.mint.sk/emisny-plan-mincovne-2026",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "História mincovne",
+      "u": "https://www.mint.sk/historia-mincovni",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+    "html_chars": 137506,
+    "skipped_menu": 21,
+    "accepted_in_menu": 2,
+    "accepted_in_menu_sample": [
+     "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
+     "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10."
+    ],
+    "skipped_menu_sample": [
+     "Emisný plán mincovne 2026",
+     "História mincovne"
+    ]
    },
    "method": "scraping",
-   "relevant": 0
+   "relevant": 5
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3716,9 +3821,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-09",
+     "newest": "2026-12-10",
      "relevant": 2,
      "sample": [
+      {
+       "title": "Latvijas Banka is issuing two licences to Payset SIA",
+       "ok": false
+      },
       {
        "title": "Working paper: Micro and Macro Effects of Bank Credit Supply Shocks",
        "ok": false
@@ -3753,10 +3862,6 @@
       },
       {
        "title": "Latvijas Banka calls on insurers to make the claims process more understandable for customers",
-       "ok": false
-      },
-      {
-       "title": "Working paper: Oil Price Pass-Through and Inflation Expectations: Insights from Time-Varying and Real-Time App",
        "ok": false
       }
      ]
@@ -4307,9 +4412,17 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-09",
+     "newest": "2026-12-10",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Le Gouvernement réunit l’Observatoire du Commerce autour des perspectives du commerce en Principauté",
+       "ok": false
+      },
+      {
+       "title": "Visite des espaces rénovés du Centre Commercial de Fontvieille",
+       "ok": false
+      },
       {
        "title": "U Giru de Natale 2026 : quels aménagements routiers prévus ?",
        "ok": false
@@ -4340,14 +4453,6 @@
       },
       {
        "title": "GRECO : adoption du premier rapport de conformité de la Principauté de Monaco au titre du cinquième cycle d’év",
-       "ok": false
-      },
-      {
-       "title": "3ème édition d’Handipact : La Principauté poursuit son engagement en faveur de l’inclusion",
-       "ok": false
-      },
-      {
-       "title": "Soirée officielle « Monaco » à Kyoto le 2 décembre 2026",
        "ok": false
       }
      ]
@@ -4381,7 +4486,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:161: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:124: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4399,7 +4504,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 433641,
+    "html_chars": 433767,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4562,7 +4667,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 893741,
+    "html_chars": 892304,
     "coin_filter": "news",
     "skipped_menu": 962
    },
