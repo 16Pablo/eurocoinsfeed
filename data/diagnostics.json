@@ -1,40 +1,38 @@
 {
- "generated_at": "2026-12-10T14:31:17.112640+00:00",
+ "generated_at": "2026-12-11T09:23:21.447909+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
    "name": "EUR-Lex — Diario Oficial de la UE",
    "country": "EU",
    "section_url": null,
-   "method": "sparql",
+   "method": "sparql_sin_respuesta",
    "sparql": [
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 51.0,
-     "query": "por_titulo",
-     "rows": 24,
-     "skipped_sample": [
-      "C/2026/05648 | New national side of euro coins intended for circulation",
-      "C/2026/05635 | New national side of euro coins intended for circulation",
-      "C/2026/05652 | New national side of euro coins intended for circulation",
-      "C/2026/05645 | New national side of euro coins intended for circulation",
-      "C/2026/05644 | New national side of euro coins intended for circulation",
-      "C/2026/05663 | New national side of euro coins intended for circulation",
-      "C/2026/05660 | New national side of euro coins intended for circulation",
-      "C/2026/05642 | New national side of euro coins intended for circulation"
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.4,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.3
+      }
      ],
-     "relevant": 0,
-     "skipped_not_notice": 24
+     "query": "por_titulo"
     },
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 29.3,
-     "query": "por_celex",
-     "rows": 2,
-     "relevant": 0,
-     "skipped_not_notice": 0
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.3,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.3
+      }
+     ],
+     "query": "por_celex"
     }
    ],
    "relevant": 0
@@ -46,75 +44,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_http": 200,
-   "section_title": "Commemorative coins - Economy and Finance - European Commission",
-   "link_feeds": [],
-   "scrape": {
-    "anchors": 82,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Euro coins and notes",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156076,
-    "coin_filter": "news",
-    "skipped_menu": 36,
-    "skipped_menu_sample": [
-     "Euro coins and notes",
-     "Euro coins"
-    ]
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -241,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.598,88",
-     "€ 1.869,33",
-     "€ 1.624,26"
+     "€ 3.551,73",
+     "€ 1.844,84",
+     "€ 1.576,64"
     ],
     "coin_links": [
      {
@@ -385,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.598,88",
+      "t": "€ 3.551,73",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.869,33",
+      "t": "€ 1.844,84",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.624,26",
+      "t": "€ 1.576,64",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -939,7 +939,9 @@
     },
     {
      "url": "https://www.bundesfinanzministerium.de/feed.xml",
-     "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+     "http": 503,
+     "type": "text/html",
+     "entries": 0
     },
     {
      "url": "https://www.bundesfinanzministerium.de/rss",
@@ -1145,7 +1147,7 @@
     ],
     "http": 200,
     "page_title": "Banknotes and coins - Banco de España",
-    "html_chars": 397895,
+    "html_chars": 397922,
     "skipped_menu": 410,
     "skipped_menu_sample": [
      "Banknotes and coins",
@@ -1198,6 +1200,12 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-11",
+     "http": 200,
+     "items": 210,
+     "relevant": 1
+    },
+    {
      "day": "2026-12-10",
      "http": 200,
      "items": 194,
@@ -1214,15 +1222,9 @@
      "http": 200,
      "items": 83,
      "relevant": 0
-    },
-    {
-     "day": "2026-12-07",
-     "http": 200,
-     "items": 120,
-     "relevant": 0
     }
    ],
-   "relevant": 0
+   "relevant": 1
   },
   "spain_fnmt": {
    "name": "FNMT — Real Casa de la Moneda",
@@ -1291,7 +1293,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180695,
+    "html_chars": 180694,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1748,7 +1750,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 468111,
+    "html_chars": 466773,
     "child_links": {
      "count": 317,
      "no_text": 63,
@@ -2145,7 +2147,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133294,
+    "html_chars": 133535,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2230,7 +2232,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163316,
+    "html_chars": 163341,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2250,9 +2252,21 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-10",
+     "newest": "2026-12-11",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Xylella fastidiosa: Aktuelle Situation und neue Karte der Befalls- und Pufferzonen",
+       "ok": false
+      },
+      {
+       "title": "Lex Delles a participé à la réunion du Conseil des ministres de l'Énergie de l'Union européenne",
+       "ok": false
+      },
+      {
+       "title": "Fermeture du laboratoire",
+       "ok": false
+      },
       {
        "title": "Lancement du PAIP: une nouvelle plateforme numérique pour découvrir et documenter le patrimoine architectural ",
        "ok": false
@@ -2267,6 +2281,10 @@
       },
       {
        "title": "Remise des Lëtzebuerger Musekspräisser 2026 – le secteur musical à l’honneur",
+       "ok": false
+      },
+      {
+       "title": "Mobilitéit – une nouvelle identité et une information renforcée pour accompagner l'évolution des transports pu",
        "ok": false
       },
       {
@@ -2295,22 +2313,6 @@
       },
       {
        "title": "Martine Deprez participe au Conseil EPSCO consacré à l'emploi et à la politique sociale à Bruxelles",
-       "ok": false
-      },
-      {
-       "title": "Haut Comité à la transformation numérique: cap sur la souveraineté des données, l'IA et l'identité numérique",
-       "ok": false
-      },
-      {
-       "title": "Xavier Bettel à Hong Kong pour la troisième étape de sa visite en République populaire de Chine",
-       "ok": false
-      },
-      {
-       "title": "Leasing social automobile: une nouvelle aide pour rendre la mobilité électrique plus accessible",
-       "ok": false
-      },
-      {
-       "title": "Signature du \"Gemengepakt vum interkulturellen Zesummeliewen\" par les communes du canton de Remich",
        "ok": false
       }
      ]
@@ -2596,7 +2598,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 652503,
+    "html_chars": 653940,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2948,11 +2950,12 @@
     }
    ],
    "scrape": {
-    "anchors": 825,
+    "anchors": 826,
     "accepted": 22,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "The Central Bank of Cyprus welcomes the European Agreement on the Digital Euro",
      "The CBC hosted a successful coin design workshop",
      "Παράταση προθεσμίας εκδήλωσης ενδιαφέροντος για συμμετοχή σε μονοήμερο Εργαστήρι Σχεδιασμού Κερμάτων",
      "Πρόσκληση Εκδήλωσης Ενδιαφέροντος για Συμμετοχή σε Μονοήμερο Εργαστήρι Σχεδιασμού Κερμάτων",
@@ -2966,8 +2969,7 @@
      "Δημοσιογραφική Διάσκεψη για το ψηφιακό ευρώ",
      "Focus Session with Payment Service Providers on the Digital Euro",
      "ECB launches design contest for future euro banknotes",
-     "Digital euro: safeguarding the existing order of our financial system",
-     "Annual Bulletin on euro banknote counterfeiting"
+     "Digital euro: safeguarding the existing order of our financial system"
     ],
     "coin_links": [
      {
@@ -2975,6 +2977,12 @@
       "u": "https://www.centralbank.cy/en/banknotes-and-coins",
       "ok": false,
       "menu": true
+     },
+     {
+      "t": "The Central Bank of Cyprus welcomes the European Agreement on the Digital Euro",
+      "u": "https://www.centralbank.cy/en/announcements/10-12-2026",
+      "ok": false,
+      "via": "attr"
      },
      {
       "t": "The CBC hosted a successful coin design workshop",
@@ -3143,17 +3151,11 @@
       "u": "https://www.centralbank.cy/en/announcements/annual-bulletin-on-euro-banknote-counterfeiting-21-02-2025",
       "ok": false,
       "via": "attr"
-     },
-     {
-      "t": "ECB selects motifs for future euro banknotes",
-      "u": "https://www.centralbank.cy/en/announcements/31-01-2025",
-      "ok": false,
-      "via": "attr"
      }
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 465917,
+    "html_chars": 466415,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3161,9 +3163,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 800,
-     "no_text": 799,
+     "count": 801,
+     "no_text": 800,
      "sample": [
+      {
+       "t": "",
+       "u": "https://www.centralbank.cy/en/announcements/10-12-2026"
+      },
       {
        "t": "",
        "u": "entralbank.cy/en/announcements/cir-statistics-november-2026-09-12-2026"
@@ -3183,10 +3189,6 @@
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/mfis-26-11-20226"
-      },
-      {
-       "t": "",
-       "u": "s://www.centralbank.cy/en/announcements/npls-31-august-2026-25-11-2026"
       }
      ]
     }
@@ -3472,7 +3474,7 @@
    ],
    "scrape": {
     "anchors": 56,
-    "accepted": 5,
+    "accepted": 6,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -3480,7 +3482,6 @@
      "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
      "Zlatá minca 10 Dollars - Fauna a flóra - motív flóra - Lomikameň okrúhlolistý",
      "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
-     "Autorská karta 5€ (2026) - svišť vrchovský",
      "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
      "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec"
     ],
@@ -3521,11 +3522,6 @@
       "ok": false
      },
      {
-      "t": "Autorská karta 5€ (2026) - svišť vrchovský",
-      "u": "https://www.mint.sk/eshop/autorska-karta-5eur-2026-svist-vrchovsky",
-      "ok": false
-     },
-     {
       "t": "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
       "u": "https://www.mint.sk/eshop/zlata-minca-50-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
       "ok": false
@@ -3533,6 +3529,11 @@
      {
       "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
       "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Strieborné medaily - Nezrealizované motívy zberateľských mincí- 100€ - Bitka pri Moháči - ",
+      "u": "https://www.mint.sk/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
       "ok": true
      },
      {
@@ -3560,7 +3561,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 137506,
+    "html_chars": 140743,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3573,7 +3574,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 5
+   "relevant": 6
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3821,9 +3822,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-10",
+     "newest": "2026-12-11",
      "relevant": 2,
      "sample": [
+      {
+       "title": "Latvijas Banka imposes a fine on SIA FF Forest by concluding an administrative agreement",
+       "ok": false
+      },
       {
        "title": "Latvijas Banka is issuing two licences to Payset SIA",
        "ok": false
@@ -3859,10 +3864,6 @@
       {
        "title": "Latvijas Banka will issue a special design 2 euro coin \"Christmas Market\"",
        "ok": true
-      },
-      {
-       "title": "Latvijas Banka calls on insurers to make the claims process more understandable for customers",
-       "ok": false
       }
      ]
     }
@@ -4164,7 +4165,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240078,
+    "html_chars": 240075,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4303,14 +4304,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4322,7 +4323,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33902
+    "html_chars": 33580
    },
    "method": "scraping",
    "relevant": 0
@@ -4486,7 +4487,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:124: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:180: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4496,7 +4497,7 @@
     }
    ],
    "scrape": {
-    "anchors": 74,
+    "anchors": 76,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -4504,7 +4505,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 433767,
+    "html_chars": 444718,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4644,11 +4645,16 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "Andorra Business atrau una inversió de 10 milions d'euros en intel·ligència artificial aplicada a la lluita co",
      "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb una subvenció mitjana",
-     "Llum verda a les obres de conservació i restauració de l’església de Sant Miquel de Prats per més de 157.000 e",
-     "Es destinen més de 673.600 euros a la primera fase de les obres de rehabilitació de la Farga Rosell"
+     "Llum verda a les obres de conservació i restauració de l’església de Sant Miquel de Prats per més de 157.000 e"
     ],
     "coin_links": [
+     {
+      "t": "Andorra Business atrau una inversió de 10 milions d'euros en intel·ligència artificial apl",
+      "u": "https://www.govern.ad/ca/w/andorra-business-atrau-una-inversio-de-10-milions-d-euros-en-intel-ligencia-artificial-aplicada-a-la-lluita-contra-el-cancer",
+      "ok": false
+     },
      {
       "t": "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb u",
       "u": "https://www.govern.ad/ca/w/42-families-han-rebut-ajuts-del-govern-per-facilitar-la-compra-del-primer-habitatge-amb-una-subvencio-mitjana-de-61-000-",
@@ -4658,16 +4664,11 @@
       "t": "Llum verda a les obres de conservació i restauració de l’església de Sant Miquel de Prats ",
       "u": "https://www.govern.ad/ca/w/llum-verda-a-les-obres-de-conservacio-i-restauracio-de-l-esglesia-de-sant-miquel-de-prats-per-mes-de-157-000-euros",
       "ok": false
-     },
-     {
-      "t": "Es destinen més de 673.600 euros a la primera fase de les obres de rehabilitació de la Far",
-      "u": "https://www.govern.ad/ca/w/es-destinen-mes-de-673-600-euros-a-la-primera-fase-de-les-obres-de-rehabilitacio-de-la-farga-rosell",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 892304,
+    "html_chars": 893068,
     "coin_filter": "news",
     "skipped_menu": 962
    },
