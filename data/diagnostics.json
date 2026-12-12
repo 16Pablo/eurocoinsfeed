@@ -1,38 +1,40 @@
 {
- "generated_at": "2026-12-11T09:23:21.447909+00:00",
+ "generated_at": "2026-12-12T05:55:19.760954+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
    "name": "EUR-Lex — Diario Oficial de la UE",
    "country": "EU",
    "section_url": null,
-   "method": "sparql_sin_respuesta",
+   "method": "sparql",
    "sparql": [
     {
-     "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.3
-      }
+     "method": "POST",
+     "http": 200,
+     "seconds": 42.2,
+     "query": "por_titulo",
+     "rows": 24,
+     "skipped_sample": [
+      "C/2026/05648 | New national side of euro coins intended for circulation",
+      "C/2026/05635 | New national side of euro coins intended for circulation",
+      "C/2026/05652 | New national side of euro coins intended for circulation",
+      "C/2026/05645 | New national side of euro coins intended for circulation",
+      "C/2026/05644 | New national side of euro coins intended for circulation",
+      "C/2026/05663 | New national side of euro coins intended for circulation",
+      "C/2026/05660 | New national side of euro coins intended for circulation",
+      "C/2026/05642 | New national side of euro coins intended for circulation"
      ],
-     "query": "por_titulo"
+     "relevant": 0,
+     "skipped_not_notice": 24
     },
     {
-     "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.3,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.3
-      }
-     ],
-     "query": "por_celex"
+     "method": "POST",
+     "http": 200,
+     "seconds": 7.3,
+     "query": "por_celex",
+     "rows": 2,
+     "relevant": 0,
+     "skipped_not_notice": 0
     }
    ],
    "relevant": 0
@@ -241,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.551,73",
-     "€ 1.844,84",
-     "€ 1.576,64"
+     "€ 3.581,36",
+     "€ 1.860,23",
+     "€ 1.588,43"
     ],
     "coin_links": [
      {
@@ -385,17 +387,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.551,73",
+      "t": "€ 3.581,36",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.844,84",
+      "t": "€ 1.860,23",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.576,64",
+      "t": "€ 1.588,43",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -414,7 +416,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156815,
+    "html_chars": 156808,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -705,7 +707,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286036,
+    "html_chars": 286030,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1200,6 +1202,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-12",
+     "http": 404
+    },
+    {
      "day": "2026-12-11",
      "http": 200,
      "items": 210,
@@ -1215,12 +1221,6 @@
      "day": "2026-12-09",
      "http": 200,
      "items": 204,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-08",
-     "http": 200,
-     "items": 83,
      "relevant": 0
     }
    ],
@@ -1293,7 +1293,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180694,
+    "html_chars": 180697,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1633,7 +1633,7 @@
     }
    ],
    "scrape": {
-    "anchors": 373,
+    "anchors": 375,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1750,9 +1750,9 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 466773,
+    "html_chars": 467654,
     "child_links": {
-     "count": 317,
+     "count": 319,
      "no_text": 63,
      "sample": [
       {
@@ -1781,7 +1781,7 @@
       }
      ]
     },
-    "skipped_menu": 293,
+    "skipped_menu": 295,
     "skipped_menu_sample": [
      "euros or 2",
      "Euros Argent & Métaux courants",
@@ -1836,7 +1836,7 @@
     }
    ],
    "scrape": {
-    "anchors": 312,
+    "anchors": 305,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1875,8 +1875,8 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 125200,
-    "skipped_menu": 304,
+    "html_chars": 122982,
+    "skipped_menu": 297,
     "skipped_menu_sample": [
      "Money, notes and coins",
      "Single Euro Payments Area",
@@ -1958,7 +1958,7 @@
     }
    ],
    "scrape": {
-    "anchors": 43,
+    "anchors": 40,
     "accepted": 5,
     "second_chance": 0,
     "detail_errors": 0,
@@ -2042,8 +2042,8 @@
     ],
     "http": 200,
     "page_title": "Home page",
-    "html_chars": 204932,
-    "skipped_menu": 23,
+    "html_chars": 202731,
+    "skipped_menu": 22,
     "skipped_menu_sample": [
      "2 Euro Coins",
      "Silver Coins",
@@ -2147,7 +2147,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133535,
+    "html_chars": 132824,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2232,7 +2232,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163341,
+    "html_chars": 163316,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2255,6 +2255,18 @@
      "newest": "2026-12-11",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Résumé des travaux du 11 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Signature du \"Gemengepakt vum interkulturellen Zesummeliewen\", remise du certificat de formation \"Animation d'",
+       "ok": false
+      },
+      {
+       "title": "Le ministre des Finances, Gilles Roth, a participé à la réunion de l'Eurogroupe à Bruxelles le 10 décembre 202",
+       "ok": false
+      },
       {
        "title": "Xylella fastidiosa: Aktuelle Situation und neue Karte der Befalls- und Pufferzonen",
        "ok": false
@@ -2301,18 +2313,6 @@
       },
       {
        "title": "Martine Deprez au Conseil EPSCO dédié à la santé",
-       "ok": false
-      },
-      {
-       "title": "Participation de Gilles Roth à l'Economic Dialogue sur le label Finance Europe à Berlin",
-       "ok": false
-      },
-      {
-       "title": "Remarks by Luc Frieden at the \"Humanity in War\" conference",
-       "ok": false
-      },
-      {
-       "title": "Martine Deprez participe au Conseil EPSCO consacré à l'emploi et à la politique sociale à Bruxelles",
        "ok": false
       }
      ]
@@ -2416,7 +2416,7 @@
     }
    ],
    "scrape": {
-    "anchors": 229,
+    "anchors": 240,
     "accepted": 20,
     "second_chance": 0,
     "detail_errors": 1,
@@ -2434,8 +2434,8 @@
      "Non European coins",
      "NGC Graded Foreign Coins",
      "Craft of Coin making",
-     "Silver Ducat “Groothoofdspoort” 2026 €149.95 Add to Cart",
-     "Silver Ducat “Pieckepoort” 2026 €149.95 Add to Cart"
+     "250 years The First Salute – Silver 1 Ounce €199.00 Add to Cart",
+     "250 years The First Salute – Silver 2 Ounce €319.00 Out of stock"
     ],
     "coin_links": [
      {
@@ -2533,6 +2533,31 @@
       "ok": true
      },
      {
+      "t": "250 years The First Salute – Silver 1 Ounce €199.00 Add to Cart",
+      "u": "https://www.royaldutchmint.com/250-years-the-first-salute-silver-1-ounce",
+      "ok": false
+     },
+     {
+      "t": "250 years The First Salute – Silver 2 Ounce €319.00 Out of stock",
+      "u": "https://www.royaldutchmint.com/250-years-the-first-salute-silver-2-ounce",
+      "ok": false
+     },
+     {
+      "t": "250 years The First Salute – Silver 5 Ounce €869.00 Out of stock",
+      "u": "https://www.royaldutchmint.com/250-years-the-first-salute-silver-5-ounce",
+      "ok": false
+     },
+     {
+      "t": "250 years The First Salute – Silver 1 Kilogram €3,119.00 Add to Cart",
+      "u": "https://www.royaldutchmint.com/250-years-the-first-salute-silver-1-kilogram",
+      "ok": false
+     },
+     {
+      "t": "250 years The First Salute – Gold ½ Ounce €2,769.00 Add to Cart",
+      "u": "https://www.royaldutchmint.com/250-years-the-first-salute-gold-ounce",
+      "ok": false
+     },
+     {
       "t": "Silver Ducat “Groothoofdspoort” 2026 €149.95 Add to Cart",
       "u": "https://www.royaldutchmint.com/silver-ducat-groothoofdspoort-2026",
       "ok": false
@@ -2568,37 +2593,11 @@
       "t": "JEEJ x Royal Dutch Mint – Silver €245.00 Add to Cart",
       "u": "https://www.royaldutchmint.com/jeej-x-royal-dutch-mint-silver",
       "ok": false
-     },
-     {
-      "t": "JEEJ x Royal Dutch Mint – Medal in Coincard €9.95 Add to Cart",
-      "u": "https://www.royaldutchmint.com/jeej-x-royal-dutch-mint-medal-in-coincard",
-      "ok": false
-     },
-     {
-      "t": "Halloween 2026 – Medal in Coincard €9.95 Add to Cart",
-      "u": "https://www.royaldutchmint.com/halloween-2026-medal-in-coincard",
-      "ok": false
-     },
-     {
-      "t": "Dutch Burn Foundation Medal in Coincard €15.00 Add to Cart",
-      "u": "https://www.royaldutchmint.com/dutch-burn-foundation-medal-in-coincard",
-      "ok": false
-     },
-     {
-      "t": "250th anniversary of the United States in a coincard €19.95 Add to Cart",
-      "u": "https://www.royaldutchmint.com/250th-anniversary-of-the-united-states-in-a-coincard",
-      "ok": false
-     },
-     {
-      "t": "Wonder Women 50 Dollar Cents in Coincard",
-      "u": "https://www.royaldutchmint.com/wonder-women-50-dollar-cents-in-coincard",
-      "ok": false,
-      "via": "attr"
      }
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 653940,
+    "html_chars": 691851,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2950,8 +2949,8 @@
     }
    ],
    "scrape": {
-    "anchors": 826,
-    "accepted": 22,
+    "anchors": 829,
+    "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -2977,6 +2976,12 @@
       "u": "https://www.centralbank.cy/en/banknotes-and-coins",
       "ok": false,
       "menu": true
+     },
+     {
+      "t": "Sales of Cyprus euro coins, mint year 2025 and 2026",
+      "u": "https://www.centralbank.cy/en/announcements/sales-of-cyprus-euro-coins-mint-year-2025-and-2026-11-12-2026",
+      "ok": true,
+      "via": "attr"
      },
      {
       "t": "The Central Bank of Cyprus welcomes the European Agreement on the Digital Euro",
@@ -3145,17 +3150,11 @@
       "u": "https://www.centralbank.cy/en/announcements/tender-032025-euro-circulation-coins-07-03-2025",
       "ok": true,
       "via": "attr"
-     },
-     {
-      "t": "Annual Bulletin on euro banknote counterfeiting",
-      "u": "https://www.centralbank.cy/en/announcements/annual-bulletin-on-euro-banknote-counterfeiting-21-02-2025",
-      "ok": false,
-      "via": "attr"
      }
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 466415,
+    "html_chars": 467822,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3163,9 +3162,21 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 801,
-     "no_text": 800,
+     "count": 804,
+     "no_text": 803,
      "sample": [
+      {
+       "t": "",
+       "u": "https://www.centralbank.cy/en/announcements/12-12-2026"
+      },
+      {
+       "t": "",
+       "u": "ncements/sales-of-cyprus-euro-coins-mint-year-2025-and-2026-11-12-2026"
+      },
+      {
+       "t": "",
+       "u": "k.cy/en/announcements/strategy-of-the-central-bank-of-cyprus-2027-2029"
+      },
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/10-12-2026"
@@ -3177,24 +3188,12 @@
       {
        "t": "",
        "u": "ntralbank.cy/en/announcements/basic-banking-services-access-08-12-2026"
-      },
-      {
-       "t": "",
-       "u": "tatistics-on-interest-rates-applied-by-banking-institutions-03-12-2026"
-      },
-      {
-       "t": "",
-       "u": "uncements/ship-management-survey-for-the-first-half-of-2026-30-11-2026"
-      },
-      {
-       "t": "",
-       "u": "https://www.centralbank.cy/en/announcements/mfis-26-11-20226"
       }
      ]
     }
    },
    "method": "scraping",
-   "relevant": 22
+   "relevant": 23
   },
   "malta": {
    "name": "Central Bank of Malta",
@@ -3261,9 +3260,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-10",
+     "newest": "2026-12-11",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Európska komisia – zhrnutie odpovedí z konzultácií k MiCA",
+       "ok": false
+      },
       {
        "title": "Komuniké z 22. rokovania Bankovej rady NBS",
        "ok": false
@@ -3298,10 +3301,6 @@
       },
       {
        "title": "Posviacka Veľkého evanjelického kostola na Panenskej ulici v Bratislave – 250. výročie",
-       "ok": false
-      },
-      {
-       "title": "Makroekonomické predikcie vybraných bánk – november 2026",
        "ok": false
       }
      ]
@@ -4165,7 +4164,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240075,
+    "html_chars": 240076,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4311,7 +4310,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4323,7 +4322,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33580
+    "html_chars": 44041
    },
    "method": "scraping",
    "relevant": 0
@@ -4413,9 +4412,21 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-10",
+     "newest": "2026-12-11",
      "relevant": 0,
      "sample": [
+      {
+       "title": "7e réunion du Comité de pilotage de la stratégie globale de lutte contre la corruption dans le cadre du cinqui",
+       "ok": false
+      },
+      {
+       "title": "Invest Monaco Forum De Monaco à Davos : éclairer les choix, ouvrir des perspectives",
+       "ok": false
+      },
+      {
+       "title": "Modification des plafonds des loyers de référence pour le calcul de l’Aide Nationale au Logement et de l’Alloc",
+       "ok": false
+      },
       {
        "title": "Le Gouvernement réunit l’Observatoire du Commerce autour des perspectives du commerce en Principauté",
        "ok": false
@@ -4442,18 +4453,6 @@
       },
       {
        "title": "Ouverture des relations diplomatiques avec le Tchad",
-       "ok": false
-      },
-      {
-       "title": "Monaco participe à la 33e réunion du Conseil Ministériel de l’OSCE",
-       "ok": false
-      },
-      {
-       "title": "Avec le compte épargne-temps, la Principauté renforce la dimension sociale dans l’organisation du travail au s",
-       "ok": false
-      },
-      {
-       "title": "GRECO : adoption du premier rapport de conformité de la Principauté de Monaco au titre du cinquième cycle d’év",
        "ok": false
       }
      ]
@@ -4487,7 +4486,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:180: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:161: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4505,7 +4504,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 444718,
+    "html_chars": 445071,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4646,8 +4645,7 @@
     "detail_errors": 0,
     "rejected_sample": [
      "Andorra Business atrau una inversió de 10 milions d'euros en intel·ligència artificial aplicada a la lluita co",
-     "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb una subvenció mitjana",
-     "Llum verda a les obres de conservació i restauració de l’església de Sant Miquel de Prats per més de 157.000 e"
+     "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb una subvenció mitjana"
     ],
     "coin_links": [
      {
@@ -4659,16 +4657,11 @@
       "t": "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb u",
       "u": "https://www.govern.ad/ca/w/42-families-han-rebut-ajuts-del-govern-per-facilitar-la-compra-del-primer-habitatge-amb-una-subvencio-mitjana-de-61-000-",
       "ok": false
-     },
-     {
-      "t": "Llum verda a les obres de conservació i restauració de l’església de Sant Miquel de Prats ",
-      "u": "https://www.govern.ad/ca/w/llum-verda-a-les-obres-de-conservacio-i-restauracio-de-l-esglesia-de-sant-miquel-de-prats-per-mes-de-157-000-euros",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 893068,
+    "html_chars": 893650,
     "coin_filter": "news",
     "skipped_menu": 962
    },
