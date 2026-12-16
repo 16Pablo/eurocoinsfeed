@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:13:48.599088+00:00",
+ "generated_at": "2026-12-16T06:04:16.133534+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -9,16 +9,9 @@
    "method": "sparql",
    "sparql": [
     {
-     "method": "GET",
+     "method": "POST",
      "http": 200,
-     "seconds": 78.3,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.3
-      }
-     ],
+     "seconds": 39.5,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -35,13 +28,17 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 30.4,
-     "query": "por_celex",
-     "rows": 2,
-     "relevant": 0,
-     "skipped_not_notice": 0
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.4,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.1
+      }
+     ],
+     "query": "por_celex"
     }
    ],
    "relevant": 0
@@ -53,77 +50,75 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 200,
-     "type": "application/rss+xml; charset=utf-8",
-     "entries": 30,
-     "newest": "2026-10-14",
-     "relevant": 0,
-     "sample": [
-      {
-       "title": "35 years of the Erasmus programme - Finland",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovakia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovenia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Portugal",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Austria",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Netherlands",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Malta",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Luxembourg",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Lithuania",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Latvia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Cyprus",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Italy",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - France",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Spain",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Greece",
-       "ok": true
-      }
-     ],
-     "skipped_old": 30
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/atom.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
     }
    ],
-   "method": "feeds_a_mano",
+   "section_http": 200,
+   "section_title": "Commemorative coins - Economy and Finance - European Commission",
+   "link_feeds": [],
+   "scrape": {
+    "anchors": 82,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [
+     {
+      "t": "Euro coins and notes",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Commemorative coins - Economy and Finance - European Commission",
+    "html_chars": 156886,
+    "coin_filter": "news",
+    "skipped_menu": 36,
+    "skipped_menu_sample": [
+     "Euro coins and notes",
+     "Euro coins"
+    ]
+   },
+   "method": "scraping",
    "relevant": 0
   },
   "ecb": {
@@ -250,9 +245,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.556,63",
-     "€ 1.847,39",
-     "€ 1.589,59"
+     "€ 3.538,31",
+     "€ 1.837,86",
+     "€ 1.577,99"
     ],
     "coin_links": [
      {
@@ -394,17 +389,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.556,63",
+      "t": "€ 3.538,31",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.847,39",
+      "t": "€ 1.837,86",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.589,59",
+      "t": "€ 1.577,99",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -992,6 +987,10 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "Estado financiero consolidado del Eurosistema a 11 de diciembre de 2026",
+       "ok": false
+      },
+      {
        "title": "La deuda de las Administraciones Públicas se situó en septiembre de 2026 en el 100,3% del PIB, 2,7 puntos porc",
        "ok": false
       },
@@ -1045,10 +1044,6 @@
       },
       {
        "title": "José Luis Escrivá. Cercle Financer “Espanya i Europa, en els grans reptes econòmics”",
-       "ok": false
-      },
-      {
-       "title": "El Banco de España designa una entidad de importancia sistémica mundial y establece su colchón de capital macr",
        "ok": false
       }
      ]
@@ -1209,6 +1204,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-16",
+     "http": 404
+    },
+    {
      "day": "2026-12-15",
      "http": 200,
      "items": 317,
@@ -1223,12 +1222,6 @@
     {
      "day": "2026-12-13",
      "http": 404
-    },
-    {
-     "day": "2026-12-12",
-     "http": 200,
-     "items": 171,
-     "relevant": 0
     }
    ],
    "relevant": 0
@@ -1300,7 +1293,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180694,
+    "html_chars": 180695,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1640,7 +1633,7 @@
     }
    ],
    "scrape": {
-    "anchors": 375,
+    "anchors": 366,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1729,11 +1722,6 @@
       "ok": false
      },
      {
-      "t": "Monet, Essai de figure en plein-air : Femme à l’ombrelle tournée vers la gauche Monnaie de",
-      "u": "https://www.monnaiedeparis.fr/fr/monet-essai-de-figure-en-plein-air-femme-a-l-ombrelle-tournee-vers-la-gauche-monnaie-de-50eur-1-4oz",
-      "ok": true
-     },
-     {
       "t": "BATMAN - NOUVELLE INNOVATION Monnaie de 10€ Argent - Qualité BE Millésime 2026",
       "u": "https://www.monnaiedeparis.fr/fr/batman-nouvelle-innovation-monnaie-de-10eur-argent-qualite-be-millesime-2026",
       "ok": true
@@ -1742,6 +1730,11 @@
       "t": "L'Odyssée Spatiale avec Thomas Pesquet Monnaie 25€ Argent 2 Oz Connectée - Qualité BE Mill",
       "u": "https://www.monnaiedeparis.fr/fr/l-odyssee-spatiale-avec-thomas-pesquet-monnaie-25eur-argent-2-oz-connectee-qualite-be-millesime-2025",
       "ok": false
+     },
+     {
+      "t": "Monet, Essai de figure en plein-air : Femme à l’ombrelle tournée vers la gauche Monnaie de",
+      "u": "https://www.monnaiedeparis.fr/fr/monet-essai-de-figure-en-plein-air-femme-a-l-ombrelle-tournee-vers-la-gauche-monnaie-de-250eur-1-2",
+      "ok": true
      },
      {
       "t": "de monnaies de collection, de médailles et d’objets d’art .",
@@ -1757,10 +1750,10 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 469268,
+    "html_chars": 452649,
     "child_links": {
-     "count": 318,
-     "no_text": 64,
+     "count": 310,
+     "no_text": 60,
      "sample": [
       {
        "t": "en",
@@ -1889,7 +1882,7 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 123883,
+    "html_chars": 126987,
     "skipped_menu": 297,
     "skipped_menu_sample": [
      "Money, notes and coins",
@@ -2155,7 +2148,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133673,
+    "html_chars": 133861,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2260,9 +2253,33 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-14",
+     "newest": "2026-12-15",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Statistiques concernant la protection internationale et la protection temporaire - mois de novembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Luxembourg and Estonia-led IT Coalition mobilises over €1.87 billion in support of Ukraine",
+       "ok": false
+      },
+      {
+       "title": "Réunion de la Cellule d'évaluation du risque cyber",
+       "ok": false
+      },
+      {
+       "title": "Tesla Assisted Driving − accompagner l'innovation sans transiger sur la sécurité",
+       "ok": false
+      },
+      {
+       "title": "Comité de conjoncture du 15 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Xavier Bettel a participé à la réunion du Comité des ministres Benelux à Bruxelles",
+       "ok": false
+      },
       {
        "title": "Construire aujourd'hui l'Armée de demain - Le Herrenberg se modernise au service de celles et ceux qui servent",
        "ok": false
@@ -2297,30 +2314,6 @@
       },
       {
        "title": "Inauguration officielle du nouvel Accueil physique de Guichet.lu à l'avenue de la Gare",
-       "ok": false
-      },
-      {
-       "title": "Serge Wilmes au Conseil \"Environnement\" de l'Union européenne à Bruxelles",
-       "ok": false
-      },
-      {
-       "title": "Résumé des travaux du 11 décembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Signature du \"Gemengepakt vum interkulturellen Zesummeliewen\", remise du certificat de formation \"Animation d'",
-       "ok": false
-      },
-      {
-       "title": "Le ministre des Finances, Gilles Roth, a participé à la réunion de l'Eurogroupe à Bruxelles le 10 décembre 202",
-       "ok": false
-      },
-      {
-       "title": "Xylella fastidiosa: Aktuelle Situation und neue Karte der Befalls- und Pufferzonen",
-       "ok": false
-      },
-      {
-       "title": "Lex Delles a participé à la réunion du Conseil des ministres de l'Énergie de l'Union européenne",
        "ok": false
       }
      ]
@@ -2605,7 +2598,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 690414,
+    "html_chars": 693288,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -3568,7 +3561,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 140445,
+    "html_chars": 140604,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3938,14 +3931,14 @@
    "name": "Lithuanian Mint",
    "country": "LT",
    "section_url": "https://lithuanian-mint.lt/",
-   "section_http": 200,
-   "section_title": "Lietuvos Monetų Kalykla",
-   "link_feeds": [
-    "https://kalykla.lt/feed/"
-   ],
+   "section_error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)",
    "feeds_tried": [
     {
-     "url": "https://kalykla.lt/feed/",
+     "url": "https://lithuanian-mint.lt/rss.xml",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+     "url": "https://lithuanian-mint.lt/feed",
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
@@ -3996,7 +3989,7 @@
     }
    ],
    "method": "feed_descubierto",
-   "feed_url": "https://kalykla.lt/feed/",
+   "feed_url": "https://lithuanian-mint.lt/feed",
    "relevant": 6
   },
   "croatia_hnb": {
@@ -4172,7 +4165,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240077,
+    "html_chars": 240080,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4339,40 +4332,70 @@
    "name": "Bulgarian Mint",
    "country": "BG",
    "section_url": "https://www.mint.bg/",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7e716b7c6ab0>, 'C",
+   "section_http": 200,
+   "section_title": "Монетен двор на БНБ – монети, медали, ордени",
+   "link_feeds": [],
    "feeds_tried": [
     {
-     "url": "https://www.mint.bg/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7e716b7c7c"
+     "url": "https://mint.bg/rss.xml",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
-     "url": "https://www.mint.bg/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7e716b9d65a0>"
-    },
-    {
-     "url": "https://www.mint.bg/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7e716c86f"
-    },
-    {
-     "url": "https://www.mint.bg/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7e716c86d4c0>,"
-    },
-    {
-     "url": "https://www.mint.bg/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7e716c86c"
+     "url": "https://mint.bg/feed",
+     "http": 200,
+     "type": "application/rss+xml; charset=UTF-8",
+     "entries": 10,
+     "newest": "2026-11-27",
+     "relevant": 3,
+     "sample": [
+      {
+       "title": "Нов коледен продукт",
+       "ok": false
+      },
+      {
+       "title": "Медал “цар Самуил”",
+       "ok": false
+      },
+      {
+       "title": "Златна монета “Св. Иван Рилски”",
+       "ok": false
+      },
+      {
+       "title": "10 евро “Преображенски манастир” – изчерпана наличност",
+       "ok": false
+      },
+      {
+       "title": "10 евро “Преображенски манастир”",
+       "ok": true
+      },
+      {
+       "title": "Кюлчета от злато 999/1000 за раждане, кръщение и юбилей",
+       "ok": false
+      },
+      {
+       "title": "Медал “Рожден ден”",
+       "ok": false
+      },
+      {
+       "title": "Монета “150 години от Априлското въстание”",
+       "ok": true
+      },
+      {
+       "title": "Празничен медал “Лазарица – Цветница”",
+       "ok": false
+      },
+      {
+       "title": "Монета “150 години от рождението на Кръстьо Сарафов”",
+       "ok": true
+      }
+     ]
     }
    ],
-   "scrape": {
-    "anchors": 0,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7e716b93e480>, 'C"
-   },
-   "method": "scraping",
-   "relevant": 0
+   "method": "feed_descubierto",
+   "feed_url": "https://mint.bg/feed",
+   "relevant": 3
   },
   "monaco": {
    "name": "Gouvernement Princier de Monaco",
@@ -4393,6 +4416,14 @@
      "newest": "2026-12-15",
      "relevant": 0,
      "sample": [
+      {
+       "title": "L’IMSEE présente sa première étude sur les métiers dans le secteur privé à Monaco",
+       "ok": false
+      },
+      {
+       "title": "Emploi : dématérialisation du permis de travail et nouveau parcours d’embauche extra-hôtelier",
+       "ok": false
+      },
       {
        "title": "Monaco participe à la Conférence des Nations unies sur l’eau d’Abu Dhabi 2026",
        "ok": false
@@ -4423,14 +4454,6 @@
       },
       {
        "title": "U Giru de Natale 2026 : quels aménagements routiers prévus ?",
-       "ok": false
-      },
-      {
-       "title": "Cinquième réunion de la Commission consultative des archives d’intérêt public",
-       "ok": false
-      },
-      {
-       "title": "Participation de la Principauté de Monaco à la 27e session de la Conférence permanente des ministres de l’Éduc",
        "ok": false
       }
      ]
@@ -4464,7 +4487,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:124: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4482,7 +4505,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 444021,
+    "html_chars": 445407,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4621,25 +4644,11 @@
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [
-     "Andorra Business atrau una inversió de 10 milions d'euros en intel·ligència artificial aplicada a la lluita co",
-     "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb una subvenció mitjana"
-    ],
-    "coin_links": [
-     {
-      "t": "Andorra Business atrau una inversió de 10 milions d'euros en intel·ligència artificial apl",
-      "u": "https://www.govern.ad/ca/w/andorra-business-atrau-una-inversio-de-10-milions-d-euros-en-intel-ligencia-artificial-aplicada-a-la-lluita-contra-el-cancer",
-      "ok": false
-     },
-     {
-      "t": "42 famílies han rebut ajuts del Govern per facilitar la compra del primer habitatge, amb u",
-      "u": "https://www.govern.ad/ca/w/42-families-han-rebut-ajuts-del-govern-per-facilitar-la-compra-del-primer-habitatge-amb-una-subvencio-mitjana-de-61-000-",
-      "ok": false
-     }
-    ],
+    "rejected_sample": [],
+    "coin_links": [],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 893832,
+    "html_chars": 894066,
     "coin_filter": "news",
     "skipped_menu": 962
    },
