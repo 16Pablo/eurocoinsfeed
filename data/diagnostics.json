@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:04:16.133534+00:00",
+ "generated_at": "2026-12-16T17:15:45.136095+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 39.5,
+     "seconds": 55.2,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,17 +28,13 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
-      }
-     ],
-     "query": "por_celex"
+     "method": "POST",
+     "http": 200,
+     "seconds": 28.6,
+     "query": "por_celex",
+     "rows": 2,
+     "relevant": 0,
+     "skipped_not_notice": 0
     }
    ],
    "relevant": 0
@@ -245,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.538,31",
-     "€ 1.837,86",
-     "€ 1.577,99"
+     "€ 3.502,21",
+     "€ 1.819,12",
+     "€ 1.557,68"
     ],
     "coin_links": [
      {
@@ -389,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.538,31",
+      "t": "€ 3.502,21",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.837,86",
+      "t": "€ 1.819,12",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.577,99",
+      "t": "€ 1.557,68",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -418,7 +414,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156928,
+    "html_chars": 156927,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -709,7 +705,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286036,
+    "html_chars": 286030,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -983,9 +979,17 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-15",
+     "newest": "2026-12-16",
      "relevant": 0,
      "sample": [
+      {
+       "title": "El BCE publica las estadísticas supervisoras sobre el sector bancario relativas a las entidades significativas",
+       "ok": false
+      },
+      {
+       "title": "El Banco de España y el Banco de Portugal lanzan un portal para facilitar la transición coordinada del sector ",
+       "ok": false
+      },
       {
        "title": "Estado financiero consolidado del Eurosistema a 11 de diciembre de 2026",
        "ok": false
@@ -1036,14 +1040,6 @@
       },
       {
        "title": "Firma de convenio de colaboración entre el Ayuntamiento de Barcelona y el Banco de España",
-       "ok": false
-      },
-      {
-       "title": "David López Salido. Presentación del Observatorio Trimestral del Mercado Laboral 2026-T3",
-       "ok": false
-      },
-      {
-       "title": "José Luis Escrivá. Cercle Financer “Espanya i Europa, en els grans reptes econòmics”",
        "ok": false
       }
      ]
@@ -1205,7 +1201,9 @@
    "boe": [
     {
      "day": "2026-12-16",
-     "http": 404
+     "http": 200,
+     "items": 160,
+     "relevant": 0
     },
     {
      "day": "2026-12-15",
@@ -1750,7 +1748,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452649,
+    "html_chars": 451809,
     "child_links": {
      "count": 310,
      "no_text": 60,
@@ -2148,7 +2146,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133861,
+    "html_chars": 133573,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2210,8 +2208,8 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentino Garavani",
-     "Nuove Emissioni Zecca dello Stato: la Divisionale 12 pezzi 2026 porta il fascino del Reverse Proof sulle 2 eur"
+     "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mondo Piloti 2026 ha r",
+     "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentino Garavani"
     ],
     "coin_links": [
      {
@@ -2221,19 +2219,19 @@
       "menu": true
      },
      {
-      "t": "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentin",
-      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/03/zecca-dello-stato--due-monete-della-repubblica-italiana--celebrano-valentino-garavani",
+      "t": "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mo",
+      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/16/zecca-dello-stato--sold-out-la-moneta-per-il-mondiale-di-antonelli",
       "ok": false
      },
      {
-      "t": "Nuove Emissioni Zecca dello Stato: la Divisionale 12 pezzi 2026 porta il fascino del Rever",
-      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/11/24/zecca-dello-stato--la-divisionale-12-pezzi-2026-porta-il-fascino-del-reverse-proof-sulle-2-euro",
+      "t": "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentin",
+      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/03/zecca-dello-stato--due-monete-della-repubblica-italiana--celebrano-valentino-garavani",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163316,
+    "html_chars": 163342,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2253,9 +2251,45 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-15",
+     "newest": "2026-12-16",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Communiqué: Promesse solennelle de la 210e session de recrues et remise de décorations aux participantes et pa",
+       "ok": false
+      },
+      {
+       "title": "Le Conseil de gouvernement adopte certaines mesures au terme des échanges avec les organisations professionnel",
+       "ok": false
+      },
+      {
+       "title": "Publication d'une étude sur la formation des salaires",
+       "ok": false
+      },
+      {
+       "title": "Résultats de l'appel à projets conjoint visant à accélérer l'innovation dans les domaines des données, de l'in",
+       "ok": false
+      },
+      {
+       "title": "Briefing presse: travaux du Conseil de gouvernement",
+       "ok": false
+      },
+      {
+       "title": "Alcool au volant, tout se joue avant de prendre la route",
+       "ok": false
+      },
+      {
+       "title": "Xavier Bettel a participé au Conseil des affaires générales de l'UE à Bruxelles",
+       "ok": false
+      },
+      {
+       "title": "Publication du rapport annuel 2025-2026 du Conseil national de la productivité",
+       "ok": false
+      },
+      {
+       "title": "\"I Will Be Alright\" de Cyrus Neshvad poursuit sa course aux Oscars",
+       "ok": false
+      },
       {
        "title": "Statistiques concernant la protection internationale et la protection temporaire - mois de novembre 2026",
        "ok": false
@@ -2278,42 +2312,6 @@
       },
       {
        "title": "Xavier Bettel a participé à la réunion du Comité des ministres Benelux à Bruxelles",
-       "ok": false
-      },
-      {
-       "title": "Construire aujourd'hui l'Armée de demain - Le Herrenberg se modernise au service de celles et ceux qui servent",
-       "ok": false
-      },
-      {
-       "title": "Assermentation de 13 agents au ministère de la Fonction publique",
-       "ok": false
-      },
-      {
-       "title": "Lancement d'un appel à projets \"REPAIRING\" pour encourager la promotion de la réparation",
-       "ok": false
-      },
-      {
-       "title": "Xavier Bettel a participé au Conseil des affaires étrangères de l'UE à Bruxelles",
-       "ok": false
-      },
-      {
-       "title": "Eric Thill lance la Stratégie nationale pour l'avenir du secteur audiovisuel luxembourgeois à l'horizon 2035",
-       "ok": false
-      },
-      {
-       "title": "Lex Delles a présenté la stratégie du Luxembourg pour l'industrie du futur",
-       "ok": false
-      },
-      {
-       "title": "Assermentation d'un agent au ministère de l'Environnement, du Climat et de la Biodiversité",
-       "ok": false
-      },
-      {
-       "title": "Le système de santé luxembourgeois en bref : nouvelle édition disponible (HiT summary)",
-       "ok": false
-      },
-      {
-       "title": "Inauguration officielle du nouvel Accueil physique de Guichet.lu à l'avenue de la Gare",
        "ok": false
       }
      ]
@@ -2598,7 +2596,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 693288,
+    "html_chars": 691851,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2950,7 +2948,7 @@
     }
    ],
    "scrape": {
-    "anchors": 832,
+    "anchors": 833,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3155,7 +3153,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 469250,
+    "html_chars": 469840,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3163,9 +3161,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 807,
-     "no_text": 806,
+     "count": 808,
+     "no_text": 807,
      "sample": [
+      {
+       "t": "",
+       "u": "https://www.centralbank.cy/en/announcements/ccyb-16-12-2026"
+      },
       {
        "t": "",
        "u": "albank.cy/en/announcements/bank-lending-survey-october-2026-15-12-2026"
@@ -3185,10 +3187,6 @@
       {
        "t": "",
        "u": "ncements/sales-of-cyprus-euro-coins-mint-year-2025-and-2026-11-12-2026"
-      },
-      {
-       "t": "",
-       "u": "k.cy/en/announcements/strategy-of-the-central-bank-of-cyprus-2027-2029"
       }
      ]
     }
@@ -3261,9 +3259,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-14",
+     "newest": "2026-12-16",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Digitálne euro a likvidita slovenských bánk: ktorý funding model je najcitlivejší",
+       "ok": false
+      },
       {
        "title": "Euro dostáva krídla: Rada guvernérov vybrala návrh vychádzajúci z témy „Rieky a vtáky“",
        "ok": false
@@ -3298,10 +3300,6 @@
       },
       {
        "title": "Svišť vrchovský približuje krásu vysokohorskej prírody na novej zberateľskej eurominci",
-       "ok": false
-      },
-      {
-       "title": "Slovakia and the green transition: a technological capability gap [Analytická štúdia č. 27]",
        "ok": false
       }
      ]
@@ -3479,10 +3477,8 @@
     "detail_errors": 0,
     "rejected_sample": [
      "Emisný plán Mincovne Kremnica 2027",
-     "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
-     "Zlatá minca 10 Dollars - Fauna a flóra - motív flóra - Lomikameň okrúhlolistý",
-     "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
      "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+     "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
      "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec"
     ],
     "coin_links": [
@@ -3502,19 +3498,9 @@
       "ok": true
      },
      {
-      "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
-      "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
-      "ok": false
-     },
-     {
-      "t": "Zlatá minca 10 Dollars - Fauna a flóra - motív flóra - Lomikameň okrúhlolistý",
-      "u": "https://www.mint.sk/eshop/zlata-minca-10-dollars-fauna-flora-motiv-flora-lomikamen-okruhlolisty",
-      "ok": false
-     },
-     {
-      "t": "Zlatá minca 50 Francs (3,11g) - Svetoví moreplavci a objavitelia - Vikingovia",
-      "u": "https://www.mint.sk/eshop/zlata-minca-50-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
-      "ok": false
+      "t": "Album na mince - 5€ (2026-2030)",
+      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
+      "ok": true
      },
      {
       "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
@@ -3537,9 +3523,9 @@
       "ok": true
      },
      {
-      "t": "Album na mince - 5€ (2026-2030)",
-      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
-      "ok": true
+      "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+      "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
+      "ok": false
      },
      {
       "t": "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec",
@@ -3561,7 +3547,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 140604,
+    "html_chars": 144849,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3822,9 +3808,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-11",
-     "relevant": 2,
+     "newest": "2026-12-16",
+     "relevant": 1,
      "sample": [
+      {
+       "title": "SIA Tele2, SIA BITE Latvija, and Latvijas Mobilais Telefons SIA have been registered as deferred payment servi",
+       "ok": false
+      },
       {
        "title": "Latvijas Banka imposes a fine on SIA FF Forest by concluding an administrative agreement",
        "ok": false
@@ -3860,17 +3850,13 @@
       {
        "title": "Latvijas Banka announces its annual Student Scientific Research Paper Competition",
        "ok": false
-      },
-      {
-       "title": "Latvijas Banka will issue a special design 2 euro coin \"Christmas Market\"",
-       "ok": true
       }
      ]
     }
    ],
    "method": "feed_descubierto",
    "feed_url": "https://www.bank.lv/en/news-and-events/news-and-articles/news?tag=new-coins&format=feed&type=rss",
-   "relevant": 2
+   "relevant": 1
   },
   "lithuania_lb": {
    "name": "Lietuvos bankas",
@@ -3931,14 +3917,14 @@
    "name": "Lithuanian Mint",
    "country": "LT",
    "section_url": "https://lithuanian-mint.lt/",
-   "section_error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)",
+   "section_http": 200,
+   "section_title": "Lietuvos Monetų Kalykla",
+   "link_feeds": [
+    "https://kalykla.lt/feed/"
+   ],
    "feeds_tried": [
     {
-     "url": "https://lithuanian-mint.lt/rss.xml",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
-    },
-    {
-     "url": "https://lithuanian-mint.lt/feed",
+     "url": "https://kalykla.lt/feed/",
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
@@ -3989,7 +3975,7 @@
     }
    ],
    "method": "feed_descubierto",
-   "feed_url": "https://lithuanian-mint.lt/feed",
+   "feed_url": "https://kalykla.lt/feed/",
    "relevant": 6
   },
   "croatia_hnb": {
@@ -4165,7 +4151,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240080,
+    "html_chars": 240082,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4209,15 +4195,16 @@
     }
    },
    "method": "scraping",
-   "relevant": 3,
+   "relevant": 4,
    "watch": [
     {
      "url": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
      "http": 200,
-     "lines": 34,
+     "lines": 36,
      "title": "Euro coin issuance plan",
-     "added": 0,
-     "removed": 0
+     "added": 12,
+     "removed": 10,
+     "ref": "5a8b3f8d"
     }
    ]
   },
@@ -4297,7 +4284,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
@@ -4311,7 +4298,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4323,7 +4310,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33580
+    "html_chars": 33540
    },
    "method": "scraping",
    "relevant": 0
@@ -4413,9 +4400,17 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-15",
+     "newest": "2026-12-16",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Usages numériques et jeunesse : le Gouvernement associe les acteurs de la Principauté à l’élaboration de sa fe",
+       "ok": false
+      },
+      {
+       "title": "VTC et VLC étrangers : ouverture des demandes de vignettes haute saison 2027",
+       "ok": false
+      },
       {
        "title": "L’IMSEE présente sa première étude sur les métiers dans le secteur privé à Monaco",
        "ok": false
@@ -4446,14 +4441,6 @@
       },
       {
        "title": "Le Gouvernement réunit l’Observatoire du Commerce autour des perspectives du commerce en Principauté",
-       "ok": false
-      },
-      {
-       "title": "Visite des espaces rénovés du Centre Commercial de Fontvieille",
-       "ok": false
-      },
-      {
-       "title": "U Giru de Natale 2026 : quels aménagements routiers prévus ?",
        "ok": false
       }
      ]
@@ -4505,7 +4492,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 445407,
+    "html_chars": 445969,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4644,11 +4631,25 @@
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
+    "rejected_sample": [
+     "El salari mínim augmentarà un 4,6% el 2027 i se situarà en 1.641,47 euros mensuals",
+     "El Govern destina més d’1,4 milions d’euros a les primeres beques per a l’estudi del curs 2026-2027"
+    ],
+    "coin_links": [
+     {
+      "t": "El salari mínim augmentarà un 4,6% el 2027 i se situarà en 1.641,47 euros mensuals",
+      "u": "https://www.govern.ad/ca/w/el-salari-minim-augmentara-un-4-6-el-2027-i-se-situara-en-1-641-47-euros-mensuals",
+      "ok": false
+     },
+     {
+      "t": "El Govern destina més d’1,4 milions d’euros a les primeres beques per a l’estudi del curs ",
+      "u": "https://www.govern.ad/ca/w/el-govern-destina-mes-d-1-4-milions-d-euros-a-les-primeres-beques-per-a-l-estudi-del-curs-2026-2027",
+      "ok": false
+     }
+    ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 894066,
+    "html_chars": 894526,
     "coin_filter": "news",
     "skipped_menu": 962
    },
