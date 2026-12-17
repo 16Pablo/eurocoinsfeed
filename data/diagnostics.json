@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:04:05.685977+00:00",
+ "generated_at": "2026-12-17T22:06:49.764439+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 40.9,
+     "seconds": 59.9,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 34.0,
+     "seconds": 46.0,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -129,9 +129,17 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-14",
+     "newest": "2026-12-17",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+       "ok": false
+      },
+      {
+       "title": "Monetary policy decisions",
+       "ok": false
+      },
       {
        "title": "ECB selects design for new euro banknotes",
        "ok": false
@@ -183,14 +191,6 @@
       {
        "title": "Piero Cipollone: Interview with The Banker",
        "ok": false
-      },
-      {
-       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-       "ok": false
-      },
-      {
-       "title": "Piero Cipollone: Interview with The Asian Banker",
-       "ok": false
       }
      ]
     }
@@ -238,14 +238,14 @@
     }
    ],
    "scrape": {
-    "anchors": 237,
+    "anchors": 233,
     "accepted": 2,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.549,28",
-     "€ 1.843,57",
-     "€ 1.614,55"
+     "€ 3.554,18",
+     "€ 1.846,11",
+     "€ 1.611,35"
     ],
     "coin_links": [
      {
@@ -387,17 +387,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.549,28",
+      "t": "€ 3.554,18",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.843,57",
+      "t": "€ 1.846,11",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.614,55",
+      "t": "€ 1.611,35",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -416,7 +416,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156928,
+    "html_chars": 153733,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -503,9 +503,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-10-29",
+     "newest": "2026-12-16",
      "relevant": 0,
      "sample": [
+      {
+       "title": "The Library will be closed from 21 December 2026 to 4 January 2027 inclusive",
+       "ok": false
+      },
       {
        "title": "Pillar 2 - Adapting the deadline for filing the Qualified Domestic Minimum Top-up Tax (QDMTT) return",
        "ok": false
@@ -540,10 +544,6 @@
       },
       {
        "title": "Pillar 2 - Publication of returns related to top-up taxes (qualified domestic top-up tax and IRR) for the asse",
-       "ok": false
-      },
-      {
-       "title": "Pillar 2 - Notification of the entity filing the GloBE Information Return (GIR)",
        "ok": false
       }
      ]
@@ -594,15 +594,15 @@
        "ok": false
       },
       {
+       "title": "ECB publishes new digital euro progress report",
+       "ok": false
+      },
+      {
        "title": "Announcement of auction – Reopening of Federal Treasury notes",
        "ok": false
       },
       {
        "title": "3-months Billsof the European Stability Mechanism (ESM) – Auction result",
-       "ok": false
-      },
-      {
-       "title": "Reopening of five-year Federal notes (Bundesobligationen – “Bobls”) – Auction result",
        "ok": false
       }
      ]
@@ -707,7 +707,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286036,
+    "html_chars": 286030,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -900,7 +900,7 @@
     ],
     "http": 200,
     "page_title": "Münze Deutschland | Startseite | Sammler- und Gedenkmünzen",
-    "html_chars": 114920,
+    "html_chars": 116102,
     "skipped_menu": 44,
     "skipped_menu_sample": [
      "Alle Münzen",
@@ -985,6 +985,10 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "El BCE sube los tipos 25 puntos básicos en diciembre",
+       "ok": false
+      },
+      {
        "title": "Estadísticas de tarjetas",
        "ok": false
       },
@@ -1038,10 +1042,6 @@
       },
       {
        "title": "El Banco de España nombra a Alfonso Cárcamo como nuevo secretario general",
-       "ok": false
-      },
-      {
-       "title": "Conclusiones de la 64.ª reunión de la Junta General de la Junta Europea de Riesgo Sistémico del 26 de noviembr",
        "ok": false
       }
      ]
@@ -1295,7 +1295,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180697,
+    "html_chars": 180695,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1635,7 +1635,7 @@
     }
    ],
    "scrape": {
-    "anchors": 364,
+    "anchors": 365,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1764,7 +1764,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452364,
+    "html_chars": 452957,
     "child_links": {
      "count": 308,
      "no_text": 60,
@@ -1795,7 +1795,7 @@
       }
      ]
     },
-    "skipped_menu": 293,
+    "skipped_menu": 294,
     "skipped_menu_sample": [
      "Ma première pièce",
      "euros or 2",
@@ -1850,7 +1850,7 @@
     }
    ],
    "scrape": {
-    "anchors": 305,
+    "anchors": 306,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1896,8 +1896,8 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 126987,
-    "skipped_menu": 297,
+    "html_chars": 127160,
+    "skipped_menu": 298,
     "skipped_menu_sample": [
      "Money, notes and coins",
      "Single Euro Payments Area",
@@ -2162,7 +2162,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133317,
+    "html_chars": 133533,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2224,8 +2224,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mondo Piloti 2026 ha r",
-     "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentino Garavani"
+     "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mondo Piloti 2026 ha r"
     ],
     "coin_links": [
      {
@@ -2238,16 +2237,11 @@
       "t": "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mo",
       "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/16/zecca-dello-stato--sold-out-la-moneta-per-il-mondiale-di-antonelli",
       "ok": false
-     },
-     {
-      "t": "Nuove Emissioni Zecca dello Stato: due monete della Repubblica Italiana celebrano Valentin",
-      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/03/zecca-dello-stato--due-monete-della-repubblica-italiana--celebrano-valentino-garavani",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163342,
+    "html_chars": 163518,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2610,7 +2604,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 717663,
+    "html_chars": 715183,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2962,7 +2956,7 @@
     }
    ],
    "scrape": {
-    "anchors": 833,
+    "anchors": 834,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3167,7 +3161,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 469840,
+    "html_chars": 470258,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3175,9 +3169,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 808,
-     "no_text": 807,
+     "count": 809,
+     "no_text": 808,
      "sample": [
+      {
+       "t": "",
+       "u": "w.centralbank.cy/en/announcements/monetary-policy-decisions-17-12-2026"
+      },
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/ccyb-16-12-2026"
@@ -3197,10 +3195,6 @@
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/12-12-2026"
-      },
-      {
-       "t": "",
-       "u": "ncements/sales-of-cyprus-euro-coins-mint-year-2025-and-2026-11-12-2026"
       }
      ]
     }
@@ -3285,6 +3279,10 @@
        "ok": false
       },
       {
+       "title": "Európa mení pravidlá platieb. Majú byť bezpečnejšie a s jasnejšími poplatkami",
+       "ok": false
+      },
+      {
        "title": "Euro dostáva krídla: Rada guvernérov vybrala návrh vychádzajúci z témy „Rieky a vtáky“",
        "ok": false
       },
@@ -3310,10 +3308,6 @@
       },
       {
        "title": "Reach me if you can: How a better survey design improves the measurement of wealth inequality [Analytická štúd",
-       "ok": false
-      },
-      {
-       "title": "Fauna a flóra na Slovensku – svišť vrchovský",
        "ok": false
       }
      ]
@@ -4202,7 +4196,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240082,
+    "html_chars": 240077,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4334,7 +4328,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
@@ -4348,7 +4342,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4360,7 +4354,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 44001
+    "html_chars": 33540
    },
    "method": "scraping",
    "relevant": 0
@@ -4438,112 +4432,47 @@
    "name": "Gouvernement Princier de Monaco",
    "country": "MC",
    "section_url": "https://www.gouv.mc/",
-   "section_http": 200,
-   "section_title": "Portail Officiel du Gouvernement Princier de Monaco",
-   "link_feeds": [
-    "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
-    "https://www.gouv.mc/rss/feed/portail-gouv-publications-fr"
-   ],
+   "section_error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.gouv.mc/",
    "feeds_tried": [
     {
-     "url": "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
-     "http": 200,
-     "type": "application/xml; charset=utf-8",
-     "entries": 10,
-     "newest": "2026-12-16",
-     "relevant": 0,
-     "sample": [
-      {
-       "title": "Usages numériques et jeunesse : le Gouvernement associe les acteurs de la Principauté à l’élaboration de sa fe",
-       "ok": false
-      },
-      {
-       "title": "VTC et VLC étrangers : ouverture des demandes de vignettes haute saison 2027",
-       "ok": false
-      },
-      {
-       "title": "L’IMSEE présente sa première étude sur les métiers dans le secteur privé à Monaco",
-       "ok": false
-      },
-      {
-       "title": "Emploi : dématérialisation du permis de travail et nouveau parcours d’embauche extra-hôtelier",
-       "ok": false
-      },
-      {
-       "title": "Monaco participe à la Conférence des Nations unies sur l’eau d’Abu Dhabi 2026",
-       "ok": false
-      },
-      {
-       "title": "Réunion de la Commission de la fonction publique",
-       "ok": false
-      },
-      {
-       "title": "7e réunion du Comité de pilotage de la stratégie globale de lutte contre la corruption dans le cadre du cinqui",
-       "ok": false
-      },
-      {
-       "title": "Invest Monaco Forum De Monaco à Davos : éclairer les choix, ouvrir des perspectives",
-       "ok": false
-      },
-      {
-       "title": "Modification des plafonds des loyers de référence pour le calcul de l’Aide Nationale au Logement et de l’Alloc",
-       "ok": false
-      },
-      {
-       "title": "Le Gouvernement réunit l’Observatoire du Commerce autour des perspectives du commerce en Principauté",
-       "ok": false
-      }
-     ]
-    },
-    {
-     "url": "https://www.gouv.mc/rss/feed/portail-gouv-publications-fr",
-     "http": 200,
-     "type": "application/xml; charset=utf-8",
-     "entries": 0
-    },
-    {
      "url": "https://www.gouv.mc/rss.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "",
      "entries": 0
     },
     {
      "url": "https://www.gouv.mc/feed",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "",
      "entries": 0
     },
     {
      "url": "https://www.gouv.mc/feed.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "",
      "entries": 0
     },
     {
      "url": "https://www.gouv.mc/rss",
-     "http": 200,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0,
-     "bozo": "<unknown>:81:110: not well-formed (invalid token)"
+     "http": 503,
+     "type": "",
+     "entries": 0
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
-     "http": 404,
-     "type": "text/html; charset=UTF-8",
+     "http": 503,
+     "type": "",
      "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 76,
+    "anchors": 0,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [],
     "coin_links": [],
-    "http": 200,
-    "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446931,
-    "skipped_menu": 30
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.gouv.mc/"
    },
    "method": "scraping",
    "relevant": 0
@@ -4665,8 +4594,8 @@
     },
     {
      "url": "https://www.govern.ad/rss",
-     "http": 503,
-     "type": "text/html",
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
      "entries": 0
     },
     {
@@ -4677,13 +4606,31 @@
     }
    ],
    "scrape": {
-    "anchors": 0,
+    "anchors": 996,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.govern.ad/ca"
+    "rejected_sample": [
+     "El salari mínim augmentarà un 4,6% el 2027 i se situarà en 1.641,47 euros mensuals",
+     "El Govern destina més d’1,4 milions d’euros a les primeres beques per a l’estudi del curs 2026-2027"
+    ],
+    "coin_links": [
+     {
+      "t": "El salari mínim augmentarà un 4,6% el 2027 i se situarà en 1.641,47 euros mensuals",
+      "u": "https://www.govern.ad/ca/w/el-salari-minim-augmentara-un-4-6-el-2027-i-se-situara-en-1-641-47-euros-mensuals",
+      "ok": false
+     },
+     {
+      "t": "El Govern destina més d’1,4 milions d’euros a les primeres beques per a l’estudi del curs ",
+      "u": "https://www.govern.ad/ca/w/el-govern-destina-mes-d-1-4-milions-d-euros-a-les-primeres-beques-per-a-l-estudi-del-curs-2026-2027",
+      "ok": false
+     }
+    ],
+    "http": 200,
+    "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
+    "html_chars": 893196,
+    "coin_filter": "news",
+    "skipped_menu": 963
    },
    "method": "scraping",
    "relevant": 0
