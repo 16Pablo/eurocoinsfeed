@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:52:01.690938+00:00",
+ "generated_at": "2026-12-17T13:04:05.685977+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 43.0,
+     "seconds": 40.9,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 21.8,
+     "seconds": 34.0,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -46,75 +46,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_http": 200,
-   "section_title": "Commemorative coins - Economy and Finance - European Commission",
-   "link_feeds": [],
-   "scrape": {
-    "anchors": 82,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Euro coins and notes",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156886,
-    "coin_filter": "news",
-    "skipped_menu": 36,
-    "skipped_menu_sample": [
-     "Euro coins and notes",
-     "Euro coins"
-    ]
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -241,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.556,63",
-     "€ 1.847,39",
-     "€ 1.608,14"
+     "€ 3.549,28",
+     "€ 1.843,57",
+     "€ 1.614,55"
     ],
     "coin_links": [
      {
@@ -385,17 +387,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.556,63",
+      "t": "€ 3.549,28",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.847,39",
+      "t": "€ 1.843,57",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.608,14",
+      "t": "€ 1.614,55",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -414,7 +416,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156927,
+    "html_chars": 156928,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -705,7 +707,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286030,
+    "html_chars": 286036,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -979,9 +981,13 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-16",
+     "newest": "2026-12-17",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Estadísticas de tarjetas",
+       "ok": false
+      },
       {
        "title": "Orientaciones del Banco de España para la protección de la clientela ante ciberincidentes",
        "ok": false
@@ -1036,10 +1042,6 @@
       },
       {
        "title": "Conclusiones de la 64.ª reunión de la Junta General de la Junta Europea de Riesgo Sistémico del 26 de noviembr",
-       "ok": false
-      },
-      {
-       "title": "DG de Estabilidad Financiera, Regulación y Resolución. Informe de Estabilidad Financiera - Otoño de 2026",
        "ok": false
       }
      ]
@@ -1201,7 +1203,9 @@
    "boe": [
     {
      "day": "2026-12-17",
-     "http": 404
+     "http": 200,
+     "items": 232,
+     "relevant": 0
     },
     {
      "day": "2026-12-16",
@@ -1291,7 +1295,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180695,
+    "html_chars": 180697,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1631,20 +1635,27 @@
     }
    ],
    "scrape": {
-    "anchors": 366,
+    "anchors": 364,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "semeuse les mythes de l or monnaie de 5 000eur en or cresus qualite bu millesime 2026",
+     "ma premiere piece",
      "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la Monnaie de Paris co",
      "Nouveauté 2025-2026 Histoire de l'automobile L’histoire de l’automobile s’écrit aussi en monnaies. Lancée en 2",
      "Nouveauté 2019-...-2026 UNESCO : Patrimoine Mondial La collection UNESCO Patrimoine Mondial nous fait voyager ",
      "Voir toutes les monnaies",
      "L'Odyssée Spatiale avec Thomas Pesquet Monnaie 25€ Argent 2 Oz Connectée - Qualité BE Millésime 2025",
+     "nocturne les coulisses de la monnaie",
      "de monnaies de collection, de médailles et d’objets d’art ."
     ],
     "coin_links": [
+     {
+      "t": "Ma première pièce",
+      "u": "https://www.monnaiedeparis.fr/fr/ma-premiere-piece",
+      "ok": false,
+      "menu": true
+     },
      {
       "t": "euros or 2",
       "u": "https://www.monnaiedeparis.fr/fr/monnaies/euros-or-2",
@@ -1694,12 +1705,6 @@
       "menu": true
      },
      {
-      "t": "semeuse les mythes de l or monnaie de 5 000eur en or cresus qualite bu millesime 2026",
-      "u": "https://www.monnaiedeparis.fr/fr/semeuse-les-mythes-de-l-or-monnaie-de-5-000eur-en-or-cresus-qualite-bu-millesime-2026",
-      "ok": false,
-      "via": "slug"
-     },
-     {
       "t": "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la",
       "u": "https://www.monnaiedeparis.fr/batman",
       "ok": false
@@ -1725,6 +1730,11 @@
       "ok": true
      },
      {
+      "t": "Semeuse - Les Mythes de l'Or Monnaie de 5 000€ en Or - Crésus - Qualité BU Millésime 2026",
+      "u": "https://www.monnaiedeparis.fr/fr/semeuse-les-mythes-de-l-or-monnaie-de-5-000eur-en-or-cresus-qualite-bu-millesime-2026",
+      "ok": true
+     },
+     {
       "t": "L'Odyssée Spatiale avec Thomas Pesquet Monnaie 25€ Argent 2 Oz Connectée - Qualité BE Mill",
       "u": "https://www.monnaiedeparis.fr/fr/l-odyssee-spatiale-avec-thomas-pesquet-monnaie-25eur-argent-2-oz-connectee-qualite-be-millesime-2025",
       "ok": false
@@ -1733,6 +1743,12 @@
       "t": "Monet, Essai de figure en plein-air : Femme à l’ombrelle tournée vers la gauche Monnaie de",
       "u": "https://www.monnaiedeparis.fr/fr/monet-essai-de-figure-en-plein-air-femme-a-l-ombrelle-tournee-vers-la-gauche-monnaie-de-250eur-1-2",
       "ok": true
+     },
+     {
+      "t": "nocturne les coulisses de la monnaie",
+      "u": "https://www.monnaiedeparis.fr/fr/nocturne-les-coulisses-de-la-monnaie",
+      "ok": false,
+      "via": "slug"
      },
      {
       "t": "de monnaies de collection, de médailles et d’objets d’art .",
@@ -1748,9 +1764,9 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452765,
+    "html_chars": 452364,
     "child_links": {
-     "count": 310,
+     "count": 308,
      "no_text": 60,
      "sample": [
       {
@@ -1779,16 +1795,16 @@
       }
      ]
     },
-    "skipped_menu": 295,
+    "skipped_menu": 293,
     "skipped_menu_sample": [
+     "Ma première pièce",
      "euros or 2",
      "Euros Argent & Métaux courants",
      "Monnaies de collection classiques",
      "Découvrir toutes les monnaies",
      "Guide du collectionneur L'univers de la monnaie Découvrir",
      "Mon anniversaire à la Monnaie",
-     "Le rôle de la monnaie aujourd'hui",
-     "Euro, les pièces en circulation"
+     "Le rôle de la monnaie aujourd'hui"
     ]
    },
    "method": "scraping",
@@ -2146,7 +2162,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133439,
+    "html_chars": 133317,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2251,15 +2267,39 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-16",
+     "newest": "2026-12-17",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Le crédit d'impôt \"Bëllegen Akt\" porté à 45.000 euros",
+       "ok": false
+      },
+      {
+       "title": "Infections respiratoires: rétrospective de la semaine du 7 au 13 décembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Marché immobilier résidentiel au 3e trimestre 2026: activité en repli, prix de vente en légère hausse et loyer",
+       "ok": false
+      },
+      {
+       "title": "Les mesures de soutien du \"Resilienzpak\" pour atténuer la hausse des prix de l'énergie prolongées en 2027",
+       "ok": false
+      },
+      {
+       "title": "Résumé des travaux du 16 décembre 2026",
+       "ok": false
+      },
       {
        "title": "Communiqué: Promesse solennelle de la 210e session de recrues et remise de décorations aux participantes et pa",
        "ok": false
       },
       {
        "title": "Le Conseil de gouvernement adopte certaines mesures au terme des échanges avec les organisations professionnel",
+       "ok": false
+      },
+      {
+       "title": "La Cellule de facilitation urbanisme et environnement devient le Département de la facilitation de projets ter",
        "ok": false
       },
       {
@@ -2279,39 +2319,15 @@
        "ok": false
       },
       {
+       "title": "Le ministère de l'Économie lance la deuxième édition de la formation de base pour guides touristiques",
+       "ok": false
+      },
+      {
        "title": "Xavier Bettel a participé au Conseil des affaires générales de l'UE à Bruxelles",
        "ok": false
       },
       {
        "title": "Publication du rapport annuel 2025-2026 du Conseil national de la productivité",
-       "ok": false
-      },
-      {
-       "title": "\"I Will Be Alright\" de Cyrus Neshvad poursuit sa course aux Oscars",
-       "ok": false
-      },
-      {
-       "title": "Statistiques concernant la protection internationale et la protection temporaire - mois de novembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Luxembourg and Estonia-led IT Coalition mobilises over €1.87 billion in support of Ukraine",
-       "ok": false
-      },
-      {
-       "title": "Réunion de la Cellule d'évaluation du risque cyber",
-       "ok": false
-      },
-      {
-       "title": "Tesla Assisted Driving − accompagner l'innovation sans transiger sur la sécurité",
-       "ok": false
-      },
-      {
-       "title": "Comité de conjoncture du 15 décembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Xavier Bettel a participé à la réunion du Comité des ministres Benelux à Bruxelles",
        "ok": false
       }
      ]
@@ -2415,7 +2431,7 @@
     }
    ],
    "scrape": {
-    "anchors": 240,
+    "anchors": 249,
     "accepted": 20,
     "second_chance": 0,
     "detail_errors": 1,
@@ -2433,8 +2449,8 @@
      "Non European coins",
      "NGC Graded Foreign Coins",
      "Craft of Coin making",
-     "250 years The First Salute – Silver 1 Ounce €199.00 Add to Cart",
-     "250 years The First Salute – Silver 2 Ounce €319.00 Out of stock"
+     "Restrike Rose Shilling 2027 Silver 1 Ounce €259.00 Add to Cart",
+     "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Out of stock"
     ],
     "coin_links": [
      {
@@ -2532,6 +2548,26 @@
       "ok": true
      },
      {
+      "t": "Restrike Rose Shilling 2027 Silver 1 Ounce €259.00 Add to Cart",
+      "u": "https://www.royaldutchmint.com/restrike-rose-shilling-2027-silver-1-ounce",
+      "ok": false
+     },
+     {
+      "t": "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Out of stock",
+      "u": "https://www.royaldutchmint.com/restrike-rose-shilling-2027-silver-2-ounce",
+      "ok": false
+     },
+     {
+      "t": "Restrike Rose Shilling 2027 Gold 1 Ounce €5,895.00 Add to Cart",
+      "u": "https://www.royaldutchmint.com/restrike-rose-shilling-2027-gold-1-ounce",
+      "ok": false
+     },
+     {
+      "t": "Restrike Rose Shilling 2027 Gold 2 Ounce €11,195.00 Add to Cart",
+      "u": "https://www.royaldutchmint.com/restrike-rose-shilling-2027-gold-2-ounce",
+      "ok": false
+     },
+     {
       "t": "250 years The First Salute – Silver 1 Ounce €199.00 Add to Cart",
       "u": "https://www.royaldutchmint.com/250-years-the-first-salute-silver-1-ounce",
       "ok": false
@@ -2570,33 +2606,11 @@
       "t": "Silver Ducat “Bentheimerpoort” 2026 €139.95 Add to Cart",
       "u": "https://www.royaldutchmint.com/silver-ducat-bentheimerpoort-2026",
       "ok": false
-     },
-     {
-      "t": "Silver Ducat “Poelepoort” 2025 €104.95 Add to Cart",
-      "u": "https://www.royaldutchmint.com/silver-ducat-poelepoort-2025",
-      "ok": false
-     },
-     {
-      "t": "Malta 3 Euro 2026 “Game of Thrones” Silver ½ Ounce Prooflike",
-      "u": "https://www.royaldutchmint.com/malta-3-euro-2026-game-of-thrones-silver-ounce-prooflike",
-      "ok": false,
-      "via": "attr"
-     },
-     {
-      "t": "Malta 2 ½ Euro 2026 “Game of Thrones” in Coincard",
-      "u": "https://www.royaldutchmint.com/malta-2-euro-2026-game-of-thrones-in-coincard",
-      "ok": false,
-      "via": "attr"
-     },
-     {
-      "t": "JEEJ x Royal Dutch Mint – Silver €245.00 Add to Cart",
-      "u": "https://www.royaldutchmint.com/jeej-x-royal-dutch-mint-silver",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 690414,
+    "html_chars": 717663,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -3259,9 +3273,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-16",
+     "newest": "2026-12-17",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Inflácia je najnižšia od mája 2021, no úľava bude len dočasná",
+       "ok": false
+      },
       {
        "title": "Digitálne euro a likvidita slovenských bánk: ktorý funding model je najcitlivejší",
        "ok": false
@@ -3296,10 +3314,6 @@
       },
       {
        "title": "Fauna a flóra na Slovensku – svišť vrchovský",
-       "ok": false
-      },
-      {
-       "title": "Svišť vrchovský približuje krásu vysokohorskej prírody na novej zberateľskej eurominci",
        "ok": false
       }
      ]
@@ -3472,7 +3486,7 @@
    ],
    "scrape": {
     "anchors": 56,
-    "accepted": 6,
+    "accepted": 7,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -3503,14 +3517,19 @@
       "ok": true
      },
      {
-      "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-proof-50-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "t": "Strieborná minca 10€ (2026) BU - 250. výročie vysviacky Veľkého evanjelického kostola na P",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
       "ok": true
      },
      {
       "t": "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
       "u": "https://www.mint.sk/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
       "ok": false
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-proof-50-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
      },
      {
       "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
@@ -3547,7 +3566,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 141934,
+    "html_chars": 142581,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3560,7 +3579,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 6
+   "relevant": 7
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3808,9 +3827,17 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-16",
+     "newest": "2026-12-17",
      "relevant": 1,
      "sample": [
+      {
+       "title": "Latvijas Banka is issuing a licence to Baltic Pay SIA to operate as a payment institution",
+       "ok": false
+      },
+      {
+       "title": "Latvijas Banka is issuing a licence to SIA AlphaRoute to operate as a payment institution and is expanding the",
+       "ok": false
+      },
       {
        "title": "SIA Tele2, SIA BITE Latvija, and Latvijas Mobilais Telefons SIA have been registered as deferred payment servi",
        "ok": false
@@ -3842,14 +3869,6 @@
       {
        "title": "Latvijas Banka is issuing two licences to Depa Latvia SIA",
        "ok": false
-      },
-      {
-       "title": "The Nordic-Baltic Macroprudential Forum (NBMF) has published a report on macroprudential capital requirements ",
-       "ok": false
-      },
-      {
-       "title": "Latvijas Banka announces its annual Student Scientific Research Paper Competition",
-       "ok": false
       }
      ]
     }
@@ -3865,42 +3884,74 @@
    "feeds_tried": [
     {
      "url": "https://www.lb.lt/en/news/rss",
-     "http": 403,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.lb.lt/rss.xml",
-     "http": 403,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.lb.lt/feed",
-     "http": 403,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.lb.lt/feed.xml",
-     "http": 403,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.lb.lt/rss",
-     "http": 403,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.lb.lt/atom.xml",
-     "http": 403,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "http": 200,
+     "type": "text/xml; charset=utf-8",
+     "entries": 50,
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "Lithuania Sees Entry of Polish Capital Market Leader",
+       "ok": false
+      },
+      {
+       "title": "The National Bank of Ukraine and Polish, Lithuanian and Spanish Partners marked the conclusion of the EU-funde",
+       "ok": false
+      },
+      {
+       "title": "Lietuvos bankas published the balance of payments of the Republic of Lithuania for October 2026",
+       "ok": false
+      },
+      {
+       "title": "A US payments infrastructure unicorn acquires a FinTech company licensed in Lithuania",
+       "ok": false
+      },
+      {
+       "title": "Loan and deposit portfolios of Lithuanian households and businesses saw growth in October 2026",
+       "ok": false
+      },
+      {
+       "title": "Gediminas Šimkus: Fraud has become an organised system – its prevention must become one too",
+       "ok": false
+      },
+      {
+       "title": "Updated CENTROlink rules with payment rates going down and participation conditions changing",
+       "ok": false
+      },
+      {
+       "title": "IMF: Lithuania’s economic growth remains robust, but sound fiscal policy must be ensured in the medium term",
+       "ok": false
+      },
+      {
+       "title": "Balance of payments of the Republic of Lithuania: September 2026",
+       "ok": false
+      },
+      {
+       "title": "A global player joins Lithuania’s crypto-asset services market",
+       "ok": false
+      },
+      {
+       "title": "In September 2026, interest rates on household deposits in Lithuania were above the euro area average, while i",
+       "ok": false
+      },
+      {
+       "title": "Lietuvos bankas: access blocked to almost 30 websites unlawfully offering crypto-asset services",
+       "ok": false
+      },
+      {
+       "title": "In September 2026, the volume of loans for consumption and house purchase granted to Lithuanian residents incr",
+       "ok": false
+      },
+      {
+       "title": "We would welcome your feedback on the data published by Lietuvos bankas",
+       "ok": false
+      },
+      {
+       "title": "Balance of payments of the Republic of Lithuania: August 2026",
+       "ok": false
+      }
+     ]
     }
    ],
-   "section_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.lb.lt/en/coins",
    "scrape": {
     "anchors": 0,
     "accepted": 0,
@@ -3910,7 +3961,7 @@
     "coin_links": [],
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.lb.lt/en/coins"
    },
-   "method": "scraping",
+   "method": "feeds_a_mano+scraping",
    "relevant": 0
   },
   "lithuania_mint": {
@@ -4283,14 +4334,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4473,7 +4524,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:153: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:110: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4491,7 +4542,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446946,
+    "html_chars": 446931,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4614,8 +4665,8 @@
     },
     {
      "url": "https://www.govern.ad/rss",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
+     "http": 503,
+     "type": "text/html",
      "entries": 0
     },
     {
@@ -4626,31 +4677,13 @@
     }
    ],
    "scrape": {
-    "anchors": 995,
+    "anchors": 0,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [
-     "El salari mínim augmentarà un 4,6% el 2027 i se situarà en 1.641,47 euros mensuals",
-     "El Govern destina més d’1,4 milions d’euros a les primeres beques per a l’estudi del curs 2026-2027"
-    ],
-    "coin_links": [
-     {
-      "t": "El salari mínim augmentarà un 4,6% el 2027 i se situarà en 1.641,47 euros mensuals",
-      "u": "https://www.govern.ad/ca/w/el-salari-minim-augmentara-un-4-6-el-2027-i-se-situara-en-1-641-47-euros-mensuals",
-      "ok": false
-     },
-     {
-      "t": "El Govern destina més d’1,4 milions d’euros a les primeres beques per a l’estudi del curs ",
-      "u": "https://www.govern.ad/ca/w/el-govern-destina-mes-d-1-4-milions-d-euros-a-les-primeres-beques-per-a-l-estudi-del-curs-2026-2027",
-      "ok": false
-     }
-    ],
-    "http": 200,
-    "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 893040,
-    "coin_filter": "news",
-    "skipped_menu": 962
+    "rejected_sample": [],
+    "coin_links": [],
+    "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.govern.ad/ca"
    },
    "method": "scraping",
    "relevant": 0
