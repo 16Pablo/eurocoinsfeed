@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:15:45.136095+00:00",
+ "generated_at": "2026-12-17T00:06:37.619866+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 55.2,
+     "seconds": 82.8,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 28.6,
+     "seconds": 48.3,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -46,75 +46,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_http": 200,
-   "section_title": "Commemorative coins - Economy and Finance - European Commission",
-   "link_feeds": [],
-   "scrape": {
-    "anchors": 82,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Euro coins and notes",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156886,
-    "coin_filter": "news",
-    "skipped_menu": 36,
-    "skipped_menu_sample": [
-     "Euro coins and notes",
-     "Euro coins"
-    ]
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -241,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.502,21",
-     "€ 1.819,12",
-     "€ 1.557,68"
+     "€ 3.538,31",
+     "€ 1.837,86",
+     "€ 1.586,88"
     ],
     "coin_links": [
      {
@@ -385,17 +387,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.502,21",
+      "t": "€ 3.538,31",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.819,12",
+      "t": "€ 1.837,86",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.557,68",
+      "t": "€ 1.586,88",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -705,7 +707,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286030,
+    "html_chars": 286036,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -983,6 +985,10 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "Orientaciones del Banco de España para la protección de la clientela ante ciberincidentes",
+       "ok": false
+      },
+      {
        "title": "El BCE publica las estadísticas supervisoras sobre el sector bancario relativas a las entidades significativas",
        "ok": false
       },
@@ -1036,10 +1042,6 @@
       },
       {
        "title": "DG de Estabilidad Financiera, Regulación y Resolución. Informe de Estabilidad Financiera - Otoño de 2026",
-       "ok": false
-      },
-      {
-       "title": "Firma de convenio de colaboración entre el Ayuntamiento de Barcelona y el Banco de España",
        "ok": false
       }
      ]
@@ -1200,6 +1202,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-17",
+     "http": 404
+    },
+    {
      "day": "2026-12-16",
      "http": 200,
      "items": 160,
@@ -1216,10 +1222,6 @@
      "http": 200,
      "items": 297,
      "relevant": 0
-    },
-    {
-     "day": "2026-12-13",
-     "http": 404
     }
    ],
    "relevant": 0
@@ -1291,7 +1293,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180695,
+    "html_chars": 182253,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1748,7 +1750,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 451809,
+    "html_chars": 451757,
     "child_links": {
      "count": 310,
      "no_text": 60,
@@ -2146,7 +2148,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133573,
+    "html_chars": 133439,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2231,7 +2233,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163342,
+    "html_chars": 163392,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2255,11 +2257,19 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "Résumé des travaux du 16 décembre 2026",
+       "ok": false
+      },
+      {
        "title": "Communiqué: Promesse solennelle de la 210e session de recrues et remise de décorations aux participantes et pa",
        "ok": false
       },
       {
        "title": "Le Conseil de gouvernement adopte certaines mesures au terme des échanges avec les organisations professionnel",
+       "ok": false
+      },
+      {
+       "title": "La Cellule de facilitation urbanisme et environnement devient le Département de la facilitation de projets ter",
        "ok": false
       },
       {
@@ -2304,14 +2314,6 @@
       },
       {
        "title": "Tesla Assisted Driving − accompagner l'innovation sans transiger sur la sécurité",
-       "ok": false
-      },
-      {
-       "title": "Comité de conjoncture du 15 décembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Xavier Bettel a participé à la réunion du Comité des ministres Benelux à Bruxelles",
        "ok": false
       }
      ]
@@ -2596,7 +2598,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 691851,
+    "html_chars": 690414,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -3547,7 +3549,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 144849,
+    "html_chars": 141934,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -4151,7 +4153,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240082,
+    "html_chars": 240076,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4195,16 +4197,15 @@
     }
    },
    "method": "scraping",
-   "relevant": 4,
+   "relevant": 3,
    "watch": [
     {
      "url": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
      "http": 200,
      "lines": 36,
      "title": "Euro coin issuance plan",
-     "added": 12,
-     "removed": 10,
-     "ref": "5a8b3f8d"
+     "added": 0,
+     "removed": 0
     }
    ]
   },
@@ -4284,7 +4285,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
@@ -4298,7 +4299,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4474,7 +4475,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:97: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4492,7 +4493,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 445969,
+    "html_chars": 446796,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4649,7 +4650,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 894526,
+    "html_chars": 893040,
     "coin_filter": "news",
     "skipped_menu": 962
    },
