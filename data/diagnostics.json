@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:24:09.430055+00:00",
+ "generated_at": "2026-12-18T12:46:32.672028+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -9,35 +9,22 @@
    "method": "sparql",
    "sparql": [
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 63.5,
-     "query": "por_titulo",
-     "rows": 24,
-     "skipped_sample": [
-      "C/2026/05648 | New national side of euro coins intended for circulation",
-      "C/2026/05635 | New national side of euro coins intended for circulation",
-      "C/2026/05652 | New national side of euro coins intended for circulation",
-      "C/2026/05645 | New national side of euro coins intended for circulation",
-      "C/2026/05644 | New national side of euro coins intended for circulation",
-      "C/2026/05663 | New national side of euro coins intended for circulation",
-      "C/2026/05660 | New national side of euro coins intended for circulation",
-      "C/2026/05642 | New national side of euro coins intended for circulation"
-     ],
-     "relevant": 0,
-     "skipped_not_notice": 24
-    },
-    {
      "method": "GET",
-     "http": 200,
-     "seconds": 68.2,
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.4,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
+       "seconds": 90.4
       }
      ],
+     "query": "por_titulo"
+    },
+    {
+     "method": "POST",
+     "http": 200,
+     "seconds": 35.8,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -53,77 +40,75 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 200,
-     "type": "application/rss+xml; charset=utf-8",
-     "entries": 30,
-     "newest": "2026-10-14",
-     "relevant": 0,
-     "sample": [
-      {
-       "title": "35 years of the Erasmus programme - Finland",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovakia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovenia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Portugal",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Austria",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Netherlands",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Malta",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Luxembourg",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Lithuania",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Latvia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Cyprus",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Italy",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - France",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Spain",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Greece",
-       "ok": true
-      }
-     ],
-     "skipped_old": 30
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss.xml",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/atom.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
     }
    ],
-   "method": "feeds_a_mano",
+   "section_http": 200,
+   "section_title": "Commemorative coins - Economy and Finance - European Commission",
+   "link_feeds": [],
+   "scrape": {
+    "anchors": 82,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [
+     {
+      "t": "Euro coins and notes",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Commemorative coins - Economy and Finance - European Commission",
+    "html_chars": 156886,
+    "coin_filter": "news",
+    "skipped_menu": 36,
+    "skipped_menu_sample": [
+     "Euro coins and notes",
+     "Euro coins"
+    ]
+   },
+   "method": "scraping",
    "relevant": 0
   },
   "ecb": {
@@ -136,9 +121,13 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-17",
+     "newest": "2026-12-18",
      "relevant": 0,
      "sample": [
+      {
+       "title": "ECB wage tracker at 2.7% in 2027",
+       "ok": false
+      },
       {
        "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
        "ok": false
@@ -194,10 +183,6 @@
       {
        "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
        "ok": false
-      },
-      {
-       "title": "Piero Cipollone: Interview with The Banker",
-       "ok": false
       }
      ]
     }
@@ -250,9 +235,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.534,66",
-     "€ 1.835,97",
-     "€ 1.602,37"
+     "€ 3.522,57",
+     "€ 1.829,69",
+     "€ 1.590,58"
     ],
     "coin_links": [
      {
@@ -394,17 +379,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.534,66",
+      "t": "€ 3.522,57",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.835,97",
+      "t": "€ 1.829,69",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.602,37",
+      "t": "€ 1.590,58",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -423,7 +408,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 153733,
+    "html_chars": 153649,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -569,9 +554,13 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-11",
+     "newest": "2026-12-18",
      "relevant": 0,
      "sample": [
+      {
+       "title": "The Bundesbank’s Forecast for Germany: German economy in an upswing | Government spending is supporting econom",
+       "ok": false
+      },
       {
        "title": "Graduation Speech at Goethe University",
        "ok": false
@@ -606,10 +595,6 @@
       },
       {
        "title": "Announcement of auction – Reopening of Federal Treasury notes",
-       "ok": false
-      },
-      {
-       "title": "3-months Billsof the European Stability Mechanism (ESM) – Auction result",
        "ok": false
       }
      ]
@@ -800,7 +785,7 @@
     }
    ],
    "scrape": {
-    "anchors": 63,
+    "anchors": 64,
     "accepted": 6,
     "second_chance": 0,
     "detail_errors": 0,
@@ -907,7 +892,7 @@
     ],
     "http": 200,
     "page_title": "Münze Deutschland | Startseite | Sammler- und Gedenkmünzen",
-    "html_chars": 116102,
+    "html_chars": 116175,
     "skipped_menu": 44,
     "skipped_menu_sample": [
      "Alle Münzen",
@@ -988,9 +973,21 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-17",
+     "newest": "2026-12-18",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Balanza de pagos mensual de la zona del euro: octubre de 2026",
+       "ok": false
+      },
+      {
+       "title": "La deuda de las Administraciones Públicas se situó en octubre de 2026 en el 98,9 % del PIB",
+       "ok": false
+      },
+      {
+       "title": "Encuesta del Banco de España sobre la Actividad Empresarial (EBAE): cuarto trimestre de 2026",
+       "ok": false
+      },
       {
        "title": "El BCE sube los tipos 25 puntos básicos en diciembre",
        "ok": false
@@ -1037,18 +1034,6 @@
       },
       {
        "title": "El Banco de España y el Ayuntamiento de Barcelona impulsarán un Polo de Actividad Económica especializado en f",
-       "ok": false
-      },
-      {
-       "title": "Estado financiero consolidado del Eurosistema a 4 de diciembre de 2026",
-       "ok": false
-      },
-      {
-       "title": "Entrevista al director general de Operaciones, Mercados y Sistemas de Pago en Diario de Avisos",
-       "ok": false
-      },
-      {
-       "title": "El Banco de España nombra a Alfonso Cárcamo como nuevo secretario general",
        "ok": false
       }
      ]
@@ -1210,7 +1195,9 @@
    "boe": [
     {
      "day": "2026-12-18",
-     "http": 404
+     "http": 200,
+     "items": 225,
+     "relevant": 0
     },
     {
      "day": "2026-12-17",
@@ -1300,7 +1287,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180693,
+    "html_chars": 180695,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1640,7 +1627,7 @@
     }
    ],
    "scrape": {
-    "anchors": 365,
+    "anchors": 367,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1769,9 +1756,9 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452849,
+    "html_chars": 452665,
     "child_links": {
-     "count": 308,
+     "count": 310,
      "no_text": 60,
      "sample": [
       {
@@ -1800,7 +1787,7 @@
       }
      ]
     },
-    "skipped_menu": 294,
+    "skipped_menu": 296,
     "skipped_menu_sample": [
      "Ma première pièce",
      "euros or 2",
@@ -1855,7 +1842,7 @@
     }
    ],
    "scrape": {
-    "anchors": 306,
+    "anchors": 307,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -1901,8 +1888,8 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 127083,
-    "skipped_menu": 298,
+    "html_chars": 127250,
+    "skipped_menu": 299,
     "skipped_menu_sample": [
      "Money, notes and coins",
      "Single Euro Payments Area",
@@ -2126,8 +2113,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "La BCE ha selezionato il bozzetto per le nuove banconote in euro",
-     "Banche e moneta: serie nazionali - Ottobre 2026"
+     "La BCE ha selezionato il bozzetto per le nuove banconote in euro"
     ],
     "coin_links": [
      {
@@ -2158,16 +2144,11 @@
       "t": "La BCE ha selezionato il bozzetto per le nuove banconote in euro",
       "u": "https://www.bancaditalia.it/media/notizia/la-bce-ha-selezionato-il-bozzetto-per-le-nuove-banconote-in-euro/",
       "ok": false
-     },
-     {
-      "t": "Banche e moneta: serie nazionali - Ottobre 2026",
-      "u": "https://www.bancaditalia.it/media/notizia/banche-e-moneta-serie-nazionali-ottobre-2026/",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133533,
+    "html_chars": 133534,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2246,7 +2227,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163493,
+    "html_chars": 163518,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2266,67 +2247,67 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-17",
+     "newest": "2026-12-16",
      "relevant": 0,
      "sample": [
       {
-       "title": "Le crédit d'impôt \"Bëllegen Akt\" porté à 45.000 euros",
+       "title": "Results of the joint call for projects aimed at accelerating innovation in data, artificial intelligence, and/",
        "ok": false
       },
       {
-       "title": "Infections respiratoires: rétrospective de la semaine du 7 au 13 décembre 2026",
+       "title": "Pressebriefing nom Regierungsrot",
        "ok": false
       },
       {
-       "title": "Marché immobilier résidentiel au 3e trimestre 2026: activité en repli, prix de vente en légère hausse et loyer",
+       "title": "Cyrus Neshvad's \"I Will Be Alright\" Makes Oscars Shortlist of 15",
        "ok": false
       },
       {
-       "title": "Les mesures de soutien du \"Resilienzpak\" pour atténuer la hausse des prix de l'énergie prolongées en 2027",
+       "title": "Luxembourg and Estonia-led IT Coalition mobilises over €1.87 billion in support of Ukraine",
        "ok": false
       },
       {
-       "title": "Résumé des travaux du 16 décembre 2026",
+       "title": "Assermentation de 13 agents au ministère de la Fonction publique",
        "ok": false
       },
       {
-       "title": "Communiqué: Promesse solennelle de la 210e session de recrues et remise de décorations aux participantes et pa",
+       "title": "Le système de santé luxembourgeois en bref : nouvelle édition disponible (HiT summary)",
        "ok": false
       },
       {
-       "title": "Le Conseil de gouvernement adopte certaines mesures au terme des échanges avec les organisations professionnel",
+       "title": "Xylella fastidiosa: Aktuelle Situation und neue Karte der Befalls- und Pufferzonen",
        "ok": false
       },
       {
-       "title": "La Cellule de facilitation urbanisme et environnement devient le Département de la facilitation de projets ter",
+       "title": "Fermeture du laboratoire",
        "ok": false
       },
       {
-       "title": "Publication d'une étude sur la formation des salaires",
+       "title": "Lex Delles strengthens relations between Luxembourg and the Buzzi group in Italy",
        "ok": false
       },
       {
-       "title": "Résultats de l'appel à projets conjoint visant à accélérer l'innovation dans les domaines des données, de l'in",
+       "title": "Remarks by Luc Frieden at the \"Humanity in War\" conference",
        "ok": false
       },
       {
-       "title": "Briefing presse: travaux du Conseil de gouvernement",
+       "title": "Fêtes de fin d'année 2026 - Modification des heures d’ouverture de l'accueil",
        "ok": false
       },
       {
-       "title": "Alcool au volant, tout se joue avant de prendre la route",
+       "title": "Ried vum Luc Frieden am Kader vum 125. Anniversaire vun der Sécurité sociale",
        "ok": false
       },
       {
-       "title": "Le ministère de l'Économie lance la deuxième édition de la formation de base pour guides touristiques",
+       "title": "La Journée de la simplification 2026 : Un espace d’échange et de co-création au service d’une administration s",
        "ok": false
       },
       {
-       "title": "Xavier Bettel a participé au Conseil des affaires générales de l'UE à Bruxelles",
+       "title": "Xavier Bettel beim Gipfel der Exekutiven der Großregion in Namur",
        "ok": false
       },
       {
-       "title": "Publication du rapport annuel 2025-2026 du Conseil national de la productivité",
+       "title": "Presentatioun vum Pak \"Independanten – D'Fräiheet, säin eegene Wee ze goen. D'Gewëssheet fir virun ze kommen.\"",
        "ok": false
       }
      ]
@@ -2449,7 +2430,7 @@
      "NGC Graded Foreign Coins",
      "Craft of Coin making",
      "Restrike Rose Shilling 2027 Silver 1 Ounce €259.00 Add to Cart",
-     "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Add to Cart"
+     "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Out of stock"
     ],
     "coin_links": [
      {
@@ -2552,7 +2533,7 @@
       "ok": false
      },
      {
-      "t": "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Add to Cart",
+      "t": "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Out of stock",
       "u": "https://www.royaldutchmint.com/restrike-rose-shilling-2027-silver-2-ounce",
       "ok": false
      },
@@ -2609,7 +2590,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 719100,
+    "html_chars": 717663,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2929,7 +2910,7 @@
      "http": 200,
      "type": "text/html;charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:147:17: not well-formed (invalid token)"
+     "bozo": "<unknown>:131:17: not well-formed (invalid token)"
     },
     {
      "url": "https://www.centralbank.cy/feed",
@@ -2943,25 +2924,25 @@
      "http": 200,
      "type": "text/html;charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:147:17: not well-formed (invalid token)"
+     "bozo": "<unknown>:131:17: not well-formed (invalid token)"
     },
     {
      "url": "https://www.centralbank.cy/rss",
      "http": 200,
      "type": "text/html;charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:147:17: not well-formed (invalid token)"
+     "bozo": "<unknown>:131:17: not well-formed (invalid token)"
     },
     {
      "url": "https://www.centralbank.cy/atom.xml",
      "http": 200,
      "type": "text/html;charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:147:17: not well-formed (invalid token)"
+     "bozo": "<unknown>:131:17: not well-formed (invalid token)"
     }
    ],
    "scrape": {
-    "anchors": 834,
+    "anchors": 836,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3166,7 +3147,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 470258,
+    "html_chars": 471261,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3174,9 +3155,17 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 809,
-     "no_text": 808,
+     "count": 811,
+     "no_text": 810,
      "sample": [
+      {
+       "t": "",
+       "u": "www.centralbank.cy/en/announcements/bs-end-of-november-2026-18-12-2026"
+      },
+      {
+       "t": "",
+       "u": "ps://www.centralbank.cy/en/announcements/governor-statement-18-12-2026"
+      },
       {
        "t": "",
        "u": "w.centralbank.cy/en/announcements/monetary-policy-decisions-17-12-2026"
@@ -3192,14 +3181,6 @@
       {
        "t": "",
        "u": "ps://www.centralbank.cy/en/announcements/new-euro-banknotes-14-12-2026"
-      },
-      {
-       "t": "",
-       "u": "https://www.centralbank.cy/en/announcements/imir-oct-2026-14-12-2026"
-      },
-      {
-       "t": "",
-       "u": "https://www.centralbank.cy/en/announcements/12-12-2026"
       }
      ]
     }
@@ -3272,9 +3253,29 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-17",
+     "newest": "2026-12-18",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Komuniké z 23. rokovania Bankovej rady NBS",
+       "ok": false
+      },
+      {
+       "title": "Peter Kažimír: Sme lepšie pripravení, no nemusíme byť ešte na konci cesty",
+       "ok": false
+      },
+      {
+       "title": "Ekonomický a menový vývoj – zima 2026",
+       "ok": false
+      },
+      {
+       "title": "Analýza rozpočtu verejnej správy SR na roky 2027 – 2029",
+       "ok": false
+      },
+      {
+       "title": "Štatistický bulletin 3. kvartál 2026",
+       "ok": false
+      },
       {
        "title": "Inflácia je najnižšia od mája 2021, no úľava bude len dočasná",
        "ok": false
@@ -3293,26 +3294,6 @@
       },
       {
        "title": "Za rekordným marcom na pumpách stáli obavy domácich motoristov, nie palivoví turisti",
-       "ok": false
-      },
-      {
-       "title": "Európska komisia – zhrnutie odpovedí z konzultácií k MiCA",
-       "ok": false
-      },
-      {
-       "title": "Komuniké z 22. rokovania Bankovej rady NBS",
-       "ok": false
-      },
-      {
-       "title": "Nový formulár na oznamovanie zmien informácií poskytovateľmi služieb kryptoaktív",
-       "ok": false
-      },
-      {
-       "title": "Jednotné pravidlá, nové výzvy. NBS diskutovala o budúcnosti európskeho verejného obstarávania",
-       "ok": false
-      },
-      {
-       "title": "Reach me if you can: How a better survey design improves the measurement of wealth inequality [Analytická štúd",
        "ok": false
       }
      ]
@@ -3485,7 +3466,7 @@
    ],
    "scrape": {
     "anchors": 56,
-    "accepted": 7,
+    "accepted": 8,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -3541,6 +3522,11 @@
       "ok": true
      },
      {
+      "t": "Zlatá minca 100€ (2026) proof - Bitka pri Moháči - 500. výročie",
+      "u": "https://www.mint.sk/eshop/zlata-minca-100eur-2026-proof-bitka-pri-mohaci-500-vyrocie",
+      "ok": true
+     },
+     {
       "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
       "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
       "ok": false
@@ -3565,7 +3551,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142581,
+    "html_chars": 142591,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -3578,7 +3564,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 7
+   "relevant": 8
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3826,9 +3812,17 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-17",
+     "newest": "2026-12-18",
      "relevant": 1,
      "sample": [
+      {
+       "title": "Latvia's financial market supervisory priorities have been approved",
+       "ok": false
+      },
+      {
+       "title": "Working paper: Energy Shocks, Supply Disruptions, and Fiscal Policy in Euro Area Production Networks",
+       "ok": false
+      },
       {
        "title": "Latvijas Banka is issuing a licence to Baltic Pay SIA to operate as a payment institution",
        "ok": false
@@ -3860,14 +3854,6 @@
       {
        "title": "Latvijas Banka is issuing a collector coin \"Maija and Paija\"",
        "ok": true
-      },
-      {
-       "title": "Working paper: Measuring Firms’ Latent Demand for External Finance with Linked Survey and Administrative Data",
-       "ok": false
-      },
-      {
-       "title": "Latvijas Banka is issuing two licences to Depa Latvia SIA",
-       "ok": false
       }
      ]
     }
@@ -4201,7 +4187,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240076,
+    "html_chars": 240081,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4333,14 +4319,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4359,7 +4345,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 44001
+    "html_chars": 33540
    },
    "method": "scraping",
    "relevant": 0
@@ -4437,47 +4423,112 @@
    "name": "Gouvernement Princier de Monaco",
    "country": "MC",
    "section_url": "https://www.gouv.mc/",
-   "section_error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.gouv.mc/",
+   "section_http": 200,
+   "section_title": "Portail Officiel du Gouvernement Princier de Monaco",
+   "link_feeds": [
+    "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
+    "https://www.gouv.mc/rss/feed/portail-gouv-publications-fr"
+   ],
    "feeds_tried": [
     {
+     "url": "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
+     "http": 200,
+     "type": "application/xml; charset=utf-8",
+     "entries": 10,
+     "newest": "2026-12-18",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "Le Gouvernement Princier salue l’adoption du projet de loi portant réglementation des activités des prestatair",
+       "ok": false
+      },
+      {
+       "title": "Usages numériques et jeunesse : le Gouvernement associe les acteurs de la Principauté à l’élaboration de sa fe",
+       "ok": false
+      },
+      {
+       "title": "VTC et VLC étrangers : ouverture des demandes de vignettes haute saison 2027",
+       "ok": false
+      },
+      {
+       "title": "L’IMSEE présente sa première étude sur les métiers dans le secteur privé à Monaco",
+       "ok": false
+      },
+      {
+       "title": "Emploi : dématérialisation du permis de travail et nouveau parcours d’embauche extra-hôtelier",
+       "ok": false
+      },
+      {
+       "title": "Monaco participe à la Conférence des Nations unies sur l’eau d’Abu Dhabi 2026",
+       "ok": false
+      },
+      {
+       "title": "Réunion de la Commission de la fonction publique",
+       "ok": false
+      },
+      {
+       "title": "7e réunion du Comité de pilotage de la stratégie globale de lutte contre la corruption dans le cadre du cinqui",
+       "ok": false
+      },
+      {
+       "title": "Invest Monaco Forum De Monaco à Davos : éclairer les choix, ouvrir des perspectives",
+       "ok": false
+      },
+      {
+       "title": "Modification des plafonds des loyers de référence pour le calcul de l’Aide Nationale au Logement et de l’Alloc",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "url": "https://www.gouv.mc/rss/feed/portail-gouv-publications-fr",
+     "http": 200,
+     "type": "application/xml; charset=utf-8",
+     "entries": 0
+    },
+    {
      "url": "https://www.gouv.mc/rss.xml",
-     "http": 503,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.gouv.mc/feed",
-     "http": 503,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.gouv.mc/feed.xml",
-     "http": 503,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.gouv.mc/rss",
-     "http": 503,
-     "type": "",
-     "entries": 0
+     "http": 200,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0,
+     "bozo": "<unknown>:81:54: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
-     "http": 503,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
+    "anchors": 76,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [],
     "coin_links": [],
-    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.gouv.mc/"
+    "http": 200,
+    "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
+    "html_chars": 446521,
+    "skipped_menu": 30
    },
    "method": "scraping",
    "relevant": 0
@@ -4611,7 +4662,7 @@
     }
    ],
    "scrape": {
-    "anchors": 996,
+    "anchors": 1000,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -4633,9 +4684,9 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 891710,
+    "html_chars": 896397,
     "coin_filter": "news",
-    "skipped_menu": 963
+    "skipped_menu": 967
    },
    "method": "scraping",
    "relevant": 0
