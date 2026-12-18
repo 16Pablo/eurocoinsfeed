@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:06:49.764439+00:00",
+ "generated_at": "2026-12-18T05:24:09.430055+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 59.9,
+     "seconds": 63.5,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,9 +28,16 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "POST",
+     "method": "GET",
      "http": 200,
-     "seconds": 46.0,
+     "seconds": 68.2,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.1
+      }
+     ],
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -243,9 +250,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.554,18",
-     "€ 1.846,11",
-     "€ 1.611,35"
+     "€ 3.534,66",
+     "€ 1.835,97",
+     "€ 1.602,37"
     ],
     "coin_links": [
      {
@@ -387,17 +394,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.554,18",
+      "t": "€ 3.534,66",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.846,11",
+      "t": "€ 1.835,97",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.611,35",
+      "t": "€ 1.602,37",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -707,7 +714,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286030,
+    "html_chars": 286036,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1202,6 +1209,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-18",
+     "http": 404
+    },
+    {
      "day": "2026-12-17",
      "http": 200,
      "items": 232,
@@ -1217,12 +1228,6 @@
      "day": "2026-12-15",
      "http": 200,
      "items": 317,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-14",
-     "http": 200,
-     "items": 297,
      "relevant": 0
     }
    ],
@@ -1295,7 +1300,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180695,
+    "html_chars": 180693,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1764,7 +1769,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452957,
+    "html_chars": 452849,
     "child_links": {
      "count": 308,
      "no_text": 60,
@@ -1896,7 +1901,7 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 127160,
+    "html_chars": 127083,
     "skipped_menu": 298,
     "skipped_menu_sample": [
      "Money, notes and coins",
@@ -2241,7 +2246,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163518,
+    "html_chars": 163493,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2444,7 +2449,7 @@
      "NGC Graded Foreign Coins",
      "Craft of Coin making",
      "Restrike Rose Shilling 2027 Silver 1 Ounce €259.00 Add to Cart",
-     "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Out of stock"
+     "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Add to Cart"
     ],
     "coin_links": [
      {
@@ -2547,7 +2552,7 @@
       "ok": false
      },
      {
-      "t": "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Out of stock",
+      "t": "Restrike Rose Shilling 2027 Silver 2 Ounce €379.00 Add to Cart",
       "u": "https://www.royaldutchmint.com/restrike-rose-shilling-2027-silver-2-ounce",
       "ok": false
      },
@@ -2604,7 +2609,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 715183,
+    "html_chars": 719100,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -4196,7 +4201,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240077,
+    "html_chars": 240076,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4335,14 +4340,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4354,7 +4359,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33540
+    "html_chars": 44001
    },
    "method": "scraping",
    "relevant": 0
@@ -4628,7 +4633,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 893196,
+    "html_chars": 891710,
     "coin_filter": "news",
     "skipped_menu": 963
    },
