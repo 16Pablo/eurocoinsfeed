@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:01:14.192113+00:00",
+ "generated_at": "2026-12-19T05:12:38.018257+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 51.5,
+     "seconds": 63.0,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 22.1,
+     "seconds": 54.6,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -58,8 +58,8 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
      "entries": 0
     },
     {
@@ -106,7 +106,7 @@
     ],
     "http": 200,
     "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156886,
+    "html_chars": 156884,
     "coin_filter": "news",
     "skipped_menu": 36,
     "skipped_menu_sample": [
@@ -241,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.537,09",
-     "€ 1.837,23",
-     "€ 1.620,00"
+     "€ 3.549,28",
+     "€ 1.843,57",
+     "€ 1.631,00"
     ],
     "coin_links": [
      {
@@ -385,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.537,09",
+      "t": "€ 3.549,28",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.837,23",
+      "t": "€ 1.843,57",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.620,00",
+      "t": "€ 1.631,00",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -499,55 +499,106 @@
     {
      "url": "https://finance.belgium.be/en/Actueel/rss.xml",
      "http": 200,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
+    },
+    {
+     "url": "https://finance.belgium.be/en/Actueel/rss.xml",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='finance.belgium.be', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+     "url": "https://finance.belgium.be/rss.xml",
+     "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-16",
+     "newest": "2021-10-28",
      "relevant": 0,
      "sample": [
       {
-       "title": "The Library will be closed from 21 December 2026 to 4 January 2027 inclusive",
+       "title": "Le SPF Finances est fermé les 1er, 2, 11, 12 et 15 novembre 2021",
        "ok": false
       },
       {
-       "title": "Pillar 2 - Adapting the deadline for filing the Qualified Domestic Minimum Top-up Tax (QDMTT) return",
+       "title": "Calendrier des opérations de maintenance",
        "ok": false
       },
       {
-       "title": "Pillar 2 – future change to the deadline for filing the return related to the Qualified Domestic Minimum Top-u",
+       "title": "Planning van onderhoudswerkzaamheden",
        "ok": false
       },
       {
-       "title": "Pillar 2 - Postponement of the deadline for filing the returns related to the domestic top-up tax and the top-",
+       "title": "MyMinFin",
        "ok": false
       },
       {
-       "title": "Pillar 2 - New deadline for filing the GIR reporting entity notification",
+       "title": "MyRent",
        "ok": false
       },
       {
-       "title": "The Library presents its new website",
+       "title": "MyRent",
        "ok": false
       },
       {
-       "title": "Library closed from 7 until 10 September 2026 inclusive",
+       "title": "MyMinfin",
        "ok": false
       },
       {
-       "title": "Pillar 2 - More information on fiscal years referred to in the notification of the GIR filing entity on 30 Sep",
+       "title": "Tax-Calc",
        "ok": false
       },
       {
-       "title": "BEPS 13 Webinar: register now and prepare your questions",
+       "title": "Tax-on-web",
        "ok": false
       },
       {
-       "title": "Pillar 2 - Publication of returns related to top-up taxes (qualified domestic top-up tax and IRR) for the asse",
+       "title": "MyMinfin",
        "ok": false
       }
      ]
+    },
+    {
+     "url": "https://finance.belgium.be/feed",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://finance.belgium.be/feed.xml",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://finance.belgium.be/rss",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://finance.belgium.be/atom.xml",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
     }
    ],
-   "method": "feeds_a_mano",
+   "section_http": 200,
+   "section_title": "Actueel | FPS Finance",
+   "link_feeds": [
+    "https://finance.belgium.be/en/Actueel/rss.xml"
+   ],
+   "scrape": {
+    "anchors": 56,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [],
+    "http": 200,
+    "page_title": "Actueel | FPS Finance",
+    "html_chars": 39794,
+    "skipped_menu": 41
+   },
+   "method": "scraping",
    "relevant": 0
   },
   "germany_bundesbank": {
@@ -705,7 +756,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286036,
+    "html_chars": 286030,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1200,6 +1251,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-19",
+     "http": 404
+    },
+    {
      "day": "2026-12-18",
      "http": 200,
      "items": 225,
@@ -1215,12 +1270,6 @@
      "day": "2026-12-16",
      "http": 200,
      "items": 160,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-15",
-     "http": 200,
-     "items": 317,
      "relevant": 0
     }
    ],
@@ -1293,7 +1342,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180692,
+    "html_chars": 180694,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1762,7 +1811,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453521,
+    "html_chars": 453017,
     "child_links": {
      "count": 310,
      "no_text": 60,
@@ -2233,7 +2282,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163493,
+    "html_chars": 163518,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2256,6 +2305,10 @@
      "newest": "2026-12-18",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Veillée de Noël 2026: l'Armée luxembourgeoise revient sur une année d'engagement",
+       "ok": false
+      },
       {
        "title": "80 Years of Luxembourg Airport − ANA and Lux-Airport mark eight decades of aviation history at Skypark Busines",
        "ok": false
@@ -2310,10 +2363,6 @@
       },
       {
        "title": "Xylella fastidiosa: Aktuelle Situation und neue Karte der Befalls- und Pufferzonen",
-       "ok": false
-      },
-      {
-       "title": "Fermeture du laboratoire",
        "ok": false
       }
      ]
@@ -2596,7 +2645,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 716423,
+    "html_chars": 716424,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -4193,7 +4242,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240078,
+    "html_chars": 240077,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4515,7 +4564,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:122: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4533,7 +4582,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 444886,
+    "html_chars": 445957,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4650,8 +4699,8 @@
     },
     {
      "url": "https://www.govern.ad/feed.xml",
-     "http": 503,
-     "type": "text/html",
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
      "entries": 0
     },
     {
