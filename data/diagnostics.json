@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:47:09.316919+00:00",
+ "generated_at": "2026-12-20T21:41:48.959460+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 55.5,
+     "seconds": 47.0,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 28.5,
+     "seconds": 31.0,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -52,8 +52,8 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     },
     {
@@ -70,18 +70,20 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     },
     {
      "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     }
    ],
-   "section_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/commemorative-coins_en",
+   "section_http": 200,
+   "section_title": "Commemorative coins - Economy and Finance - European Commission",
+   "link_feeds": [],
    "scrape": {
     "anchors": 82,
     "accepted": 0,
@@ -239,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.549,28",
-     "€ 1.843,57",
-     "€ 1.631,00"
+     "€ 3.537,09",
+     "€ 1.837,23",
+     "€ 1.620,40"
     ],
     "coin_links": [
      {
@@ -383,17 +385,17 @@
       "menu": true
      },
      {
-      "t": "€ 3.549,28",
+      "t": "€ 3.537,09",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.843,57",
+      "t": "€ 1.837,23",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.631,00",
+      "t": "€ 1.620,40",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      },
@@ -1195,23 +1197,29 @@
    "name": "BOE — Boletín Oficial del Estado",
    "country": "ES",
    "section_url": null,
-   "method": "boe_sin_respuesta",
+   "method": "boe",
    "boe": [
     {
      "day": "2026-12-20",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261220 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
+     "http": 404
     },
     {
      "day": "2026-12-19",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261219 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
+     "http": 200,
+     "items": 222,
+     "relevant": 0
     },
     {
      "day": "2026-12-18",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261218 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
+     "http": 200,
+     "items": 225,
+     "relevant": 0
     },
     {
      "day": "2026-12-17",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261217 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
+     "http": 200,
+     "items": 232,
+     "relevant": 0
     }
    ],
    "relevant": 0
@@ -1315,32 +1323,32 @@
    "feeds_tried": [
     {
      "url": "https://www.helsinkimint.com/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -1348,7 +1356,7 @@
     "anchors": 83,
     "accepted": 3,
     "second_chance": 0,
-    "detail_errors": 3,
+    "detail_errors": 0,
     "rejected_sample": [
      "Foreign coins",
      "Bullion Coins",
@@ -1593,32 +1601,32 @@
    "feeds_tried": [
     {
      "url": "https://www.monnaiedeparis.fr/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -1626,7 +1634,7 @@
     "anchors": 367,
     "accepted": 3,
     "second_chance": 0,
-    "detail_errors": 1,
+    "detail_errors": 0,
     "rejected_sample": [
      "ma premiere piece",
      "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la Monnaie de Paris co",
@@ -1937,32 +1945,32 @@
    "feeds_tried": [
     {
      "url": "https://www.collectorcoins.ie/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -1970,7 +1978,7 @@
     "anchors": 40,
     "accepted": 5,
     "second_chance": 0,
-    "detail_errors": 1,
+    "detail_errors": 0,
     "rejected_sample": [
      "Silver Coins",
      "Gold coins",
@@ -2377,32 +2385,32 @@
    "feeds_tried": [
     {
      "url": "https://www.royaldutchmint.com/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -2410,7 +2418,7 @@
     "anchors": 249,
     "accepted": 20,
     "second_chance": 0,
-    "detail_errors": 20,
+    "detail_errors": 1,
     "rejected_sample": [
      "Dutch coins",
      "Foreign coins",
@@ -2586,7 +2594,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 717228,
+    "html_chars": 715988,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -3425,40 +3433,142 @@
    "name": "Mincovňa Kremnica",
    "country": "SK",
    "section_url": "https://www.mint.sk/",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f2fb8e01460>, 'C",
+   "section_http": 200,
+   "section_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+   "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.mint.sk/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f2fb7d707"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f2fb8216c60>"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f2fb8216"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f2fb7d72390>,"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f2fb7d72"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
-    "accepted": 0,
+    "anchors": 56,
+    "accepted": 8,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f2fb8216390>, 'C"
+    "rejected_sample": [
+     "Emisný plán Mincovne Kremnica 2027",
+     "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+     "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+     "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec"
+    ],
+    "coin_links": [
+     {
+      "t": "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Emisný plán Mincovne Kremnica 2027",
+      "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
+      "ok": false
+     },
+     {
+      "t": "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10.",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
+      "ok": true
+     },
+     {
+      "t": "Album na mince - 5€ (2026-2030)",
+      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
+      "ok": true
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) BU - 250. výročie vysviacky Veľkého evanjelického kostola na P",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+      "u": "https://www.mint.sk/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-10eur-2026-proof-50-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Strieborné medaily - Nezrealizované motívy zberateľských mincí- 100€ - Bitka pri Moháči - ",
+      "u": "https://www.mint.sk/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
+      "ok": true
+     },
+     {
+      "t": "Zlatá minca 100€ (2026) proof - Bitka pri Moháči - 500. výročie",
+      "u": "https://www.mint.sk/eshop/zlata-minca-100eur-2026-proof-bitka-pri-mohaci-500-vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+      "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-1000-francs-cfa-pribehy-zeme-viii-nosorozec",
+      "ok": false
+     },
+     {
+      "t": "Emisný plán mincovne 2026",
+      "u": "https://www.mint.sk/emisny-plan-mincovne-2026",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "História mincovne",
+      "u": "https://www.mint.sk/historia-mincovni",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+    "html_chars": 142697,
+    "skipped_menu": 21,
+    "accepted_in_menu": 2,
+    "accepted_in_menu_sample": [
+     "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
+     "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10."
+    ],
+    "skipped_menu_sample": [
+     "Emisný plán mincovne 2026",
+     "História mincovne"
+    ]
    },
    "method": "scraping",
-   "relevant": 0
+   "relevant": 8
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3912,228 +4022,44 @@
    "name": "Croatian National Bank",
    "country": "HR",
    "section_url": "https://www.hnb.hr/en/currency/euro-coins",
-   "section_http": 200,
-   "section_title": "Euro coins",
-   "link_feeds": [],
+   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at",
    "feeds_tried": [
     {
      "url": "https://www.hnb.hr/rss.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fe3ea7d5fa0"
     },
     {
      "url": "https://www.hnb.hr/feed",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fe3e9df0f50>, "
     },
     {
      "url": "https://www.hnb.hr/feed.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fe3e9df1c7"
     },
     {
      "url": "https://www.hnb.hr/rss",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fe3ea787d70>, '"
     },
     {
      "url": "https://www.hnb.hr/atom.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fe3ea7854c"
     }
    ],
    "scrape": {
-    "anchors": 538,
-    "accepted": 3,
+    "anchors": 0,
+    "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [
-     "Euro banknotes",
-     "Euro coins",
-     "Euro coin denominations",
-     "Euro coins of other countries",
-     "Replacement of stained euro banknotes at the Croatian National Bank",
-     "Commemorative coins in circulation",
-     "Demonetisation of damaged kuna coins",
-     "Numismatic coins",
-     "Commemorative gold and silver kuna coins"
-    ],
-    "coin_links": [
-     {
-      "t": "Digital euro",
-      "u": "https://www.hnb.hr/en/core-functions/payment-system/digital-euro",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro banknotes",
-      "u": "https://www.hnb.hr/en/currency/euro-banknotes",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://www.hnb.hr/en/currency/euro-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coin denominations",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Issuance of commemorative and collector euro coins",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Commemorative euro coins",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/commemorative-euro-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins of other countries",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coins-of-other-countries",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Numismatic coins",
-      "u": "https://www.hnb.hr/en/currency/numismatics/numismatic-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Commemorative gold and silver kuna coins",
-      "u": "https://www.hnb.hr/en/currency/numismatics/commemorative-gold-and-silver-kuna-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Replacement of stained euro banknotes at the Croatian National Bank",
-      "u": "https://www.hnb.hr/en/currency/replacement-of-cash/replacement-of-stained-euro-banknotes-at-the-croatian-national-bank",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro area bank lending survey",
-      "u": "https://www.hnb.hr/en/statistics/statistical-surveys/euro-area-bank-lending-survey",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coin issuance plan",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Commemorative coins in circulation",
-      "u": "https://www.hnb.hr/en/currency/kuna/coins/commemorative-coins-in-circulation",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Demonetisation of damaged kuna coins",
-      "u": "https://www.hnb.hr/en/currency/kuna/coins/demonetisation-of-damaged-kuna-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Republic of Croatia contribution to euro area monetary aggregates",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/republic-of-croatia-contribution-to-euro-area-monetary-aggregates",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro foreign exchange reference rates",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/central-bank-cnb/exchange-rates/euro-foreign-exchange-reference-rates",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Exchange rates of other currencies for the euro (CNB)",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/central-bank-cnb/exchange-rates/exchange-rates-of-other-currencies-for-the-euro-cnb",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "The results of the euro area bank lending survey",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/other-monetary-financial-institutions/credit-institutions/the-results-of-the-euro-area-bank-lending-survey",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Digital euro",
-      "u": "https://www.hnb.hr/en/public-relations/explainers/by-topic/digital-euro",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Euro coins",
-    "html_chars": 240076,
-    "skipped_menu": 507,
-    "skipped_menu_sample": [
-     "Digital euro",
-     "Euro banknotes",
-     "Euro coins",
-     "Euro coin denominations",
-     "Issuance of commemorative and collector euro coins",
-     "Commemorative euro coins",
-     "Euro coins of other countries",
-     "Numismatic coins"
-    ],
-    "child_links": {
-     "count": 14,
-     "no_text": 0,
-     "sample": [
-      {
-       "t": "Euro coin denominations",
-       "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations"
-      },
-      {
-       "t": "Issuance of commemorative and collector euro coins",
-       "u": "currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins"
-      },
-      {
-       "t": "Commemorative euro coins",
-       "u": "https://www.hnb.hr/en/currency/euro-coins/commemorative-euro-coins"
-      },
-      {
-       "t": "Euro coins of other countries",
-       "u": "ttps://www.hnb.hr/en/currency/euro-coins/euro-coins-of-other-countries"
-      },
-      {
-       "t": "Euro coin denominations",
-       "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations"
-      },
-      {
-       "t": "Issuance of commemorative and collector euro coins",
-       "u": "currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins"
-      }
-     ]
-    }
+    "rejected_sample": [],
+    "coin_links": [],
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at"
    },
    "method": "scraping",
-   "relevant": 3,
+   "relevant": 0,
    "watch": [
     {
      "url": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
-     "http": 200,
-     "lines": 36,
-     "title": "Euro coin issuance plan",
-     "added": 0,
-     "removed": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan (Cau"
     }
    ]
   },
@@ -4220,14 +4146,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4248,40 +4174,70 @@
    "name": "Bulgarian Mint",
    "country": "BG",
    "section_url": "https://www.mint.bg/",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7f2fb7b73350>, 'C",
+   "section_http": 200,
+   "section_title": "Монетен двор на БНБ – монети, медали, ордени",
+   "link_feeds": [],
    "feeds_tried": [
     {
-     "url": "https://www.mint.bg/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7f2fb8d453"
+     "url": "https://mint.bg/rss.xml",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
-     "url": "https://www.mint.bg/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7f2fb8198dd0>"
-    },
-    {
-     "url": "https://www.mint.bg/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7f2fb7b72"
-    },
-    {
-     "url": "https://www.mint.bg/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7f2fb98cb800>,"
-    },
-    {
-     "url": "https://www.mint.bg/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7f2fb8d95"
+     "url": "https://mint.bg/feed",
+     "http": 200,
+     "type": "application/rss+xml; charset=UTF-8",
+     "entries": 10,
+     "newest": "2026-11-27",
+     "relevant": 3,
+     "sample": [
+      {
+       "title": "Нов коледен продукт",
+       "ok": false
+      },
+      {
+       "title": "Медал “цар Самуил”",
+       "ok": false
+      },
+      {
+       "title": "Златна монета “Св. Иван Рилски”",
+       "ok": false
+      },
+      {
+       "title": "10 евро “Преображенски манастир” – изчерпана наличност",
+       "ok": false
+      },
+      {
+       "title": "10 евро “Преображенски манастир”",
+       "ok": true
+      },
+      {
+       "title": "Кюлчета от злато 999/1000 за раждане, кръщение и юбилей",
+       "ok": false
+      },
+      {
+       "title": "Медал “Рожден ден”",
+       "ok": false
+      },
+      {
+       "title": "Монета “150 години от Априлското въстание”",
+       "ok": true
+      },
+      {
+       "title": "Празничен медал “Лазарица – Цветница”",
+       "ok": false
+      },
+      {
+       "title": "Монета “150 години от рождението на Кръстьо Сарафов”",
+       "ok": true
+      }
+     ]
     }
    ],
-   "scrape": {
-    "anchors": 0,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.bg', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.bg', port=443) at 0x7f2fb8bfaed0>, 'C"
-   },
-   "method": "scraping",
-   "relevant": 0
+   "method": "feed_descubierto",
+   "feed_url": "https://mint.bg/feed",
+   "relevant": 3
   },
   "monaco": {
    "name": "Gouvernement Princier de Monaco",
@@ -4373,7 +4329,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:152: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4391,7 +4347,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446927,
+    "html_chars": 445932,
     "skipped_menu": 30
    },
    "method": "scraping",
