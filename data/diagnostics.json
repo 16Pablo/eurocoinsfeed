@@ -1,40 +1,38 @@
 {
- "generated_at": "2026-12-19T21:19:45.055217+00:00",
+ "generated_at": "2026-12-20T05:05:13.562705+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
    "name": "EUR-Lex — Diario Oficial de la UE",
    "country": "EU",
    "section_url": null,
-   "method": "sparql",
+   "method": "sparql_sin_respuesta",
    "sparql": [
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 54.9,
-     "query": "por_titulo",
-     "rows": 24,
-     "skipped_sample": [
-      "C/2026/05648 | New national side of euro coins intended for circulation",
-      "C/2026/05635 | New national side of euro coins intended for circulation",
-      "C/2026/05652 | New national side of euro coins intended for circulation",
-      "C/2026/05645 | New national side of euro coins intended for circulation",
-      "C/2026/05644 | New national side of euro coins intended for circulation",
-      "C/2026/05663 | New national side of euro coins intended for circulation",
-      "C/2026/05660 | New national side of euro coins intended for circulation",
-      "C/2026/05642 | New national side of euro coins intended for circulation"
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.4,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.4
+      }
      ],
-     "relevant": 0,
-     "skipped_not_notice": 24
+     "query": "por_titulo"
     },
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 22.8,
-     "query": "por_celex",
-     "rows": 2,
-     "relevant": 0,
-     "skipped_not_notice": 0
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.4,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.4
+      }
+     ],
+     "query": "por_celex"
     }
    ],
    "relevant": 0
@@ -1202,6 +1200,10 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-20",
+     "http": 404
+    },
+    {
      "day": "2026-12-19",
      "http": 200,
      "items": 222,
@@ -1217,12 +1219,6 @@
      "day": "2026-12-17",
      "http": 200,
      "items": 232,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-16",
-     "http": 200,
-     "items": 160,
      "relevant": 0
     }
    ],
@@ -1295,7 +1291,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180693,
+    "html_chars": 180695,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1537,7 +1533,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 320036,
+    "html_chars": 318810,
     "skipped_menu": 22,
     "skipped_menu_sample": [
      "Foreign coins"
@@ -1764,7 +1760,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453906,
+    "html_chars": 454354,
     "child_links": {
      "count": 310,
      "no_text": 60,
@@ -2598,7 +2594,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 717228,
+    "html_chars": 715989,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -3559,7 +3555,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142582,
+    "html_chars": 142587,
     "skipped_menu": 21,
     "accepted_in_menu": 2,
     "accepted_in_menu_sample": [
@@ -4195,7 +4191,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240001,
+    "html_chars": 240076,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4327,14 +4323,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4353,7 +4349,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 44001
+    "html_chars": 33540
    },
    "method": "scraping",
    "relevant": 0
@@ -4517,7 +4513,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:180: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:55: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4535,7 +4531,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 445007,
+    "html_chars": 446636,
     "skipped_menu": 30
    },
    "method": "scraping",
