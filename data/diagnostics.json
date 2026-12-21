@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:37:53.840421+00:00",
+ "generated_at": "2026-12-21T15:13:35.489054+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 67.8,
+     "seconds": 67.1,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,7 +30,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 27.4,
+     "seconds": 47.6,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -46,77 +46,75 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 200,
-     "type": "application/rss+xml; charset=utf-8",
-     "entries": 30,
-     "newest": "2026-10-14",
-     "relevant": 0,
-     "sample": [
-      {
-       "title": "35 years of the Erasmus programme - Finland",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovakia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovenia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Portugal",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Austria",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Netherlands",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Malta",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Luxembourg",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Lithuania",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Latvia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Cyprus",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Italy",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - France",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Spain",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Greece",
-       "ok": true
-      }
-     ],
-     "skipped_old": 30
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss.xml",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/atom.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
     }
    ],
-   "method": "feeds_a_mano",
+   "section_http": 200,
+   "section_title": "Commemorative coins - Economy and Finance - European Commission",
+   "link_feeds": [],
+   "scrape": {
+    "anchors": 82,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [
+     {
+      "t": "Euro coins and notes",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Commemorative coins - Economy and Finance - European Commission",
+    "html_chars": 156886,
+    "coin_filter": "news",
+    "skipped_menu": 36,
+    "skipped_menu_sample": [
+     "Euro coins and notes",
+     "Euro coins"
+    ]
+   },
+   "method": "scraping",
    "relevant": 0
   },
   "ecb": {
@@ -129,9 +127,21 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-18",
+     "newest": "2026-12-21",
      "relevant": 0,
      "sample": [
+      {
+       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buff",
+       "ok": false
+      },
+      {
+       "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+       "ok": false
+      },
+      {
+       "title": "Philip R. Lane: The December 2026 monetary policy decision",
+       "ok": false
+      },
       {
        "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
        "ok": false
@@ -178,18 +188,6 @@
       },
       {
        "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-       "ok": false
-      },
-      {
-       "title": "Philip R. Lane: Interview with Die Zeit",
-       "ok": false
-      },
-      {
-       "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-       "ok": false
-      },
-      {
-       "title": "ECB publishes new digital euro progress report",
        "ok": false
       }
      ]
@@ -243,9 +241,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.535,88",
-     "€ 1.836,60",
-     "€ 1.625,89"
+     "€ 3.490,34",
+     "€ 1.812,95",
+     "€ 1.607,54"
     ],
     "coin_links": [
      {
@@ -387,21 +385,6 @@
       "menu": true
      },
      {
-      "t": "€ 3.535,88",
-      "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
-      "ok": false
-     },
-     {
-      "t": "€ 1.836,60",
-      "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
-      "ok": false
-     },
-     {
-      "t": "€ 1.625,89",
-      "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
-      "ok": false
-     },
-     {
       "t": "5-Euro-Kupfermünze Guten Rutsch NP",
       "u": "https://www.muenzeoesterreich.at/produkte/5-euro-kupfermuenze-guten-rutsch-np",
       "ok": true,
@@ -412,11 +395,26 @@
       "u": "https://www.muenzeoesterreich.at/produkte/5-euro-silbermuenze-guten-rutsch-hgh",
       "ok": true,
       "via": "attr"
+     },
+     {
+      "t": "€ 3.490,34",
+      "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
+      "ok": false
+     },
+     {
+      "t": "€ 1.812,95",
+      "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
+      "ok": false
+     },
+     {
+      "t": "€ 1.607,54",
+      "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
+      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 153650,
+    "html_chars": 156459,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -900,7 +898,7 @@
     ],
     "http": 200,
     "page_title": "Münze Deutschland | Startseite | Sammler- und Gedenkmünzen",
-    "html_chars": 115973,
+    "html_chars": 115958,
     "skipped_menu": 44,
     "skipped_menu_sample": [
      "Alle Münzen",
@@ -981,9 +979,25 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-18",
+     "newest": "2026-12-21",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+       "ok": false
+      },
+      {
+       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buff",
+       "ok": false
+      },
+      {
+       "title": "Decisiones adoptadas por el Consejo de Gobierno del BCE (distintas de las decisiones por las que se establecen",
+       "ok": false
+      },
+      {
+       "title": "El indicador del BCE de seguimiento de los salarios se sitúa en el 2,7 % en 2027",
+       "ok": false
+      },
       {
        "title": "Balanza de pagos mensual de la zona del euro: octubre de 2026",
        "ok": false
@@ -1026,22 +1040,6 @@
       },
       {
        "title": "La deuda de las Administraciones Públicas se situó en septiembre de 2026 en el 100,3% del PIB, 2,7 puntos porc",
-       "ok": false
-      },
-      {
-       "title": "El BCE selecciona el diseño de los nuevos billetes en euros",
-       "ok": false
-      },
-      {
-       "title": "Sixth Conference on Financial Stability – Banco de España & CEMFI",
-       "ok": false
-      },
-      {
-       "title": "El BCE adopta dictámenes sobre el nombramiento de su futuro presidente y de dos miembros del Comité Ejecutivo",
-       "ok": false
-      },
-      {
-       "title": "El BCE prorroga la medida temporal que permite que las entidades de crédito utilicen calificaciones crediticia",
        "ok": false
       }
      ]
@@ -1203,7 +1201,9 @@
    "boe": [
     {
      "day": "2026-12-21",
-     "http": 404
+     "http": 200,
+     "items": 306,
+     "relevant": 0
     },
     {
      "day": "2026-12-20",
@@ -1291,7 +1291,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180695,
+    "html_chars": 180694,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1642,7 +1642,6 @@
      "Nouveauté 2019-...-2026 UNESCO : Patrimoine Mondial La collection UNESCO Patrimoine Mondial nous fait voyager ",
      "Voir toutes les monnaies",
      "L'Odyssée Spatiale avec Thomas Pesquet Monnaie 25€ Argent 2 Oz Connectée - Qualité BE Millésime 2025",
-     "nocturne les coulisses de la monnaie",
      "de monnaies de collection, de médailles et d’objets d’art ."
     ],
     "coin_links": [
@@ -1741,12 +1740,6 @@
       "ok": true
      },
      {
-      "t": "nocturne les coulisses de la monnaie",
-      "u": "https://www.monnaiedeparis.fr/fr/nocturne-les-coulisses-de-la-monnaie",
-      "ok": false,
-      "via": "slug"
-     },
-     {
       "t": "de monnaies de collection, de médailles et d’objets d’art .",
       "u": "https://www.monnaiedeparis.fr/fr/boutique-en-ligne",
       "ok": false
@@ -1760,9 +1753,9 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453454,
+    "html_chars": 453425,
     "child_links": {
-     "count": 310,
+     "count": 309,
      "no_text": 60,
      "sample": [
       {
@@ -1892,7 +1885,7 @@
     ],
     "http": 200,
     "page_title": "News and media | Central Bank of Ireland",
-    "html_chars": 126250,
+    "html_chars": 126219,
     "skipped_menu": 299,
     "skipped_menu_sample": [
      "Money, notes and coins",
@@ -2117,6 +2110,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "Le commissioni dell'euro digitale: un contributo al dibattito sul modello di remunerazione",
      "La BCE ha selezionato il bozzetto per le nuove banconote in euro"
     ],
     "coin_links": [
@@ -2145,6 +2139,11 @@
       "menu": true
      },
      {
+      "t": "Le commissioni dell'euro digitale: un contributo al dibattito sul modello di remunerazione",
+      "u": "https://www.bancaditalia.it/media/notizia/le-commissioni-dell-euro-digitale-un-contributo-al-dibattito-sul-modello-di-remunerazione/",
+      "ok": false
+     },
+     {
       "t": "La BCE ha selezionato il bozzetto per le nuove banconote in euro",
       "u": "https://www.bancaditalia.it/media/notizia/la-bce-ha-selezionato-il-bozzetto-per-le-nuove-banconote-in-euro/",
       "ok": false
@@ -2152,7 +2151,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133641,
+    "html_chars": 133875,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2214,6 +2213,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "News EA SPORTS FC Supercup: la sfida inizia con una medaglia Per la prima volta il coin toss della Supercoppa ",
      "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mondo Piloti 2026 ha r"
     ],
     "coin_links": [
@@ -2224,6 +2224,11 @@
       "menu": true
      },
      {
+      "t": "News EA SPORTS FC Supercup: la sfida inizia con una medaglia Per la prima volta il coin to",
+      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/21/ea-sports-fc-supercup--la-sfida-inizia-con-una-medaglia",
+      "ok": false
+     },
+     {
       "t": "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mo",
       "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/16/zecca-dello-stato--sold-out-la-moneta-per-il-mondiale-di-antonelli",
       "ok": false
@@ -2231,7 +2236,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163518,
+    "html_chars": 163657,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2251,9 +2256,29 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-18",
+     "newest": "2026-12-21",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Réunion de la Cellule d'évaluation du risque cyber (CERC)",
+       "ok": false
+      },
+      {
+       "title": "Inspections inopinées dans le secteur du transport public de personnes par bus",
+       "ok": false
+      },
+      {
+       "title": "Évolution du chômage en novembre 2026",
+       "ok": false
+      },
+      {
+       "title": "Organisation des gardes des services d'urgence de la région Centre, pendant les fêtes de fin d'année 2026",
+       "ok": false
+      },
+      {
+       "title": "Yuriko Backes: \"Nous ne pouvons pas dépendre entièrement de nos voisins\"",
+       "ok": false
+      },
       {
        "title": "Veillée de Noël 2026: l'Armée luxembourgeoise revient sur une année d'engagement",
        "ok": false
@@ -2283,35 +2308,15 @@
        "ok": false
       },
       {
-       "title": "Promesse solennelle de la 210e session de recrues et remise de décorations aux participantes et participants à",
+       "title": "\"S'il faut choisir entre Le Pen et Mélenchon, j'ai piscine\"",
        "ok": false
       },
       {
-       "title": "Results of the joint call for projects aimed at accelerating innovation in data, artificial intelligence, and/",
+       "title": "Le crédit d'impôt \"Bëllegen Akt\" porté à 45.000 euros",
        "ok": false
       },
       {
-       "title": "Pressebriefing nom Regierungsrot",
-       "ok": false
-      },
-      {
-       "title": "Cyrus Neshvad's \"I Will Be Alright\" Makes Oscars Shortlist of 15",
-       "ok": false
-      },
-      {
-       "title": "Luxembourg and Estonia-led IT Coalition mobilises over €1.87 billion in support of Ukraine",
-       "ok": false
-      },
-      {
-       "title": "Assermentation de 13 agents au ministère de la Fonction publique",
-       "ok": false
-      },
-      {
-       "title": "Le système de santé luxembourgeois en bref : nouvelle édition disponible (HiT summary)",
-       "ok": false
-      },
-      {
-       "title": "Xylella fastidiosa: Aktuelle Situation und neue Karte der Befalls- und Pufferzonen",
+       "title": "Infections respiratoires: rétrospective de la semaine du 7 au 13 décembre 2026",
        "ok": false
       }
      ]
@@ -2669,9 +2674,13 @@
      "http": 200,
      "type": "application/rss+xml",
      "entries": 10,
-     "newest": "2026-12-14",
+     "newest": "2026-12-21",
      "relevant": 2,
      "sample": [
+      {
+       "title": "Secretário de Estado da Presidência do Conselho de Ministros visita a exposição «Publique-se»",
+       "ok": false
+      },
       {
        "title": "INCM e Camões, I.P., assinam protocolo de cooperação",
        "ok": false
@@ -2707,10 +2716,6 @@
       {
        "title": "Moeda comemorativa dos «70 Anos da Fundação Calouste Gulbenkian» apresentada ao público",
        "ok": true
-      },
-      {
-       "title": "Obra Lírica, Sonetos de Camões apresentada na Biblioteca da Imprensa Nacional",
-       "ok": false
       }
      ]
     }
@@ -2946,7 +2951,7 @@
     }
    ],
    "scrape": {
-    "anchors": 837,
+    "anchors": 838,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3151,7 +3156,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 471643,
+    "html_chars": 472111,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3159,9 +3164,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 812,
-     "no_text": 811,
+     "count": 813,
+     "no_text": 812,
      "sample": [
+      {
+       "t": "",
+       "u": "https://www.centralbank.cy/en/announcements/21-12-2026"
+      },
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/bank-holidays-21-12-2026"
@@ -3181,10 +3190,6 @@
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/ccyb-16-12-2026"
-      },
-      {
-       "t": "",
-       "u": "albank.cy/en/announcements/bank-lending-survey-october-2026-15-12-2026"
       }
      ]
     }
@@ -3470,7 +3475,7 @@
    ],
    "scrape": {
     "anchors": 56,
-    "accepted": 8,
+    "accepted": 7,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -3489,11 +3494,6 @@
       "t": "Emisný plán Mincovne Kremnica 2027",
       "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
       "ok": false
-     },
-     {
-      "t": "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10.",
-      "u": "https://www.mint.sk/novinky/pozvanka-predaj-20eur-minca-chranena-krajinna-oblast-male-karpaty-2710",
-      "ok": true
      },
      {
       "t": "Album na mince - 5€ (2026-2030)",
@@ -3555,12 +3555,11 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142696,
+    "html_chars": 142627,
     "skipped_menu": 21,
-    "accepted_in_menu": 2,
+    "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
-     "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
-     "Pozvánka - predaj 20€ minca - Chránená krajinná oblasť Malé Karpaty - 27.10."
+     "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane"
     ],
     "skipped_menu_sample": [
      "Emisný plán mincovne 2026",
@@ -3568,7 +3567,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 8
+   "relevant": 7
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3816,9 +3815,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-18",
-     "relevant": 1,
+     "newest": "2026-12-21",
+     "relevant": 0,
      "sample": [
+      {
+       "title": "Latvijas Banka is revoking the licence issued to SIA Spirit Capital Investments",
+       "ok": false
+      },
       {
        "title": "Latvia's financial market supervisory priorities have been approved",
        "ok": false
@@ -3854,17 +3857,240 @@
       {
        "title": "Latvijas Banka's plans in the field of statistics until 2030 have been approved",
        "ok": false
-      },
-      {
-       "title": "Latvijas Banka is issuing a collector coin \"Maija and Paija\"",
-       "ok": true
       }
      ]
+    },
+    {
+     "url": "https://www.bank.lv/en/news-and-events/news-and-articles/news?tag=new-coins&format=feed&type=atom",
+     "http": 200,
+     "type": "application/atom+xml; charset=utf-8",
+     "entries": 10,
+     "newest": "2026-12-21",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "Latvijas Banka is revoking the licence issued to SIA Spirit Capital Investments",
+       "ok": false
+      },
+      {
+       "title": "Latvia's financial market supervisory priorities have been approved",
+       "ok": false
+      },
+      {
+       "title": "Working paper: Energy Shocks, Supply Disruptions, and Fiscal Policy in Euro Area Production Networks",
+       "ok": false
+      },
+      {
+       "title": "Latvijas Banka is issuing a licence to Baltic Pay SIA to operate as a payment institution",
+       "ok": false
+      },
+      {
+       "title": "Latvijas Banka is issuing a licence to SIA AlphaRoute to operate as a payment institution and is expanding the",
+       "ok": false
+      },
+      {
+       "title": "SIA Tele2, SIA BITE Latvija, and Latvijas Mobilais Telefons SIA have been registered as deferred payment servi",
+       "ok": false
+      },
+      {
+       "title": "Latvijas Banka imposes a fine on SIA FF Forest by concluding an administrative agreement",
+       "ok": false
+      },
+      {
+       "title": "Latvijas Banka is issuing two licences to Payset SIA",
+       "ok": false
+      },
+      {
+       "title": "Working paper: Micro and Macro Effects of Bank Credit Supply Shocks",
+       "ok": false
+      },
+      {
+       "title": "Latvijas Banka's plans in the field of statistics until 2030 have been approved",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "url": "https://www.bank.lv/rss.xml",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://www.bank.lv/feed",
+     "error": "SSLError: HTTPSConnectionPool(host='uzraudziba.bank.lv', port=443): Max retries exceeded with url: /feed (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate v"
+    },
+    {
+     "url": "https://www.bank.lv/feed.xml",
+     "error": "SSLError: HTTPSConnectionPool(host='uzraudziba.bank.lv', port=443): Max retries exceeded with url: /feed.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certifica"
+    },
+    {
+     "url": "https://www.bank.lv/rss",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
+    },
+    {
+     "url": "https://www.bank.lv/atom.xml",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
+     "entries": 0
     }
    ],
-   "method": "feed_descubierto",
-   "feed_url": "https://www.bank.lv/en/news-and-events/news-and-articles/news?tag=new-coins&format=feed&type=rss",
-   "relevant": 1
+   "scrape": {
+    "anchors": 72,
+    "accepted": 4,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [
+     "17689 on resuming the sale of the coin bridal crown",
+     "On resuming the sale of the coin \"Bridal Crown\" Read more",
+     "17670 four coins issued in 2025 have made it to the finals of the coin of the year competition",
+     "Four coins issued in 2025 have made it to the finals of the \"Coin of the Year\" competition Read more",
+     "17583 the coin flow becomes latvias coin of the year 2025",
+     "The coin \"Flow\" becomes Latvia's Coin of the Year 2025 Read more",
+     "17561 voting for the best collector coin of 2025 is open",
+     "Voting for the best collector coin of 2025 is open Read more"
+    ],
+    "coin_links": [
+     {
+      "t": "Exchanging damaged banknotes and coins",
+      "u": "https://www.bank.lv/en/services/exchanging-damaged-banknotes-and-coins",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Exchanging the lats for the euro",
+      "u": "https://www.bank.lv/en/services/exchanging-the-lats-for-the-euro",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Collector coin purchases",
+      "u": "https://www.bank.lv/en/services/collector-coin-purchases",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro Area Bank Lending Survey",
+      "u": "https://www.bank.lv/en/news-and-events/euro-area-bank-lending-survey",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro area statistics",
+      "u": "https://data.ecb.europa.eu/",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "17882 latvijas banka is issuing a collector coin maija and paija",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17882-latvijas-banka-is-issuing-a-collector-coin-maija-and-paija",
+      "ok": true,
+      "via": "slug"
+     },
+     {
+      "t": "17859 latvijas banka will issue a special design 2 euro coin christmas market",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17859-latvijas-banka-will-issue-a-special-design-2-euro-coin-christmas-market",
+      "ok": true,
+      "via": "slug"
+     },
+     {
+      "t": "17821 latvijas banka is issuing a symbolic collector coin chestnut",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17821-latvijas-banka-is-issuing-a-symbolic-collector-coin-chestnut",
+      "ok": true,
+      "via": "slug"
+     },
+     {
+      "t": "17734 latvijas banka issues a gold coin set golden seeds",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17734-latvijas-banka-issues-a-gold-coin-set-golden-seeds",
+      "ok": true,
+      "via": "slug"
+     },
+     {
+      "t": "17689 on resuming the sale of the coin bridal crown",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17689-on-resuming-the-sale-of-the-coin-bridal-crown",
+      "ok": false,
+      "via": "slug"
+     },
+     {
+      "t": "17676 latvijas banka is issuing a coin bridal crown adorned with crystals",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17676-latvijas-banka-is-issuing-a-coin-bridal-crown-adorned-with-crystals",
+      "ok": true,
+      "via": "slug"
+     },
+     {
+      "t": "17670 four coins issued in 2025 have made it to the finals of the coin of the year competi",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17670-four-coins-issued-in-2025-have-made-it-to-the-finals-of-the-coin-of-the-year-competition",
+      "ok": false,
+      "via": "slug"
+     },
+     {
+      "t": "17583 the coin flow becomes latvias coin of the year 2025",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17583-the-coin-flow-becomes-latvias-coin-of-the-year-2025",
+      "ok": false,
+      "via": "slug"
+     },
+     {
+      "t": "17561 voting for the best collector coin of 2025 is open",
+      "u": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17561-voting-for-the-best-collector-coin-of-2025-is-open",
+      "ok": false,
+      "via": "slug"
+     },
+     {
+      "t": "E-monetas.lv",
+      "u": "https://www.e-monetas.lv/en",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "News | Latvijas Banka",
+    "html_chars": 57314,
+    "coin_filter": "news",
+    "skipped_menu": 57,
+    "skipped_menu_sample": [
+     "Exchanging damaged banknotes and coins",
+     "Exchanging the lats for the euro",
+     "Collector coin purchases",
+     "Euro Area Bank Lending Survey",
+     "Euro area statistics",
+     "E-monetas.lv"
+    ],
+    "child_links": {
+     "count": 18,
+     "no_text": 9,
+     "sample": [
+      {
+       "t": "",
+       "u": "/news/17882-latvijas-banka-is-issuing-a-collector-coin-maija-and-paija"
+      },
+      {
+       "t": "Latvijas Banka is issuing a collector coin \"Maija ",
+       "u": "/news/17882-latvijas-banka-is-issuing-a-collector-coin-maija-and-paija"
+      },
+      {
+       "t": "",
+       "u": "atvijas-banka-will-issue-a-special-design-2-euro-coin-christmas-market"
+      },
+      {
+       "t": "Latvijas Banka will issue a special design 2 euro ",
+       "u": "atvijas-banka-will-issue-a-special-design-2-euro-coin-christmas-market"
+      },
+      {
+       "t": "",
+       "u": "ews/17821-latvijas-banka-is-issuing-a-symbolic-collector-coin-chestnut"
+      },
+      {
+       "t": "Latvijas Banka is issuing a symbolic collector coi",
+       "u": "ews/17821-latvijas-banka-is-issuing-a-symbolic-collector-coin-chestnut"
+      }
+     ]
+    },
+    "skipped_old": 1
+   },
+   "method": "scraping",
+   "relevant": 4
   },
   "lithuania_lb": {
    "name": "Lietuvos bankas",
@@ -3878,6 +4104,10 @@
      "entries": 50,
      "relevant": 0,
      "sample": [
+      {
+       "title": "Balance of payments of the Republic of Lithuania for Q3 2026",
+       "ok": false
+      },
       {
        "title": "Lithuania Sees Entry of Polish Capital Market Leader",
        "ok": false
@@ -3932,10 +4162,6 @@
       },
       {
        "title": "We would welcome your feedback on the data published by Lietuvos bankas",
-       "ok": false
-      },
-      {
-       "title": "Balance of payments of the Republic of Lithuania: August 2026",
        "ok": false
       }
      ]
@@ -4191,7 +4417,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240079,
+    "html_chars": 239997,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4323,21 +4549,21 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4349,7 +4575,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 44001
+    "html_chars": 33540
    },
    "method": "scraping",
    "relevant": 0
@@ -4439,7 +4665,7 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-18",
+     "newest": "2026-12-21",
      "relevant": 0,
      "sample": [
       {
@@ -4513,7 +4739,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:159: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4531,7 +4757,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446132,
+    "html_chars": 445561,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4688,7 +4914,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 900122,
+    "html_chars": 901608,
     "coin_filter": "news",
     "skipped_menu": 967
    },
