@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:04:33.773979+00:00",
+ "generated_at": "2026-12-22T23:10:17.150833+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -9,9 +9,16 @@
    "method": "sparql",
    "sparql": [
     {
-     "method": "POST",
+     "method": "GET",
      "http": 200,
-     "seconds": 51.0,
+     "seconds": 57.7,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.4
+      }
+     ],
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -30,12 +37,12 @@
     {
      "method": "GET",
      "http": 200,
-     "seconds": 69.3,
+     "seconds": 34.8,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
+       "seconds": 90.0
       }
      ],
      "query": "por_celex",
@@ -59,8 +66,8 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
      "entries": 0
     },
     {
@@ -77,14 +84,14 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     },
     {
      "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     }
    ],
@@ -248,9 +255,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.454,05",
-     "€ 1.794,10",
-     "€ 1.593,71"
+     "€ 3.476,21",
+     "€ 1.805,61",
+     "€ 1.607,94"
     ],
     "coin_links": [
      {
@@ -404,24 +411,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.454,05",
+      "t": "€ 3.476,21",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.794,10",
+      "t": "€ 1.805,61",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.593,71",
+      "t": "€ 1.607,94",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156462,
+    "html_chars": 156460,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -508,9 +515,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-16",
+     "newest": "2026-12-17",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Cyberattack on the FPS Finance",
+       "ok": false
+      },
       {
        "title": "The Library will be closed from 21 December 2026 to 4 January 2027 inclusive",
        "ok": false
@@ -545,10 +556,6 @@
       },
       {
        "title": "BEPS 13 Webinar: register now and prepare your questions",
-       "ok": false
-      },
-      {
-       "title": "Pillar 2 - Publication of returns related to top-up taxes (qualified domestic top-up tax and IRR) for the asse",
        "ok": false
       }
      ]
@@ -986,9 +993,13 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-21",
+     "newest": "2026-12-22",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Estado financiero consolidado del Eurosistema a 18 de diciembre de 2026",
+       "ok": false
+      },
       {
        "title": "Un documento de posición del Eurosistema presenta propuestas concretas relacionadas con la próxima reforma del",
        "ok": false
@@ -1043,10 +1054,6 @@
       },
       {
        "title": "Estado financiero consolidado del Eurosistema a 11 de diciembre de 2026",
-       "ok": false
-      },
-      {
-       "title": "La deuda de las Administraciones Públicas se situó en septiembre de 2026 en el 100,3% del PIB, 2,7 puntos porc",
        "ok": false
       }
      ]
@@ -1298,7 +1305,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180695,
+    "html_chars": 180697,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1760,7 +1767,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453761,
+    "html_chars": 453621,
     "child_links": {
      "count": 309,
      "no_text": 60,
@@ -2158,7 +2165,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 133902,
+    "html_chars": 133975,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2243,7 +2250,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163632,
+    "html_chars": 163645,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2266,6 +2273,10 @@
      "newest": "2026-12-22",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Indisponibilité de l’application LuxWSP.lu",
+       "ok": false
+      },
       {
        "title": "Augmentation des pensions au 1er janvier 2027",
        "ok": false
@@ -2320,10 +2331,6 @@
       },
       {
        "title": "\"S'il faut choisir entre Le Pen et Mélenchon, j'ai piscine\"",
-       "ok": false
-      },
-      {
-       "title": "Le crédit d'impôt \"Bëllegen Akt\" porté à 45.000 euros",
        "ok": false
       }
      ]
@@ -2681,9 +2688,13 @@
      "http": 200,
      "type": "application/rss+xml",
      "entries": 10,
-     "newest": "2026-12-21",
-     "relevant": 2,
+     "newest": "2026-12-22",
+     "relevant": 1,
      "sample": [
+      {
+       "title": "Prémio INCM +Solidária 2026 distingue projetos para seniores e para pessoas com deficiência intelectual",
+       "ok": false
+      },
       {
        "title": "Secretário de Estado da Presidência do Conselho de Ministros visita a exposição «Publique-se»",
        "ok": false
@@ -2719,16 +2730,12 @@
       {
        "title": "INCM é a nova promotora do Prémio Literário Fernando Namora",
        "ok": false
-      },
-      {
-       "title": "Moeda comemorativa dos «70 Anos da Fundação Calouste Gulbenkian» apresentada ao público",
-       "ok": true
       }
      ]
     }
    ],
    "method": "feeds_a_mano",
-   "relevant": 2
+   "relevant": 1
   },
   "greece": {
    "name": "Bank of Greece",
@@ -3562,7 +3569,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142592,
+    "html_chars": 142597,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -3794,16 +3801,15 @@
     }
    },
    "method": "scraping",
-   "relevant": 26,
+   "relevant": 25,
    "watch": [
     {
      "url": "https://www.eestipank.ee/en/notes-coins/confirmed-programme-issuing-collector-and-commemorative-coins",
      "http": 200,
      "lines": 5,
      "title": "Confirmed programme of issuing collector and commemorative coins | Eesti Pank",
-     "added": 2,
-     "removed": 2,
-     "ref": "56cb9c90"
+     "added": 0,
+     "removed": 0
     }
    ]
   },
@@ -4425,7 +4431,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240081,
+    "html_chars": 240080,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4564,14 +4570,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4747,7 +4753,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:122: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4765,7 +4771,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 444477,
+    "html_chars": 445787,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4916,7 +4922,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 904058,
+    "html_chars": 900778,
     "coin_filter": "news",
     "skipped_menu": 967
    },
