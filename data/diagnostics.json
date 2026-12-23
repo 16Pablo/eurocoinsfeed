@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:50:48.106908+00:00",
+ "generated_at": "2026-12-23T23:05:03.035864+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 51.2,
+     "seconds": 79.8,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,9 +28,16 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "POST",
+     "method": "GET",
      "http": 200,
-     "seconds": 37.1,
+     "seconds": 79.0,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.1
+      }
+     ],
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -238,14 +245,14 @@
     }
    ],
    "scrape": {
-    "anchors": 233,
+    "anchors": 232,
     "accepted": 2,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.472,19",
-     "€ 1.803,52",
-     "€ 1.612,01"
+     "€ 3.521,36",
+     "€ 1.829,07",
+     "€ 1.654,33"
     ],
     "coin_links": [
      {
@@ -399,24 +406,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.472,19",
+      "t": "€ 3.521,36",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.803,52",
+      "t": "€ 1.829,07",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.612,01",
+      "t": "€ 1.654,33",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156462,
+    "html_chars": 157209,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -707,7 +714,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286030,
+    "html_chars": 286036,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1293,7 +1300,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180694,
+    "html_chars": 180693,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1754,7 +1761,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453221,
+    "html_chars": 452993,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2237,7 +2244,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163645,
+    "html_chars": 163620,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2675,9 +2682,13 @@
      "http": 200,
      "type": "application/rss+xml",
      "entries": 10,
-     "newest": "2026-12-22",
-     "relevant": 1,
+     "newest": "2026-12-23",
+     "relevant": 2,
      "sample": [
+      {
+       "title": "Moeda comemorativa dos 40 anos da adesão de Portugal às Comunidades Europeias apresentada no Museu do Dinheiro",
+       "ok": true
+      },
       {
        "title": "Prémio INCM +Solidária 2026 distingue projetos para seniores e para pessoas com deficiência intelectual",
        "ok": false
@@ -2713,16 +2724,12 @@
       {
        "title": "«Daimon. Poesia Reunida 1996-2026», de António Carlos Cortez, apresentado no El Corte Inglés",
        "ok": false
-      },
-      {
-       "title": "INCM é a nova promotora do Prémio Literário Fernando Namora",
-       "ok": false
       }
      ]
     }
    ],
    "method": "feeds_a_mano",
-   "relevant": 1
+   "relevant": 2
   },
   "greece": {
    "name": "Bank of Greece",
@@ -2911,7 +2918,9 @@
    "name": "Central Bank of Cyprus",
    "country": "CY",
    "section_url": "https://www.centralbank.cy/en/announcements",
-   "section_error": "ReadTimeout: HTTPSConnectionPool(host='www.centralbank.cy', port=443): Read timed out. (read timeout=30)",
+   "section_http": 200,
+   "section_title": "Central Bank of Cyprus - Announcements",
+   "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.centralbank.cy/rss.xml",
@@ -3554,7 +3563,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142590,
+    "html_chars": 142596,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -4182,31 +4191,92 @@
    "name": "Lithuanian Mint",
    "country": "LT",
    "section_url": "https://lithuanian-mint.lt/",
-   "section_error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)",
+   "section_http": 200,
+   "section_title": "Lietuvos Monetų Kalykla",
+   "link_feeds": [
+    "https://kalykla.lt/feed/"
+   ],
    "feeds_tried": [
     {
-     "url": "https://lithuanian-mint.lt/rss.xml",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+     "url": "https://kalykla.lt/feed/",
+     "http": 200,
+     "type": "application/rss+xml; charset=UTF-8",
+     "entries": 10,
+     "newest": "2026-10-20",
+     "relevant": 6,
+     "sample": [
+      {
+       "title": "Skelbiamas 2 eurų proginės monetos, skirtos Klaipėdai, nacionalinės pusės (averso) grafinio projekto sukūrimo ",
+       "ok": true
+      },
+      {
+       "title": "Skelbiamas 3 eurų kolekcinės monetos, skirtos Roko maršui, averso ir reverso grafinio projekto sukūrimo konkur",
+       "ok": true
+      },
+      {
+       "title": "Aukso karštinė leido Lietuvos monetų kalyklai vėl tapti pelningai, svarstoma gaminti daugiau juvelyrikos",
+       "ok": false
+      },
+      {
+       "title": "2025 m. aukso paklausos tendencijų apžvalga",
+       "ok": false
+      },
+      {
+       "title": "Skelbiamas 10 eurų kolekcinės monetos, skirtos Lietuvos didžiajam kunigaikščiui, Lietuvos aukščiausiajam kunig",
+       "ok": true
+      },
+      {
+       "title": "Skelbiamas 2 eurų proginės monetos, skirtos Kaunui, nacionalinės pusės (averso) grafinio projekto sukūrimo kon",
+       "ok": true
+      },
+      {
+       "title": "Valstybės valdomai įmonei UAB „Lietuvos monetų kalykla“ pradeda vadovauti Tomas Miliūnas",
+       "ok": false
+      },
+      {
+       "title": "Skelbiamas 5 eurų kolekcinės monetos „Aitvaras“ (iš serijos „Lietuvių mitinės būtybės“) averso ir reverso graf",
+       "ok": true
+      },
+      {
+       "title": "Trečiojo 2025 m. ketvirčio aukso paklausos tendencijų apžvalga",
+       "ok": false
+      },
+      {
+       "title": "Lietuvos monetų kalykla pristato naują kolekcinę monetą su M. K. Čiurlionio kūriniu „Pasaka“",
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "method": "feed_descubierto",
+   "feed_url": "https://kalykla.lt/feed/",
+   "relevant": 6
+  },
+  "croatia_hnb": {
+   "name": "Croatian National Bank",
+   "country": "HR",
+   "section_url": "https://www.hnb.hr/en/currency/euro-coins",
+   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at",
+   "feeds_tried": [
+    {
+     "url": "https://www.hnb.hr/rss.xml",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fd9e2edf350"
     },
     {
-     "url": "https://lithuanian-mint.lt/feed",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+     "url": "https://www.hnb.hr/feed",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fd9e3114080>, "
     },
     {
-     "url": "https://lithuanian-mint.lt/feed.xml",
-     "http": 525,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "url": "https://www.hnb.hr/feed.xml",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fd9e2edec9"
     },
     {
-     "url": "https://lithuanian-mint.lt/rss",
-     "http": 525,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "url": "https://www.hnb.hr/rss",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fd9e331c650>, '"
     },
     {
-     "url": "https://lithuanian-mint.lt/atom.xml",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+     "url": "https://www.hnb.hr/atom.xml",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at 0x7fd9e331ea2"
     }
    ],
    "scrape": {
@@ -4216,237 +4286,14 @@
     "detail_errors": 0,
     "rejected_sample": [],
     "coin_links": [],
-    "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hnb.hr', port=443) at"
    },
    "method": "scraping",
-   "relevant": 0
-  },
-  "croatia_hnb": {
-   "name": "Croatian National Bank",
-   "country": "HR",
-   "section_url": "https://www.hnb.hr/en/currency/euro-coins",
-   "section_http": 200,
-   "section_title": "Euro coins",
-   "link_feeds": [],
-   "feeds_tried": [
-    {
-     "url": "https://www.hnb.hr/rss.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.hnb.hr/feed",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.hnb.hr/feed.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.hnb.hr/rss",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://www.hnb.hr/atom.xml",
-     "http": 404,
-     "type": "text/html;charset=UTF-8",
-     "entries": 0
-    }
-   ],
-   "scrape": {
-    "anchors": 538,
-    "accepted": 3,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [
-     "Euro banknotes",
-     "Euro coins",
-     "Euro coin denominations",
-     "Euro coins of other countries",
-     "Replacement of stained euro banknotes at the Croatian National Bank",
-     "Commemorative coins in circulation",
-     "Demonetisation of damaged kuna coins",
-     "Numismatic coins",
-     "Commemorative gold and silver kuna coins"
-    ],
-    "coin_links": [
-     {
-      "t": "Digital euro",
-      "u": "https://www.hnb.hr/en/core-functions/payment-system/digital-euro",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro banknotes",
-      "u": "https://www.hnb.hr/en/currency/euro-banknotes",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://www.hnb.hr/en/currency/euro-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coin denominations",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Issuance of commemorative and collector euro coins",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Commemorative euro coins",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/commemorative-euro-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins of other countries",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coins-of-other-countries",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Numismatic coins",
-      "u": "https://www.hnb.hr/en/currency/numismatics/numismatic-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Commemorative gold and silver kuna coins",
-      "u": "https://www.hnb.hr/en/currency/numismatics/commemorative-gold-and-silver-kuna-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Replacement of stained euro banknotes at the Croatian National Bank",
-      "u": "https://www.hnb.hr/en/currency/replacement-of-cash/replacement-of-stained-euro-banknotes-at-the-croatian-national-bank",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro area bank lending survey",
-      "u": "https://www.hnb.hr/en/statistics/statistical-surveys/euro-area-bank-lending-survey",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coin issuance plan",
-      "u": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Commemorative coins in circulation",
-      "u": "https://www.hnb.hr/en/currency/kuna/coins/commemorative-coins-in-circulation",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Demonetisation of damaged kuna coins",
-      "u": "https://www.hnb.hr/en/currency/kuna/coins/demonetisation-of-damaged-kuna-coins",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Republic of Croatia contribution to euro area monetary aggregates",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/republic-of-croatia-contribution-to-euro-area-monetary-aggregates",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro foreign exchange reference rates",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/central-bank-cnb/exchange-rates/euro-foreign-exchange-reference-rates",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Exchange rates of other currencies for the euro (CNB)",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/central-bank-cnb/exchange-rates/exchange-rates-of-other-currencies-for-the-euro-cnb",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "The results of the euro area bank lending survey",
-      "u": "https://www.hnb.hr/en/statistics/statistical-data/financial-sector/other-monetary-financial-institutions/credit-institutions/the-results-of-the-euro-area-bank-lending-survey",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Digital euro",
-      "u": "https://www.hnb.hr/en/public-relations/explainers/by-topic/digital-euro",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Euro coins",
-    "html_chars": 240083,
-    "skipped_menu": 507,
-    "skipped_menu_sample": [
-     "Digital euro",
-     "Euro banknotes",
-     "Euro coins",
-     "Euro coin denominations",
-     "Issuance of commemorative and collector euro coins",
-     "Commemorative euro coins",
-     "Euro coins of other countries",
-     "Numismatic coins"
-    ],
-    "child_links": {
-     "count": 14,
-     "no_text": 0,
-     "sample": [
-      {
-       "t": "Euro coin denominations",
-       "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations"
-      },
-      {
-       "t": "Issuance of commemorative and collector euro coins",
-       "u": "currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins"
-      },
-      {
-       "t": "Commemorative euro coins",
-       "u": "https://www.hnb.hr/en/currency/euro-coins/commemorative-euro-coins"
-      },
-      {
-       "t": "Euro coins of other countries",
-       "u": "ttps://www.hnb.hr/en/currency/euro-coins/euro-coins-of-other-countries"
-      },
-      {
-       "t": "Euro coin denominations",
-       "u": "https://www.hnb.hr/en/currency/euro-coins/euro-coin-denominations"
-      },
-      {
-       "t": "Issuance of commemorative and collector euro coins",
-       "u": "currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins"
-      }
-     ]
-    }
-   },
-   "method": "scraping",
-   "relevant": 3,
+   "relevant": 0,
    "watch": [
     {
      "url": "https://www.hnb.hr/en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan",
-     "http": 200,
-     "lines": 36,
-     "title": "Euro coin issuance plan",
-     "added": 0,
-     "removed": 0
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Max retries exceeded with url: /en/currency/euro-coins/issuance-of-commemorative-and-collector-euro-coins/euro-coin-issuance-plan (Cau"
     }
    ]
   },
@@ -4533,14 +4380,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4716,7 +4563,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:219: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:161: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4734,7 +4581,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 444724,
+    "html_chars": 444898,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4885,7 +4732,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 902264,
+    "html_chars": 900778,
     "coin_filter": "news",
     "skipped_menu": 967
    },
