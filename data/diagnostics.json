@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:03:51.543507+00:00",
+ "generated_at": "2026-12-23T13:50:48.106908+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 77.2,
+     "seconds": 51.2,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,16 +28,9 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "GET",
+     "method": "POST",
      "http": 200,
-     "seconds": 31.8,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
-      }
-     ],
+     "seconds": 37.1,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -250,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.469,18",
-     "€ 1.801,97",
-     "€ 1.596,25"
+     "€ 3.472,19",
+     "€ 1.803,52",
+     "€ 1.612,01"
     ],
     "coin_links": [
      {
@@ -406,24 +399,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.469,18",
+      "t": "€ 3.472,19",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.801,97",
+      "t": "€ 1.803,52",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.596,25",
+      "t": "€ 1.612,01",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 156460,
+    "html_chars": 156462,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -514,7 +507,7 @@
      "relevant": 0,
      "sample": [
       {
-       "title": "Cyberattack on the FPS Finance",
+       "title": "[Update 23.12.2026] Cyberattack on the FPS Finance",
        "ok": false
       },
       {
@@ -806,8 +799,8 @@
     "detail_errors": 0,
     "rejected_sample": [
      "entdecken Sie hier alle Münzen",
-     "2-Euro-Sonderset 2026 \"Konrad Adenauer\"",
-     "Zum Produkt 2-Euro-Sonderset 2026 \"Konrad Adenauer\" für ab 23,95 Euro"
+     "2-Euro-Sonderset 2027 \"Hans-Dietrich Genscher\"",
+     "Zum Produkt 2-Euro-Sonderset 2027 \"Hans-Dietrich Genscher\" für ab 23,95 Euro"
     ],
     "coin_links": [
      {
@@ -864,18 +857,18 @@
       "ok": false
      },
      {
-      "t": "2-Euro-Sonderset 2026 \"Konrad Adenauer\"",
-      "u": "https://muenze-deutschland.de/Muenzen/2-Euro-Sammlermuenzen-Set/2-Euro-Sonderset-2026-Konrad-Adenauer.html",
+      "t": "2-Euro-Sonderset 2027 \"Hans-Dietrich Genscher\"",
+      "u": "https://muenze-deutschland.de/Muenzen/2-Euro-Sammlermuenzen-Set/2-Euro-Sonderset-2027-Hans-Dietrich-Genscher.html",
       "ok": false
      },
      {
-      "t": "5-Euro-Farbdruckmünze 2026 \"Ariane 6\"",
-      "u": "https://muenze-deutschland.de/Muenzen/Verfuegbare-Produkte/5-Euro-Farbdruckmuenze-2026-Ariane-6.html",
+      "t": "5-Euro-Farbdruckmünze 2027 \"James-Webb-Weltraumteleskop\"",
+      "u": "https://muenze-deutschland.de/Muenzen/Farbdruckmuenzen/5-Euro-Farbdruckmuenze-2027-James-Webb-Weltraumteleskop.html",
       "ok": true
      },
      {
-      "t": "35-Euro-Silbermünze 2026 \"125 Jahre Wuppertaler Schwebebahn\"",
-      "u": "https://muenze-deutschland.de/Muenzen/Alle-Muenzen/35-Euro-Silbermuenze-2026-125-Jahre-Wuppertaler-Schwebebahn.html",
+      "t": "35-Euro-Silbermünze 2027 \"Tamara Danz\"",
+      "u": "https://muenze-deutschland.de/Muenzen/Alle-Muenzen/35-Euro-Silbermuenze-2027-Tamara-Danz.html",
       "ok": true
      },
      {
@@ -907,7 +900,7 @@
     ],
     "http": 200,
     "page_title": "Münze Deutschland | Startseite | Sammler- und Gedenkmünzen",
-    "html_chars": 115970,
+    "html_chars": 115313,
     "skipped_menu": 44,
     "skipped_menu_sample": [
      "Alle Münzen",
@@ -988,9 +981,13 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-22",
+     "newest": "2026-12-23",
      "relevant": 0,
      "sample": [
+      {
+       "title": "La posición de inversión internacional neta deudora continuó en niveles de mínimos históricos y se situó en el",
+       "ok": false
+      },
       {
        "title": "Estado financiero consolidado del Eurosistema a 18 de diciembre de 2026",
        "ok": false
@@ -1045,10 +1042,6 @@
       },
       {
        "title": "El Banco de España y el Banco de Portugal lanzan un portal para facilitar la transición coordinada del sector ",
-       "ok": false
-      },
-      {
-       "title": "Estado financiero consolidado del Eurosistema a 11 de diciembre de 2026",
        "ok": false
       }
      ]
@@ -1210,7 +1203,9 @@
    "boe": [
     {
      "day": "2026-12-23",
-     "http": 404
+     "http": 200,
+     "items": 290,
+     "relevant": 0
     },
     {
      "day": "2026-12-22",
@@ -1298,7 +1293,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180695,
+    "html_chars": 180694,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1638,12 +1633,11 @@
     }
    ],
    "scrape": {
-    "anchors": 367,
+    "anchors": 366,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "ma premiere piece",
      "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la Monnaie de Paris co",
      "Nouveauté 2025-2026 Histoire de l'automobile L’histoire de l’automobile s’écrit aussi en monnaies. Lancée en 2",
      "Nouveauté 2019-...-2026 UNESCO : Patrimoine Mondial La collection UNESCO Patrimoine Mondial nous fait voyager ",
@@ -1760,10 +1754,10 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453141,
+    "html_chars": 453221,
     "child_links": {
-     "count": 309,
-     "no_text": 60,
+     "count": 308,
+     "no_text": 59,
      "sample": [
       {
        "t": "en",
@@ -2271,6 +2265,10 @@
        "ok": false
       },
       {
+       "title": "Indisponibilité du Géoportail et des zones géographiques UAS (UGZ)",
+       "ok": false
+      },
+      {
        "title": "Augmentation des pensions au 1er janvier 2027",
        "ok": false
       },
@@ -2320,10 +2318,6 @@
       },
       {
        "title": "Remise des prix du Concours littéraire national 2026",
-       "ok": false
-      },
-      {
-       "title": "\"S'il faut choisir entre Le Pen et Mélenchon, j'ai piscine\"",
        "ok": false
       }
      ]
@@ -2917,9 +2911,7 @@
    "name": "Central Bank of Cyprus",
    "country": "CY",
    "section_url": "https://www.centralbank.cy/en/announcements",
-   "section_http": 200,
-   "section_title": "Central Bank of Cyprus - Announcements",
-   "link_feeds": [],
+   "section_error": "ReadTimeout: HTTPSConnectionPool(host='www.centralbank.cy', port=443): Read timed out. (read timeout=30)",
    "feeds_tried": [
     {
      "url": "https://www.centralbank.cy/rss.xml",
@@ -2958,7 +2950,7 @@
     }
    ],
    "scrape": {
-    "anchors": 840,
+    "anchors": 841,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3163,7 +3155,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 473049,
+    "html_chars": 473645,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3171,9 +3163,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 815,
-     "no_text": 814,
+     "count": 816,
+     "no_text": 815,
      "sample": [
+      {
+       "t": "",
+       "u": "https://www.centralbank.cy/en/announcements/cacs-23-12-2026"
+      },
       {
        "t": "",
        "u": "w.centralbank.cy/en/announcements/workshop-on-pontes-and-appia-12-2026"
@@ -3193,10 +3189,6 @@
       {
        "t": "",
        "u": "www.centralbank.cy/en/announcements/bs-end-of-november-2026-18-12-2026"
-      },
-      {
-       "t": "",
-       "u": "ps://www.centralbank.cy/en/announcements/governor-statement-18-12-2026"
       }
      ]
     }
@@ -3269,9 +3261,17 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-22",
+     "newest": "2026-12-23",
      "relevant": 0,
      "sample": [
+      {
+       "title": "NBS upozorňuje na spoločnosti ponúkajúce služby kryptoaktív bez potrebného oprávnenia",
+       "ok": false
+      },
+      {
+       "title": "Makroekonomické predikcie vybraných bánk – december 2026",
+       "ok": false
+      },
       {
        "title": "Ak chceme lepšie rozumieť ekonomike, musíme ju vidieť aj očami firiem",
        "ok": false
@@ -3302,14 +3302,6 @@
       },
       {
        "title": "Štatistický bulletin 3. kvartál 2026",
-       "ok": false
-      },
-      {
-       "title": "Inflácia je najnižšia od mája 2021, no úľava bude len dočasná",
-       "ok": false
-      },
-      {
-       "title": "Digitálne euro a likvidita slovenských bánk: ktorý funding model je najcitlivejší",
        "ok": false
       }
      ]
@@ -3562,7 +3554,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142597,
+    "html_chars": 142590,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -3763,7 +3755,7 @@
     ],
     "http": 200,
     "page_title": "Eesti Pank",
-    "html_chars": 147363,
+    "html_chars": 147353,
     "coin_filter": "news",
     "skipped_menu": 5,
     "child_links": {
@@ -4112,6 +4104,18 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "International trade in services in Q3 2026",
+       "ok": false
+      },
+      {
+       "title": "Lietuvos bankas: Slowing economy needs new growth drivers",
+       "ok": false
+      },
+      {
+       "title": "Direct investment in Q3 2026",
+       "ok": false
+      },
+      {
        "title": "Balance of payments of the Republic of Lithuania for Q3 2026",
        "ok": false
       },
@@ -4158,18 +4162,6 @@
       {
        "title": "In September 2026, interest rates on household deposits in Lithuania were above the euro area average, while i",
        "ok": false
-      },
-      {
-       "title": "Lietuvos bankas: access blocked to almost 30 websites unlawfully offering crypto-asset services",
-       "ok": false
-      },
-      {
-       "title": "In September 2026, the volume of loans for consumption and house purchase granted to Lithuanian residents incr",
-       "ok": false
-      },
-      {
-       "title": "We would welcome your feedback on the data published by Lietuvos bankas",
-       "ok": false
       }
      ]
     }
@@ -4190,66 +4182,44 @@
    "name": "Lithuanian Mint",
    "country": "LT",
    "section_url": "https://lithuanian-mint.lt/",
-   "section_http": 200,
-   "section_title": "Lietuvos Monetų Kalykla",
-   "link_feeds": [
-    "https://kalykla.lt/feed/"
-   ],
+   "section_error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)",
    "feeds_tried": [
     {
-     "url": "https://kalykla.lt/feed/",
-     "http": 200,
-     "type": "application/rss+xml; charset=UTF-8",
-     "entries": 10,
-     "newest": "2026-10-20",
-     "relevant": 6,
-     "sample": [
-      {
-       "title": "Skelbiamas 2 eurų proginės monetos, skirtos Klaipėdai, nacionalinės pusės (averso) grafinio projekto sukūrimo ",
-       "ok": true
-      },
-      {
-       "title": "Skelbiamas 3 eurų kolekcinės monetos, skirtos Roko maršui, averso ir reverso grafinio projekto sukūrimo konkur",
-       "ok": true
-      },
-      {
-       "title": "Aukso karštinė leido Lietuvos monetų kalyklai vėl tapti pelningai, svarstoma gaminti daugiau juvelyrikos",
-       "ok": false
-      },
-      {
-       "title": "2025 m. aukso paklausos tendencijų apžvalga",
-       "ok": false
-      },
-      {
-       "title": "Skelbiamas 10 eurų kolekcinės monetos, skirtos Lietuvos didžiajam kunigaikščiui, Lietuvos aukščiausiajam kunig",
-       "ok": true
-      },
-      {
-       "title": "Skelbiamas 2 eurų proginės monetos, skirtos Kaunui, nacionalinės pusės (averso) grafinio projekto sukūrimo kon",
-       "ok": true
-      },
-      {
-       "title": "Valstybės valdomai įmonei UAB „Lietuvos monetų kalykla“ pradeda vadovauti Tomas Miliūnas",
-       "ok": false
-      },
-      {
-       "title": "Skelbiamas 5 eurų kolekcinės monetos „Aitvaras“ (iš serijos „Lietuvių mitinės būtybės“) averso ir reverso graf",
-       "ok": true
-      },
-      {
-       "title": "Trečiojo 2025 m. ketvirčio aukso paklausos tendencijų apžvalga",
-       "ok": false
-      },
-      {
-       "title": "Lietuvos monetų kalykla pristato naują kolekcinę monetą su M. K. Čiurlionio kūriniu „Pasaka“",
-       "ok": true
-      }
-     ]
+     "url": "https://lithuanian-mint.lt/rss.xml",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+     "url": "https://lithuanian-mint.lt/feed",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+     "url": "https://lithuanian-mint.lt/feed.xml",
+     "http": 525,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
+    },
+    {
+     "url": "https://lithuanian-mint.lt/rss",
+     "http": 525,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
+    },
+    {
+     "url": "https://lithuanian-mint.lt/atom.xml",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
     }
    ],
-   "method": "feed_descubierto",
-   "feed_url": "https://kalykla.lt/feed/",
-   "relevant": 6
+   "scrape": {
+    "anchors": 0,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [],
+    "error": "ReadTimeout: HTTPSConnectionPool(host='lithuanian-mint.lt', port=443): Read timed out. (read timeout=30)"
+   },
+   "method": "scraping",
+   "relevant": 0
   },
   "croatia_hnb": {
    "name": "Croatian National Bank",
@@ -4424,7 +4394,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 239997,
+    "html_chars": 240083,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4672,9 +4642,13 @@
      "http": 200,
      "type": "application/xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-21",
+     "newest": "2026-12-23",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Monaco renforce ses liens avec l’UNESCO lors de sa réception de fin d’année",
+       "ok": false
+      },
       {
        "title": "Le Gouvernement engage une nouvelle étape pour la protection de l’enfance en Principauté avec le dépôt d’un pr",
        "ok": false
@@ -4710,10 +4684,6 @@
       {
        "title": "Monaco participe à la Conférence des Nations unies sur l’eau d’Abu Dhabi 2026",
        "ok": false
-      },
-      {
-       "title": "Réunion de la Commission de la fonction publique",
-       "ok": false
       }
      ]
     },
@@ -4746,7 +4716,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:219: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4764,7 +4734,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 445709,
+    "html_chars": 444724,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4915,7 +4885,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 900778,
+    "html_chars": 902264,
     "coin_filter": "news",
     "skipped_menu": 967
    },
