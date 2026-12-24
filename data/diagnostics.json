@@ -1,38 +1,47 @@
 {
- "generated_at": "2026-12-24T06:29:06.779892+00:00",
+ "generated_at": "2026-12-24T13:54:41.644956+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
    "name": "EUR-Lex — Diario Oficial de la UE",
    "country": "EU",
    "section_url": null,
-   "method": "sparql_sin_respuesta",
+   "method": "sparql",
    "sparql": [
     {
-     "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
-      }
+     "method": "POST",
+     "http": 200,
+     "seconds": 67.1,
+     "query": "por_titulo",
+     "rows": 24,
+     "skipped_sample": [
+      "C/2026/05648 | New national side of euro coins intended for circulation",
+      "C/2026/05635 | New national side of euro coins intended for circulation",
+      "C/2026/05652 | New national side of euro coins intended for circulation",
+      "C/2026/05645 | New national side of euro coins intended for circulation",
+      "C/2026/05644 | New national side of euro coins intended for circulation",
+      "C/2026/05663 | New national side of euro coins intended for circulation",
+      "C/2026/05660 | New national side of euro coins intended for circulation",
+      "C/2026/05642 | New national side of euro coins intended for circulation"
      ],
-     "query": "por_titulo"
+     "relevant": 0,
+     "skipped_not_notice": 24
     },
     {
      "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
+     "http": 200,
+     "seconds": 60.8,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
+       "seconds": 90.0
       }
      ],
-     "query": "por_celex"
+     "query": "por_celex",
+     "rows": 2,
+     "relevant": 0,
+     "skipped_not_notice": 0
     }
    ],
    "relevant": 0
@@ -44,52 +53,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/commemorative-coins_en",
-   "scrape": {
-    "anchors": 0,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/commemorative-coins_en"
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -102,9 +136,13 @@
      "http": 200,
      "type": "text/xml",
      "entries": 15,
-     "newest": "2026-12-21",
+     "newest": "2026-12-24",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+       "ok": false
+      },
       {
        "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buff",
        "ok": false
@@ -160,10 +198,6 @@
       {
        "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
        "ok": false
-      },
-      {
-       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-       "ok": false
       }
      ]
     }
@@ -216,9 +250,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.521,36",
-     "€ 1.829,07",
-     "€ 1.676,58"
+     "€ 3.516,55",
+     "€ 1.826,56",
+     "€ 1.678,76"
     ],
     "coin_links": [
      {
@@ -372,24 +406,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.521,36",
+      "t": "€ 3.516,55",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.829,07",
+      "t": "€ 1.826,56",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.676,58",
+      "t": "€ 1.678,76",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157209,
+    "html_chars": 157208,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -476,9 +510,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-17",
+     "newest": "2026-12-21",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Benefits of any kind: CO₂ reference emissions for 2027",
+       "ok": false
+      },
       {
        "title": "[Update 23.12.2026] Cyberattack on the FPS Finance",
        "ok": false
@@ -513,10 +551,6 @@
       },
       {
        "title": "Pillar 2 - More information on fiscal years referred to in the notification of the GIR filing entity on 30 Sep",
-       "ok": false
-      },
-      {
-       "title": "BEPS 13 Webinar: register now and prepare your questions",
        "ok": false
       }
      ]
@@ -1176,7 +1210,9 @@
    "boe": [
     {
      "day": "2026-12-24",
-     "http": 404
+     "http": 200,
+     "items": 288,
+     "relevant": 0
     },
     {
      "day": "2026-12-23",
@@ -1266,7 +1302,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180694,
+    "html_chars": 180693,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1298,40 +1334,40 @@
    "feeds_tried": [
     {
      "url": "https://www.helsinkimint.com/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 81,
+    "anchors": 83,
     "accepted": 3,
     "second_chance": 0,
-    "detail_errors": 3,
+    "detail_errors": 0,
     "rejected_sample": [
      "Foreign coins",
      "Bullion Coins",
@@ -1353,7 +1389,8 @@
      {
       "t": "Foreign coins",
       "u": "https://www.helsinkimint.com/foreign-coins",
-      "ok": false
+      "ok": false,
+      "menu": true
      },
      {
       "t": "2 Euro Coins",
@@ -1507,8 +1544,11 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 318400,
-    "skipped_menu": 20
+    "html_chars": 318810,
+    "skipped_menu": 22,
+    "skipped_menu_sample": [
+     "Foreign coins"
+    ]
    },
    "method": "scraping",
    "relevant": 3
@@ -1572,32 +1612,32 @@
    "feeds_tried": [
     {
      "url": "https://www.monnaiedeparis.fr/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -1605,7 +1645,7 @@
     "anchors": 366,
     "accepted": 3,
     "second_chance": 0,
-    "detail_errors": 1,
+    "detail_errors": 0,
     "rejected_sample": [
      "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la Monnaie de Paris co",
      "Nouveauté 2025-2026 Histoire de l'automobile L’histoire de l’automobile s’écrit aussi en monnaies. Lancée en 2",
@@ -1723,7 +1763,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452633,
+    "html_chars": 453221,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -1908,32 +1948,32 @@
    "feeds_tried": [
     {
      "url": "https://www.collectorcoins.ie/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -1941,7 +1981,7 @@
     "anchors": 40,
     "accepted": 5,
     "second_chance": 0,
-    "detail_errors": 2,
+    "detail_errors": 0,
     "rejected_sample": [
      "Silver Coins",
      "Gold coins",
@@ -2206,7 +2246,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163670,
+    "html_chars": 163645,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2226,9 +2266,13 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-23",
+     "newest": "2026-12-24",
      "relevant": 0,
      "sample": [
+      {
+       "title": "DAC Annual Safety Review 2025",
+       "ok": false
+      },
       {
        "title": "Réunion de la Cellule d'évaluation du risque cyber (CERC): les services de l'ACT restent fortement impactés",
        "ok": false
@@ -2283,10 +2327,6 @@
       },
       {
        "title": "Bilan des énergies renouvelables au Luxembourg: Lex Delles confirme une progression alignée sur les objectifs ",
-       "ok": false
-      },
-      {
-       "title": "De nouveaux modèles comptables sont disponibles au téléchargement",
        "ok": false
       }
      ]
@@ -2360,40 +2400,40 @@
    "feeds_tried": [
     {
      "url": "https://www.royaldutchmint.com/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 244,
+    "anchors": 249,
     "accepted": 20,
     "second_chance": 0,
-    "detail_errors": 16,
+    "detail_errors": 1,
     "rejected_sample": [
      "Dutch coins",
      "Foreign coins",
@@ -2415,22 +2455,26 @@
      {
       "t": "Dutch coins",
       "u": "https://www.royaldutchmint.com/dutch-coins",
-      "ok": false
+      "ok": false,
+      "menu": true
      },
      {
       "t": "Foreign coins",
       "u": "https://www.royaldutchmint.com/buitenland",
-      "ok": false
+      "ok": false,
+      "menu": true
      },
      {
       "t": "Silver Coins",
       "u": "https://www.royaldutchmint.com/silver-coins",
-      "ok": false
+      "ok": false,
+      "menu": true
      },
      {
       "t": "Gold coins",
       "u": "https://www.royaldutchmint.com/gold-coins",
-      "ok": false
+      "ok": false,
+      "menu": true
      },
      {
       "t": "Circulation Coins",
@@ -2565,9 +2609,13 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 714659,
-    "skipped_menu": 38,
+    "html_chars": 715966,
+    "skipped_menu": 43,
     "skipped_menu_sample": [
+     "Dutch coins",
+     "Foreign coins",
+     "Silver Coins",
+     "Gold coins",
      "Circulation Coins",
      "Commemorative Coins",
      "Circulation Coins",
@@ -2913,7 +2961,7 @@
     }
    ],
    "scrape": {
-    "anchors": 842,
+    "anchors": 843,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3118,7 +3166,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 474228,
+    "html_chars": 474656,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3126,9 +3174,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 817,
-     "no_text": 816,
+     "count": 818,
+     "no_text": 817,
      "sample": [
+      {
+       "t": "",
+       "u": "//www.centralbank.cy/en/announcements/residential-property-price-index"
+      },
       {
        "t": "",
        "u": "ww.centralbank.cy/en/announcements/legal-expenses-extension-24-12-2026"
@@ -3148,10 +3200,6 @@
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/21-12-2026"
-      },
-      {
-       "t": "",
-       "u": "https://www.centralbank.cy/en/announcements/bank-holidays-21-12-2026"
       }
      ]
     }
@@ -3400,40 +3448,136 @@
    "name": "Mincovňa Kremnica",
    "country": "SK",
    "section_url": "https://www.mint.sk/",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7feecfa6b320>, 'C",
+   "section_http": 200,
+   "section_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+   "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.mint.sk/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7feed054b2"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7feed0bae330>"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7feed0bae"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7feed0540140>,"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7feecf827"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
-    "accepted": 0,
+    "anchors": 56,
+    "accepted": 7,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7feed0bae120>, 'C"
+    "rejected_sample": [
+     "Emisný plán Mincovne Kremnica 2027",
+     "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+     "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+     "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec"
+    ],
+    "coin_links": [
+     {
+      "t": "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Emisný plán Mincovne Kremnica 2027",
+      "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
+      "ok": false
+     },
+     {
+      "t": "Album na mince - 5€ (2026-2030)",
+      "u": "https://www.mint.sk/index.php/eshop/album-na-mince-5eur-2026-2030",
+      "ok": true
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) BU - 250. výročie vysviacky Veľkého evanjelického kostola na P",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+      "u": "https://www.mint.sk/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-10eur-2026-proof-50-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Strieborné medaily - Nezrealizované motívy zberateľských mincí- 100€ - Bitka pri Moháči - ",
+      "u": "https://www.mint.sk/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
+      "ok": true
+     },
+     {
+      "t": "Zlatá minca 100€ (2026) proof - Bitka pri Moháči - 500. výročie",
+      "u": "https://www.mint.sk/eshop/zlata-minca-100eur-2026-proof-bitka-pri-mohaci-500-vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+      "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-1000-francs-cfa-pribehy-zeme-viii-nosorozec",
+      "ok": false
+     },
+     {
+      "t": "Emisný plán mincovne 2026",
+      "u": "https://www.mint.sk/emisny-plan-mincovne-2026",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "História mincovne",
+      "u": "https://www.mint.sk/historia-mincovni",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+    "html_chars": 142627,
+    "skipped_menu": 21,
+    "accepted_in_menu": 1,
+    "accepted_in_menu_sample": [
+     "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane"
+    ],
+    "skipped_menu_sample": [
+     "Emisný plán mincovne 2026",
+     "História mincovne"
+    ]
    },
    "method": "scraping",
-   "relevant": 0
+   "relevant": 7
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -4126,7 +4270,9 @@
     },
     {
      "url": "https://www.hnb.hr/feed",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='www.hnb.hr', port=443): Read timed out. (read timeout=30)"
+     "http": 404,
+     "type": "text/html;charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.hnb.hr/feed.xml",
@@ -4281,7 +4427,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240075,
+    "html_chars": 240077,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4603,7 +4749,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:77:161: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:83: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4621,7 +4767,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 445006,
+    "html_chars": 446246,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4756,14 +4902,20 @@
     }
    ],
    "scrape": {
-    "anchors": 1000,
+    "anchors": 1001,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "Adjudicades obres de millora de l’Hospital Nostra Senyora de Meritxell per valor de 4,45 milions d’euros",
      "El Govern destina més de 6,7 milions d’euros a modernitzar les escoles i garantir uns equipaments educatius de"
     ],
     "coin_links": [
+     {
+      "t": "Adjudicades obres de millora de l’Hospital Nostra Senyora de Meritxell per valor de 4,45 m",
+      "u": "https://www.govern.ad/ca/w/adjudicades-obres-de-millora-de-l-hospital-nostra-senyora-de-meritxell-per-valor-de-4-45-milions-d-euros-1",
+      "ok": false
+     },
      {
       "t": "El Govern destina més de 6,7 milions d’euros a modernitzar les escoles i garantir uns equi",
       "u": "https://www.govern.ad/ca/w/el-govern-destina-mes-de-6-7-milions-d-euros-a-modernitzar-les-escoles-i-garantir-uns-equipaments-educatius-de-qualitat",
@@ -4772,9 +4924,9 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 900778,
+    "html_chars": 897890,
     "coin_filter": "news",
-    "skipped_menu": 967
+    "skipped_menu": 968
    },
    "method": "scraping",
    "relevant": 0
