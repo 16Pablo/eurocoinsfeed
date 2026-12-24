@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:54:41.644956+00:00",
+ "generated_at": "2026-12-24T22:55:54.736366+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 67.1,
+     "seconds": 47.2,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,16 +28,9 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "GET",
+     "method": "POST",
      "http": 200,
-     "seconds": 60.8,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.0
-      }
-     ],
+     "seconds": 53.6,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -250,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.516,55",
-     "€ 1.826,56",
-     "€ 1.678,76"
+     "€ 3.535,88",
+     "€ 1.836,60",
+     "€ 1.685,30"
     ],
     "coin_links": [
      {
@@ -406,17 +399,17 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.516,55",
+      "t": "€ 3.535,88",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.826,56",
+      "t": "€ 1.836,60",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.678,76",
+      "t": "€ 1.685,30",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
@@ -1302,7 +1295,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180693,
+    "html_chars": 182256,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1763,7 +1756,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453221,
+    "html_chars": 453161,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2246,7 +2239,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163645,
+    "html_chars": 163620,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2269,6 +2262,10 @@
      "newest": "2026-12-24",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Infections respiratoires: rétrospective de la semaine du 14 au 20 décembre 2026",
+       "ok": false
+      },
       {
        "title": "DAC Annual Safety Review 2025",
        "ok": false
@@ -2323,10 +2320,6 @@
       },
       {
        "title": "Dry January® 2027: le défi revient au Luxembourg pour une deuxième édition!",
-       "ok": false
-      },
-      {
-       "title": "Bilan des énergies renouvelables au Luxembourg: Lex Delles confirme une progression alignée sur les objectifs ",
        "ok": false
       }
      ]
@@ -4427,7 +4420,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240077,
+    "html_chars": 240003,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4749,7 +4742,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:83: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4767,7 +4760,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446246,
+    "html_chars": 445677,
     "skipped_menu": 30
    },
    "method": "scraping",
