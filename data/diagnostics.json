@@ -1,38 +1,40 @@
 {
- "generated_at": "2026-12-25T06:05:59.601129+00:00",
+ "generated_at": "2026-12-25T13:47:16.388201+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
    "name": "EUR-Lex — Diario Oficial de la UE",
    "country": "EU",
    "section_url": null,
-   "method": "sparql_sin_respuesta",
+   "method": "sparql",
    "sparql": [
     {
-     "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
-      }
+     "method": "POST",
+     "http": 200,
+     "seconds": 45.3,
+     "query": "por_titulo",
+     "rows": 24,
+     "skipped_sample": [
+      "C/2026/05648 | New national side of euro coins intended for circulation",
+      "C/2026/05635 | New national side of euro coins intended for circulation",
+      "C/2026/05652 | New national side of euro coins intended for circulation",
+      "C/2026/05645 | New national side of euro coins intended for circulation",
+      "C/2026/05644 | New national side of euro coins intended for circulation",
+      "C/2026/05663 | New national side of euro coins intended for circulation",
+      "C/2026/05660 | New national side of euro coins intended for circulation",
+      "C/2026/05642 | New national side of euro coins intended for circulation"
      ],
-     "query": "por_titulo"
+     "relevant": 0,
+     "skipped_not_notice": 24
     },
     {
-     "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.4
-      }
-     ],
-     "query": "por_celex"
+     "method": "POST",
+     "http": 200,
+     "seconds": 25.7,
+     "query": "por_celex",
+     "rows": 2,
+     "relevant": 0,
+     "skipped_not_notice": 0
     }
    ],
    "relevant": 0
@@ -241,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.533,45",
-     "€ 1.835,34",
-     "€ 1.684,21"
+     "€ 3.512,25",
+     "€ 1.824,33",
+     "€ 1.689,05"
     ],
     "coin_links": [
      {
@@ -397,24 +399,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.533,45",
+      "t": "€ 3.512,25",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.835,34",
+      "t": "€ 1.824,33",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.684,21",
+      "t": "€ 1.689,05",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157208,
+    "html_chars": 157209,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -1201,7 +1203,9 @@
    "boe": [
     {
      "day": "2026-12-25",
-     "http": 404
+     "http": 200,
+     "items": 84,
+     "relevant": 0
     },
     {
      "day": "2026-12-24",
@@ -1291,7 +1295,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180696,
+    "html_chars": 180695,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1752,7 +1756,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453109,
+    "html_chars": 454621,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2235,7 +2239,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163645,
+    "html_chars": 163620,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -3501,12 +3505,12 @@
      },
      {
       "t": "Strieborná minca 10€ (2026) BU - 250. výročie vysviacky Veľkého evanjelického kostola na P",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
       "ok": true
      },
      {
       "t": "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
-      "u": "https://www.mint.sk/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
+      "u": "https://www.mint.sk/index.php/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
       "ok": false
      },
      {
@@ -3516,12 +3520,12 @@
      },
      {
       "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
       "ok": true
      },
      {
       "t": "Strieborné medaily - Nezrealizované motívy zberateľských mincí- 100€ - Bitka pri Moháči - ",
-      "u": "https://www.mint.sk/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
+      "u": "https://www.mint.sk/index.php/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
       "ok": true
      },
      {
@@ -3531,7 +3535,7 @@
      },
      {
       "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
-      "u": "https://www.mint.sk/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
+      "u": "https://www.mint.sk/index.php/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
       "ok": false
      },
      {
@@ -3541,20 +3545,20 @@
      },
      {
       "t": "Emisný plán mincovne 2026",
-      "u": "https://www.mint.sk/emisny-plan-mincovne-2026",
+      "u": "https://www.mint.sk/index.php/emisny-plan-mincovne-2026",
       "ok": false,
       "menu": true
      },
      {
       "t": "História mincovne",
-      "u": "https://www.mint.sk/historia-mincovni",
+      "u": "https://www.mint.sk/index.php/historia-mincovni",
       "ok": false,
       "menu": true
      }
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 142627,
+    "html_chars": 143410,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -4416,7 +4420,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240080,
+    "html_chars": 239997,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4548,7 +4552,7 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
@@ -4738,7 +4742,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:55: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:152: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4756,7 +4760,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446179,
+    "html_chars": 444500,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4805,50 +4809,51 @@
    "name": "Vatican City State",
    "country": "VA",
    "section_url": "https://vaticanstate.va/en/component/tags/tag/new-numismatic-issues.html",
-   "section_error": "HTTPError: 521 Server Error: <none> for url: https://vaticanstate.va/en/component/tags/tag/new-numismatic-issues.html",
+   "section_http": 200,
+   "section_title": "Vatican State",
+   "link_feeds": [
+    "https://vaticanstate.va/en/component/tags/tag/new-numismatic-issues.feed?type=rss",
+    "https://vaticanstate.va/en/component/tags/tag/new-numismatic-issues.feed?type=atom"
+   ],
    "feeds_tried": [
     {
-     "url": "https://vaticanstate.va/rss.xml",
-     "http": 521,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://vaticanstate.va/feed",
-     "http": 521,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://vaticanstate.va/feed.xml",
-     "http": 521,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://vaticanstate.va/rss",
-     "http": 521,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
-    },
-    {
-     "url": "https://vaticanstate.va/atom.xml",
-     "http": 521,
-     "type": "text/html; charset=UTF-8",
-     "entries": 0
+     "url": "https://vaticanstate.va/en/component/tags/tag/new-numismatic-issues.feed?type=rss",
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 6,
+     "newest": "2026-10-03",
+     "relevant": 6,
+     "sample": [
+      {
+       "title": "New Numismatic Issues Available",
+       "ok": true
+      },
+      {
+       "title": "New numismatic issues, year 2025, of the Governorate of the Vatican City State",
+       "ok": true
+      },
+      {
+       "title": "Numismatic issues commemorating Saint Francis",
+       "ok": true
+      },
+      {
+       "title": "Presentation of New Numismatic Issues",
+       "ok": true
+      },
+      {
+       "title": "Three Numismatic Issues",
+       "ok": true
+      },
+      {
+       "title": "Three States, One Tribute to Saint Francis: the Numismatic Triptych Dedicated to the Canticle of the Creatures",
+       "ok": true
+      }
+     ]
     }
    ],
-   "scrape": {
-    "anchors": 0,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "HTTPError: 521 Server Error: <none> for url: https://vaticanstate.va/en/component/tags/tag/new-numismatic-issues.html"
-   },
-   "method": "scraping",
-   "relevant": 0
+   "method": "feed_descubierto",
+   "feed_url": "https://vaticanstate.va/en/component/tags/tag/new-numismatic-issues.feed?type=rss",
+   "relevant": 6
   },
   "andorra": {
    "name": "Govern d'Andorra",
