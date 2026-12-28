@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:41:45.608613+00:00",
+ "generated_at": "2026-12-28T06:27:52.997049+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 56.6,
+     "seconds": 79.8,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,13 +28,17 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 23.9,
-     "query": "por_celex",
-     "rows": 2,
-     "relevant": 0,
-     "skipped_not_notice": 0
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.5,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.1
+      }
+     ],
+     "query": "por_celex"
     }
    ],
    "relevant": 0
@@ -243,9 +247,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.535,88",
-     "€ 1.836,60",
-     "€ 1.684,86"
+     "€ 3.482,08",
+     "€ 1.808,66",
+     "€ 1.694,56"
     ],
     "coin_links": [
      {
@@ -399,24 +403,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.535,88",
+      "t": "€ 3.482,08",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.836,60",
+      "t": "€ 1.808,66",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.684,86",
+      "t": "€ 1.694,56",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157208,
+    "html_chars": 157209,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -707,7 +711,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286036,
+    "html_chars": 286030,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1199,23 +1203,27 @@
    "name": "BOE — Boletín Oficial del Estado",
    "country": "ES",
    "section_url": null,
-   "method": "boe_sin_respuesta",
+   "method": "boe",
    "boe": [
     {
+     "day": "2026-12-28",
+     "http": 404
+    },
+    {
      "day": "2026-12-27",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261227 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
+     "http": 404
     },
     {
      "day": "2026-12-26",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261226 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
+     "http": 200,
+     "items": 187,
+     "relevant": 0
     },
     {
      "day": "2026-12-25",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261225 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
-    },
-    {
-     "day": "2026-12-24",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261224 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port"
+     "http": 200,
+     "items": 84,
+     "relevant": 0
     }
    ],
    "relevant": 0
@@ -1287,7 +1295,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180696,
+    "html_chars": 182254,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1319,40 +1327,40 @@
    "feeds_tried": [
     {
      "url": "https://www.helsinkimint.com/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.helsinkimint.com/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 81,
+    "anchors": 83,
     "accepted": 3,
     "second_chance": 0,
-    "detail_errors": 3,
+    "detail_errors": 0,
     "rejected_sample": [
      "Foreign coins",
      "Bullion Coins",
@@ -1374,7 +1382,8 @@
      {
       "t": "Foreign coins",
       "u": "https://www.helsinkimint.com/foreign-coins",
-      "ok": false
+      "ok": false,
+      "menu": true
      },
      {
       "t": "2 Euro Coins",
@@ -1528,8 +1537,11 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 318400,
-    "skipped_menu": 20
+    "html_chars": 318810,
+    "skipped_menu": 22,
+    "skipped_menu_sample": [
+     "Foreign coins"
+    ]
    },
    "method": "scraping",
    "relevant": 3
@@ -1593,32 +1605,32 @@
    "feeds_tried": [
     {
      "url": "https://www.monnaiedeparis.fr/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.monnaiedeparis.fr/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -1626,7 +1638,7 @@
     "anchors": 366,
     "accepted": 3,
     "second_chance": 0,
-    "detail_errors": 2,
+    "detail_errors": 0,
     "rejected_sample": [
      "Nouveauté 2026 Batman Après avoir célébré les héros emblématiques de DC Comics en 2025, la Monnaie de Paris co",
      "Nouveauté 2025-2026 Histoire de l'automobile L’histoire de l’automobile s’écrit aussi en monnaies. Lancée en 2",
@@ -1744,7 +1756,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 451267,
+    "html_chars": 452863,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -1929,32 +1941,32 @@
    "feeds_tried": [
     {
      "url": "https://www.collectorcoins.ie/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.collectorcoins.ie/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -1962,7 +1974,7 @@
     "anchors": 40,
     "accepted": 5,
     "second_chance": 0,
-    "detail_errors": 5,
+    "detail_errors": 0,
     "rejected_sample": [
      "Silver Coins",
      "Gold coins",
@@ -2227,7 +2239,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163620,
+    "html_chars": 163645,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2381,32 +2393,32 @@
    "feeds_tried": [
     {
      "url": "https://www.royaldutchmint.com/rss.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/feed",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/feed.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/rss",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     },
     {
      "url": "https://www.royaldutchmint.com/atom.xml",
-     "http": 503,
-     "type": "text/html; charset=utf-8",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
      "entries": 0
     }
    ],
@@ -2414,7 +2426,7 @@
     "anchors": 249,
     "accepted": 20,
     "second_chance": 0,
-    "detail_errors": 17,
+    "detail_errors": 1,
     "rejected_sample": [
      "Dutch coins",
      "Foreign coins",
@@ -2590,7 +2602,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 715966,
+    "html_chars": 714726,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2942,7 +2954,7 @@
     }
    ],
    "scrape": {
-    "anchors": 843,
+    "anchors": 844,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3147,7 +3159,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 474656,
+    "html_chars": 475122,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3155,9 +3167,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 818,
-     "no_text": 817,
+     "count": 819,
+     "no_text": 818,
      "sample": [
+      {
+       "t": "",
+       "u": "s://www.centralbank.cy/en/announcements/rising-energy-costs-28-12-2026"
+      },
       {
        "t": "",
        "u": "//www.centralbank.cy/en/announcements/residential-property-price-index"
@@ -3177,10 +3193,6 @@
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/22-12-2026"
-      },
-      {
-       "t": "",
-       "u": "https://www.centralbank.cy/en/announcements/21-12-2026"
       }
      ]
     }
@@ -3429,40 +3441,136 @@
    "name": "Mincovňa Kremnica",
    "country": "SK",
    "section_url": "https://www.mint.sk/",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f924acb0e60>, 'C",
+   "section_http": 200,
+   "section_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+   "link_feeds": [],
    "feeds_tried": [
     {
      "url": "https://www.mint.sk/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f924a6ba1"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f924a6b8140>"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f924a6b9"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f924b650170>,"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.mint.sk/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f924a6b8"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
-    "accepted": 0,
+    "anchors": 56,
+    "accepted": 7,
     "second_chance": 0,
     "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mint.sk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mint.sk', port=443) at 0x7f924a6b84d0>, 'C"
+    "rejected_sample": [
+     "Emisný plán Mincovne Kremnica 2027",
+     "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+     "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+     "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec"
+    ],
+    "coin_links": [
+     {
+      "t": "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane",
+      "u": "https://www.mint.sk/novinky/pozvanka-predaj-10eur-minca-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Emisný plán Mincovne Kremnica 2027",
+      "u": "https://www.mint.sk/novinky/emisny-plan-mincovne-kremnica-2027",
+      "ok": false
+     },
+     {
+      "t": "Album na mince - 5€ (2026-2030)",
+      "u": "https://www.mint.sk/index.php/eshop/album-na-mince-5eur-2026-2030",
+      "ok": true
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) BU - 250. výročie vysviacky Veľkého evanjelického kostola na P",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Minca strieborná 20 Francs (31,1g) - Svetoví moreplavci a objavitelia - Vikingovia",
+      "u": "https://www.mint.sk/eshop/minca-strieborna-20-francs-311g-svetovi-moreplavci-objavitelia-vikingovia",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 10€ (2026) proof - 250.výročie vysviacky Veľkého evanjelického kostola na",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-proof-50-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "ok": true
+     },
+     {
+      "t": "Strieborná minca 20€ (2026) BU - Vyhlásenie Mórica Beňovského za kráľa Madagaskaru - 250.v",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-20eur-2026-bu-vyhlasenie-morica-benovskeho-za-krala-madagaskaru-250vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Strieborné medaily - Nezrealizované motívy zberateľských mincí- 100€ - Bitka pri Moháči - ",
+      "u": "https://www.mint.sk/index.php/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
+      "ok": true
+     },
+     {
+      "t": "Zlatá minca 100€ (2026) proof - Bitka pri Moháči - 500. výročie",
+      "u": "https://www.mint.sk/eshop/zlata-minca-100eur-2026-proof-bitka-pri-mohaci-500-vyrocie",
+      "ok": true
+     },
+     {
+      "t": "Pamätný list 20€ (2026) - Chránená krajinná oblasť Malé Karpaty",
+      "u": "https://www.mint.sk/index.php/eshop/pamatny-list-20eur-2026-chranena-krajinna-oblast-male-karpaty",
+      "ok": false
+     },
+     {
+      "t": "Strieborná minca 1000 Francs CFA - Príbehy Zeme - VIII. - Nosorožec",
+      "u": "https://www.mint.sk/eshop/strieborna-minca-1000-francs-cfa-pribehy-zeme-viii-nosorozec",
+      "ok": false
+     },
+     {
+      "t": "Emisný plán mincovne 2026",
+      "u": "https://www.mint.sk/index.php/emisny-plan-mincovne-2026",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "História mincovne",
+      "u": "https://www.mint.sk/index.php/historia-mincovni",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
+    "html_chars": 143290,
+    "skipped_menu": 21,
+    "accepted_in_menu": 1,
+    "accepted_in_menu_sample": [
+     "Pozvánka - predaj 10€ minca - 250. výročie posviacky Veľkého evanjelického kostola na Pane"
+    ],
+    "skipped_menu_sample": [
+     "Emisný plán mincovne 2026",
+     "História mincovne"
+    ]
    },
    "method": "scraping",
-   "relevant": 0
+   "relevant": 7
   },
   "estonia": {
    "name": "Eesti Pank",
@@ -3651,7 +3759,7 @@
     ],
     "http": 200,
     "page_title": "Eesti Pank",
-    "html_chars": 147353,
+    "html_chars": 147351,
     "coin_filter": "news",
     "skipped_menu": 5,
     "child_links": {
@@ -4312,7 +4420,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 239995,
+    "html_chars": 239999,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4451,14 +4559,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     }
    ],
    "scrape": {
@@ -4548,37 +4656,112 @@
    "name": "Gouvernement Princier de Monaco",
    "country": "MC",
    "section_url": "https://www.gouv.mc/",
-   "section_error": "ConnectTimeout: HTTPSConnectionPool(host='www.gouv.mc', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gouv.mc', port=443) at 0x7f924b38df10>, 'C",
+   "section_http": 200,
+   "section_title": "Portail Officiel du Gouvernement Princier de Monaco",
+   "link_feeds": [
+    "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
+    "https://www.gouv.mc/rss/feed/portail-gouv-publications-fr"
+   ],
    "feeds_tried": [
     {
+     "url": "https://www.gouv.mc/rss/feed/portail-gouv-actualites-fr",
+     "http": 200,
+     "type": "application/xml; charset=utf-8",
+     "entries": 10,
+     "newest": "2026-12-23",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "Monaco renforce ses liens avec l’UNESCO lors de sa réception de fin d’année",
+       "ok": false
+      },
+      {
+       "title": "Le Gouvernement engage une nouvelle étape pour la protection de l’enfance en Principauté avec le dépôt d’un pr",
+       "ok": false
+      },
+      {
+       "title": "Visit Monaco rejoint le World Travel & Tourism Council (WTTC)",
+       "ok": false
+      },
+      {
+       "title": "Clôture des célébrations marquant les 20 ans des relations diplomatiques Monaco-Japon",
+       "ok": false
+      },
+      {
+       "title": "Le Gouvernement Princier salue l’adoption du projet de loi portant réglementation des activités des prestatair",
+       "ok": false
+      },
+      {
+       "title": "Usages numériques et jeunesse : le Gouvernement associe les acteurs de la Principauté à l’élaboration de sa fe",
+       "ok": false
+      },
+      {
+       "title": "VTC et VLC étrangers : ouverture des demandes de vignettes haute saison 2027",
+       "ok": false
+      },
+      {
+       "title": "L’IMSEE présente sa première étude sur les métiers dans le secteur privé à Monaco",
+       "ok": false
+      },
+      {
+       "title": "Emploi : dématérialisation du permis de travail et nouveau parcours d’embauche extra-hôtelier",
+       "ok": false
+      },
+      {
+       "title": "Monaco participe à la Conférence des Nations unies sur l’eau d’Abu Dhabi 2026",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "url": "https://www.gouv.mc/rss/feed/portail-gouv-publications-fr",
+     "http": 200,
+     "type": "application/xml; charset=utf-8",
+     "entries": 0
+    },
+    {
      "url": "https://www.gouv.mc/rss.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gouv.mc', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gouv.mc', port=443) at 0x7f924a307b"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.gouv.mc/feed",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gouv.mc', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gouv.mc', port=443) at 0x7f924afe2780>"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.gouv.mc/feed.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gouv.mc', port=443): Max retries exceeded with url: /feed.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gouv.mc', port=443) at 0x7f924b655"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     },
     {
      "url": "https://www.gouv.mc/rss",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gouv.mc', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gouv.mc', port=443) at 0x7f924b6c9d90>,"
+     "http": 200,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0,
+     "bozo": "<unknown>:81:97: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
-     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gouv.mc', port=443): Max retries exceeded with url: /atom.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gouv.mc', port=443) at 0x7f924a6c0"
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     }
    ],
    "scrape": {
-    "anchors": 0,
+    "anchors": 76,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [],
     "coin_links": [],
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gouv.mc', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gouv.mc', port=443) at 0x7f924aa84ce0>, 'C"
+    "http": 200,
+    "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
+    "html_chars": 446291,
+    "skipped_menu": 30
    },
    "method": "scraping",
    "relevant": 0
