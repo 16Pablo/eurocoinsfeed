@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:27:52.997049+00:00",
+ "generated_at": "2026-12-28T22:29:28.652523+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 79.8,
+     "seconds": 53.1,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,17 +28,13 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.5,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
-      }
-     ],
-     "query": "por_celex"
+     "method": "POST",
+     "http": 200,
+     "seconds": 40.5,
+     "query": "por_celex",
+     "rows": 2,
+     "relevant": 0,
+     "skipped_not_notice": 0
     }
    ],
    "relevant": 0
@@ -50,77 +46,73 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 200,
-     "type": "application/rss+xml; charset=utf-8",
-     "entries": 30,
-     "newest": "2026-10-14",
-     "relevant": 0,
-     "sample": [
-      {
-       "title": "35 years of the Erasmus programme - Finland",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovakia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Slovenia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Portugal",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Austria",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Netherlands",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Malta",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Luxembourg",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Lithuania",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Latvia",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Cyprus",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Italy",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - France",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Spain",
-       "ok": true
-      },
-      {
-       "title": "35 years of the Erasmus programme - Greece",
-       "ok": true
-      }
-     ],
-     "skipped_old": 30
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/feed.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/rss",
+     "http": 429,
+     "type": "",
+     "entries": 0
+    },
+    {
+     "url": "https://economy-finance.ec.europa.eu/atom.xml",
+     "http": 429,
+     "type": "",
+     "entries": 0
     }
    ],
-   "method": "feeds_a_mano",
+   "section_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/commemorative-coins_en",
+   "scrape": {
+    "anchors": 82,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [],
+    "coin_links": [
+     {
+      "t": "Euro coins and notes",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
+      "ok": false,
+      "menu": true
+     },
+     {
+      "t": "Euro coins",
+      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
+      "ok": false,
+      "menu": true
+     }
+    ],
+    "http": 200,
+    "page_title": "Commemorative coins - Economy and Finance - European Commission",
+    "html_chars": 156886,
+    "coin_filter": "news",
+    "skipped_menu": 36,
+    "skipped_menu_sample": [
+     "Euro coins and notes",
+     "Euro coins"
+    ]
+   },
+   "method": "scraping",
    "relevant": 0
   },
   "ecb": {
@@ -247,9 +239,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.482,08",
-     "€ 1.808,66",
-     "€ 1.694,56"
+     "€ 3.505,79",
+     "€ 1.820,98",
+     "€ 1.695,46"
     ],
     "coin_links": [
      {
@@ -403,17 +395,17 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.482,08",
+      "t": "€ 3.505,79",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.808,66",
+      "t": "€ 1.820,98",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.694,56",
+      "t": "€ 1.695,46",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
@@ -904,7 +896,7 @@
     ],
     "http": 200,
     "page_title": "Münze Deutschland | Startseite | Sammler- und Gedenkmünzen",
-    "html_chars": 115313,
+    "html_chars": 115006,
     "skipped_menu": 44,
     "skipped_menu_sample": [
      "Alle Münzen",
@@ -985,9 +977,13 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-23",
+     "newest": "2026-12-28",
      "relevant": 0,
      "sample": [
+      {
+       "title": "El Banco de España modifica tres circulares contables para facilitar la elaboración de información financiera ",
+       "ok": false
+      },
       {
        "title": "La posición de inversión internacional neta deudora continuó en niveles de mínimos históricos y se situó en el",
        "ok": false
@@ -1042,10 +1038,6 @@
       },
       {
        "title": "El BCE publica las estadísticas supervisoras sobre el sector bancario relativas a las entidades significativas",
-       "ok": false
-      },
-      {
-       "title": "El Banco de España y el Banco de Portugal lanzan un portal para facilitar la transición coordinada del sector ",
        "ok": false
       }
      ]
@@ -1207,7 +1199,9 @@
    "boe": [
     {
      "day": "2026-12-28",
-     "http": 404
+     "http": 200,
+     "items": 387,
+     "relevant": 0
     },
     {
      "day": "2026-12-27",
@@ -1295,7 +1289,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 182254,
+    "html_chars": 180694,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1537,7 +1531,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 318810,
+    "html_chars": 317584,
     "skipped_menu": 22,
     "skipped_menu_sample": [
      "Foreign coins"
@@ -1756,7 +1750,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452863,
+    "html_chars": 452677,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2216,8 +2210,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "News EA SPORTS FC Supercup: la sfida inizia con una medaglia Per la prima volta il coin toss della Supercoppa ",
-     "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mondo Piloti 2026 ha r"
+     "News EA SPORTS FC Supercup: la sfida inizia con una medaglia Per la prima volta il coin toss della Supercoppa "
     ],
     "coin_links": [
      {
@@ -2230,16 +2223,11 @@
       "t": "News EA SPORTS FC Supercup: la sfida inizia con una medaglia Per la prima volta il coin to",
       "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/21/ea-sports-fc-supercup--la-sfida-inizia-con-una-medaglia",
       "ok": false
-     },
-     {
-      "t": "News Zecca dello Stato, sold out la moneta per il Mondiale di Antonelli Il Campione del Mo",
-      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/16/zecca-dello-stato--sold-out-la-moneta-per-il-mondiale-di-antonelli",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163645,
+    "html_chars": 163668,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2259,9 +2247,17 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-24",
+     "newest": "2026-12-28",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Hëtztwell ass d'Wuert vum Joer 2026",
+       "ok": false
+      },
+      {
+       "title": "Discours de Noël 2026 de S.A.R. le Grand-Duc",
+       "ok": false
+      },
       {
        "title": "Infections respiratoires: rétrospective de la semaine du 14 au 20 décembre 2026",
        "ok": false
@@ -2312,14 +2308,6 @@
       },
       {
        "title": "80 Years of Luxembourg Airport − ANA and Lux-Airport mark eight decades of aviation history at Skypark Busines",
-       "ok": false
-      },
-      {
-       "title": "Renouvellement du partenariat ministère de l'Agriculture, de l'Alimentation et de la Viticulture-Luxinnovation",
-       "ok": false
-      },
-      {
-       "title": "Dry January® 2027: le défi revient au Luxembourg pour une deuxième édition!",
        "ok": false
       }
      ]
@@ -2602,7 +2590,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 714726,
+    "html_chars": 713486,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -3500,7 +3488,7 @@
      },
      {
       "t": "Album na mince - 5€ (2026-2030)",
-      "u": "https://www.mint.sk/index.php/eshop/album-na-mince-5eur-2026-2030",
+      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
       "ok": true
      },
      {
@@ -3558,7 +3546,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 143290,
+    "html_chars": 146169,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -3759,7 +3747,7 @@
     ],
     "http": 200,
     "page_title": "Eesti Pank",
-    "html_chars": 147351,
+    "html_chars": 147353,
     "coin_filter": "news",
     "skipped_menu": 5,
     "child_links": {
@@ -4420,7 +4408,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 239999,
+    "html_chars": 240078,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4552,14 +4540,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4578,7 +4566,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33540
+    "html_chars": 44001
    },
    "method": "scraping",
    "relevant": 0
@@ -4742,7 +4730,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:97: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4760,7 +4748,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446291,
+    "html_chars": 445534,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4900,10 +4888,16 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "El Govern reforça l’aposta per la recerca amb 35.000 euros destinats a projectes que responen als reptes del p",
      "Adjudicades obres de millora de l’Hospital Nostra Senyora de Meritxell per valor de 4,45 milions d’euros",
      "El Govern destina més de 6,7 milions d’euros a modernitzar les escoles i garantir uns equipaments educatius de"
     ],
     "coin_links": [
+     {
+      "t": "El Govern reforça l’aposta per la recerca amb 35.000 euros destinats a projectes que respo",
+      "u": "https://www.govern.ad/ca/w/el-govern-reforca-l-aposta-per-la-recerca-amb-35-000-euros-destinats-a-projectes-que-responen-als-reptes-del-pais",
+      "ok": false
+     },
      {
       "t": "Adjudicades obres de millora de l’Hospital Nostra Senyora de Meritxell per valor de 4,45 m",
       "u": "https://www.govern.ad/ca/w/adjudicades-obres-de-millora-de-l-hospital-nostra-senyora-de-meritxell-per-valor-de-4-45-milions-d-euros-1",
@@ -4917,7 +4911,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 896404,
+    "html_chars": 896408,
     "coin_filter": "news",
     "skipped_menu": 968
    },
