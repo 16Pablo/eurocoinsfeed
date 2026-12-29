@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:10:54.871587+00:00",
+ "generated_at": "2026-12-29T20:02:10.902754+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,12 +11,12 @@
     {
      "method": "GET",
      "http": 200,
-     "seconds": 83.3,
+     "seconds": 59.8,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
+       "seconds": 90.4
       }
      ],
      "query": "por_titulo",
@@ -35,16 +35,9 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "GET",
+     "method": "POST",
      "http": 200,
-     "seconds": 71.6,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
-      }
-     ],
+     "seconds": 22.1,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -60,75 +53,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_http": 200,
-   "section_title": "Commemorative coins - Economy and Finance - European Commission",
-   "link_feeds": [],
-   "scrape": {
-    "anchors": 82,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Euro coins and notes",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156886,
-    "coin_filter": "news",
-    "skipped_menu": 36,
-    "skipped_menu_sample": [
-     "Euro coins and notes",
-     "Euro coins"
-    ]
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -255,9 +250,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.497,46",
-     "€ 1.816,65",
-     "€ 1.737,96"
+     "€ 3.437,91",
+     "€ 1.785,72",
+     "€ 1.696,99"
     ],
     "coin_links": [
      {
@@ -411,24 +406,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.497,46",
+      "t": "€ 3.437,91",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.816,65",
+      "t": "€ 1.785,72",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.737,96",
+      "t": "€ 1.696,99",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157209,
+    "html_chars": 157162,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -574,9 +569,13 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-22",
+     "newest": "2026-12-29",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Announcement – Federal Treasury discount paper (Bubills) |",
+       "ok": false
+      },
       {
        "title": "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %",
        "ok": false
@@ -611,10 +610,6 @@
       },
       {
        "title": "Invitation to bid – Reopening Treasury discount paper of the Federal Republic of Germany (Unverzinsliche Schat",
-       "ok": false
-      },
-      {
-       "title": "ECB publishes new digital euro progress report",
        "ok": false
       }
      ]
@@ -719,7 +714,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286030,
+    "html_chars": 286036,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -993,9 +988,25 @@
      "http": 200,
      "type": "text/xml; charset=UTF-8",
      "entries": 20,
-     "newest": "2026-12-28",
+     "newest": "2026-12-30",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Datos de depósitos (noviembre de 2026)",
+       "ok": false
+      },
+      {
+       "title": "Datos de billetes y monedas (noviembre de 2026)",
+       "ok": false
+      },
+      {
+       "title": "Estado financiero consolidado del Eurosistema a 25 de diciembre de 2026",
+       "ok": false
+      },
+      {
+       "title": "Euríbor hipotecario (septiembre de 2026)",
+       "ok": false
+      },
       {
        "title": "El Banco de España modifica tres circulares contables para facilitar la elaboración de información financiera ",
        "ok": false
@@ -1038,22 +1049,6 @@
       },
       {
        "title": "Encuesta del Banco de España sobre la Actividad Empresarial (EBAE): cuarto trimestre de 2026",
-       "ok": false
-      },
-      {
-       "title": "El BCE sube los tipos 25 puntos básicos en diciembre",
-       "ok": false
-      },
-      {
-       "title": "Estadísticas de tarjetas",
-       "ok": false
-      },
-      {
-       "title": "Orientaciones del Banco de España para la protección de la clientela ante ciberincidentes",
-       "ok": false
-      },
-      {
-       "title": "El BCE publica las estadísticas supervisoras sobre el sector bancario relativas a las entidades significativas",
        "ok": false
       }
      ]
@@ -1547,7 +1542,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 317584,
+    "html_chars": 318810,
     "skipped_menu": 22,
     "skipped_menu_sample": [
      "Foreign coins"
@@ -1646,7 +1641,7 @@
    ],
    "scrape": {
     "anchors": 366,
-    "accepted": 3,
+    "accepted": 4,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -1654,7 +1649,6 @@
      "Nouveauté 2025-2026 Histoire de l'automobile L’histoire de l’automobile s’écrit aussi en monnaies. Lancée en 2",
      "Nouveauté 2019-...-2026 UNESCO : Patrimoine Mondial La collection UNESCO Patrimoine Mondial nous fait voyager ",
      "Voir toutes les monnaies",
-     "L'Odyssée Spatiale avec Thomas Pesquet Monnaie 25€ Argent 2 Oz Connectée - Qualité BE Millésime 2025",
      "de monnaies de collection, de médailles et d’objets d’art ."
     ],
     "coin_links": [
@@ -1743,13 +1737,13 @@
       "ok": true
      },
      {
-      "t": "L'Odyssée Spatiale avec Thomas Pesquet Monnaie 25€ Argent 2 Oz Connectée - Qualité BE Mill",
-      "u": "https://www.monnaiedeparis.fr/fr/l-odyssee-spatiale-avec-thomas-pesquet-monnaie-25eur-argent-2-oz-connectee-qualite-be-millesime-2025",
-      "ok": false
-     },
-     {
       "t": "Monet, Essai de figure en plein-air : Femme à l’ombrelle tournée vers la gauche Monnaie de",
       "u": "https://www.monnaiedeparis.fr/fr/monet-essai-de-figure-en-plein-air-femme-a-l-ombrelle-tournee-vers-la-gauche-monnaie-de-250eur-1-2",
+      "ok": true
+     },
+     {
+      "t": "Signes astros - La roue astrologique Monnaie de 500€ Or - Qualité BU millésime 2027",
+      "u": "https://www.monnaiedeparis.fr/fr/signes-astros-la-roue-astrologique-monnaie-de-500eur-or-qualite-bu-millesime-2027",
       "ok": true
      },
      {
@@ -1766,7 +1760,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 451029,
+    "html_chars": 451058,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -1810,7 +1804,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 3
+   "relevant": 4
   },
   "ireland": {
    "name": "Central Bank of Ireland",
@@ -2226,6 +2220,7 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "News Moneta dell’Anno 2026: vince Kimi Antonelli A conquistare il primo posto è l’ultima emissione dell’anno d",
      "News EA SPORTS FC Supercup: la sfida inizia con una medaglia Per la prima volta il coin toss della Supercoppa "
     ],
     "coin_links": [
@@ -2236,6 +2231,11 @@
       "menu": true
      },
      {
+      "t": "News Moneta dell’Anno 2026: vince Kimi Antonelli A conquistare il primo posto è l’ultima e",
+      "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/29/moneta-dell-anno-2026--vince-kimi-antonelli",
+      "ok": false
+     },
+     {
       "t": "News EA SPORTS FC Supercup: la sfida inizia con una medaglia Per la prima volta il coin to",
       "u": "https://www.ipzs.it/news/lista-news/dettaglio-news/2026/12/21/ea-sports-fc-supercup--la-sfida-inizia-con-una-medaglia",
       "ok": false
@@ -2243,7 +2243,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 163668,
+    "html_chars": 163624,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2263,9 +2263,17 @@
      "http": 200,
      "type": "text/html; charset=utf-8",
      "entries": 50,
-     "newest": "2026-12-28",
+     "newest": "2026-12-29",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Veille légale du mois de novembre",
+       "ok": false
+      },
+      {
+       "title": "Veille légale du mois d'octobre",
+       "ok": false
+      },
       {
        "title": "\"Le logement doit être un droit pour chacun de nos compatriotes\"",
        "ok": false
@@ -2316,14 +2324,6 @@
       },
       {
        "title": "Organisation des gardes des services d'urgence de la région Centre, pendant les fêtes de fin d'année 2026",
-       "ok": false
-      },
-      {
-       "title": "Yuriko Backes: \"Nous ne pouvons pas dépendre entièrement de nos voisins\"",
-       "ok": false
-      },
-      {
-       "title": "Veillée de Noël 2026: l'Armée luxembourgeoise revient sur une année d'engagement",
        "ok": false
       }
      ]
@@ -2876,7 +2876,7 @@
     ],
     "http": 200,
     "page_title": "Numismatics | Banka Slovenije",
-    "html_chars": 242478,
+    "html_chars": 242466,
     "coin_filter": "news",
     "skipped_menu": 25,
     "child_links": {
@@ -2958,7 +2958,7 @@
     }
    ],
    "scrape": {
-    "anchors": 844,
+    "anchors": 846,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3163,7 +3163,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 475122,
+    "html_chars": 476126,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3171,9 +3171,17 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 819,
-     "no_text": 818,
+     "count": 821,
+     "no_text": 820,
      "sample": [
+      {
+       "t": "",
+       "u": "centralbank.cy/en/announcements/portfolio-investment-report-29-12-2026"
+      },
+      {
+       "t": "",
+       "u": "t-institutions-as-other-systemically-important-institutions-29-12-2026"
+      },
       {
        "t": "",
        "u": "s://www.centralbank.cy/en/announcements/rising-energy-costs-28-12-2026"
@@ -3189,14 +3197,6 @@
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/cacs-23-12-2026"
-      },
-      {
-       "t": "",
-       "u": "w.centralbank.cy/en/announcements/workshop-on-pontes-and-appia-12-2026"
-      },
-      {
-       "t": "",
-       "u": "https://www.centralbank.cy/en/announcements/22-12-2026"
       }
      ]
     }
@@ -3269,9 +3269,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-23",
+     "newest": "2026-12-29",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Zmena pokladničných hodín dňa 31.12.2026",
+       "ok": false
+      },
       {
        "title": "NBS upozorňuje na spoločnosti ponúkajúce služby kryptoaktív bez potrebného oprávnenia",
        "ok": false
@@ -3306,10 +3310,6 @@
       },
       {
        "title": "Komuniké z 23. rokovania Bankovej rady NBS",
-       "ok": false
-      },
-      {
-       "title": "Štatistický bulletin 3. kvartál 2026",
        "ok": false
       }
      ]
@@ -3504,12 +3504,12 @@
      },
      {
       "t": "Album na mince - 5€ (2026-2030)",
-      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
+      "u": "https://www.mint.sk/index.php/eshop/album-na-mince-5eur-2026-2030",
       "ok": true
      },
      {
       "t": "Strieborná minca 10€ (2026) BU - 250. výročie vysviacky Veľkého evanjelického kostola na P",
-      "u": "https://www.mint.sk/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
+      "u": "https://www.mint.sk/index.php/eshop/strieborna-minca-10eur-2026-bu-250-vyrocie-posviacky-velkeho-evanjelickeho-kostola-na",
       "ok": true
      },
      {
@@ -3529,7 +3529,7 @@
      },
      {
       "t": "Strieborné medaily - Nezrealizované motívy zberateľských mincí- 100€ - Bitka pri Moháči - ",
-      "u": "https://www.mint.sk/index.php/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
+      "u": "https://www.mint.sk/eshop/strieborne-medaily-nezrealizovane-motivy-zberatelskych-minci-100eur-bitka-pri-mohaci",
       "ok": true
      },
      {
@@ -3562,7 +3562,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 146169,
+    "html_chars": 143290,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -3763,7 +3763,7 @@
     ],
     "http": 200,
     "page_title": "Eesti Pank",
-    "html_chars": 147353,
+    "html_chars": 146913,
     "coin_filter": "news",
     "skipped_menu": 5,
     "child_links": {
@@ -3822,9 +3822,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-22",
+     "newest": "2026-12-29",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Latvijas Banka will take over the supervision of non-bank consumer credit service providers and the protection",
+       "ok": false
+      },
       {
        "title": "Latvijas Banka revises its macroeconomic projections",
        "ok": false
@@ -3859,10 +3863,6 @@
       },
       {
        "title": "Latvijas Banka is issuing two licences to Payset SIA",
-       "ok": false
-      },
-      {
-       "title": "Working paper: Micro and Macro Effects of Bank Credit Supply Shocks",
        "ok": false
       }
      ]
@@ -3872,9 +3872,13 @@
      "http": 200,
      "type": "application/atom+xml; charset=utf-8",
      "entries": 10,
-     "newest": "2026-12-22",
+     "newest": "2026-12-29",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Latvijas Banka will take over the supervision of non-bank consumer credit service providers and the protection",
+       "ok": false
+      },
       {
        "title": "Latvijas Banka revises its macroeconomic projections",
        "ok": false
@@ -3909,10 +3913,6 @@
       },
       {
        "title": "Latvijas Banka is issuing two licences to Payset SIA",
-       "ok": false
-      },
-      {
-       "title": "Working paper: Micro and Macro Effects of Bank Credit Supply Shocks",
        "ok": false
       }
      ]
@@ -3945,7 +3945,7 @@
     }
    ],
    "scrape": {
-    "anchors": 72,
+    "anchors": 73,
     "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
@@ -4053,9 +4053,9 @@
     ],
     "http": 200,
     "page_title": "News | Latvijas Banka",
-    "html_chars": 57314,
+    "html_chars": 57633,
     "coin_filter": "news",
-    "skipped_menu": 57,
+    "skipped_menu": 58,
     "skipped_menu_sample": [
      "Exchanging damaged banknotes and coins",
      "Exchanging the lats for the euro",
@@ -4424,7 +4424,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240079,
+    "html_chars": 240335,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4746,7 +4746,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:124: not well-formed (invalid token)"
+     "bozo": "<unknown>:77:161: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4764,7 +4764,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446345,
+    "html_chars": 444880,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4904,11 +4904,16 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "Andorra destina més de 170.000 euros a projectes de cooperació internacional i ajuda humanitària",
      "El Govern reforça l’aposta per la recerca amb 35.000 euros destinats a projectes que responen als reptes del p",
-     "Adjudicades obres de millora de l’Hospital Nostra Senyora de Meritxell per valor de 4,45 milions d’euros",
-     "El Govern destina més de 6,7 milions d’euros a modernitzar les escoles i garantir uns equipaments educatius de"
+     "Adjudicades obres de millora de l’Hospital Nostra Senyora de Meritxell per valor de 4,45 milions d’euros"
     ],
     "coin_links": [
+     {
+      "t": "Andorra destina més de 170.000 euros a projectes de cooperació internacional i ajuda human",
+      "u": "https://www.govern.ad/ca/w/andorra-destina-mes-de-170-000-euros-a-projectes-de-cooperacio-internacional-i-ajuda-humanitaria",
+      "ok": false
+     },
      {
       "t": "El Govern reforça l’aposta per la recerca amb 35.000 euros destinats a projectes que respo",
       "u": "https://www.govern.ad/ca/w/el-govern-reforca-l-aposta-per-la-recerca-amb-35-000-euros-destinats-a-projectes-que-responen-als-reptes-del-pais",
@@ -4918,16 +4923,11 @@
       "t": "Adjudicades obres de millora de l’Hospital Nostra Senyora de Meritxell per valor de 4,45 m",
       "u": "https://www.govern.ad/ca/w/adjudicades-obres-de-millora-de-l-hospital-nostra-senyora-de-meritxell-per-valor-de-4-45-milions-d-euros-1",
       "ok": false
-     },
-     {
-      "t": "El Govern destina més de 6,7 milions d’euros a modernitzar les escoles i garantir uns equi",
-      "u": "https://www.govern.ad/ca/w/el-govern-destina-mes-de-6-7-milions-d-euros-a-modernitzar-les-escoles-i-garantir-uns-equipaments-educatius-de-qualitat",
-      "ok": false
      }
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 897894,
+    "html_chars": 898441,
     "coin_filter": "news",
     "skipped_menu": 968
    },
