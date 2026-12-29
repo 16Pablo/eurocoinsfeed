@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:29:28.652523+00:00",
+ "generated_at": "2026-12-29T07:10:54.871587+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -9,9 +9,16 @@
    "method": "sparql",
    "sparql": [
     {
-     "method": "POST",
+     "method": "GET",
      "http": 200,
-     "seconds": 53.1,
+     "seconds": 83.3,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.5
+      }
+     ],
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,9 +35,16 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "POST",
+     "method": "GET",
      "http": 200,
-     "seconds": 40.5,
+     "seconds": 71.6,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.1
+      }
+     ],
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -76,12 +90,14 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
      "entries": 0
     }
    ],
-   "section_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/commemorative-coins_en",
+   "section_http": 200,
+   "section_title": "Commemorative coins - Economy and Finance - European Commission",
+   "link_feeds": [],
    "scrape": {
     "anchors": 82,
     "accepted": 0,
@@ -239,9 +255,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.505,79",
-     "€ 1.820,98",
-     "€ 1.695,46"
+     "€ 3.497,46",
+     "€ 1.816,65",
+     "€ 1.737,96"
     ],
     "coin_links": [
      {
@@ -395,17 +411,17 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.505,79",
+      "t": "€ 3.497,46",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.820,98",
+      "t": "€ 1.816,65",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.695,46",
+      "t": "€ 1.737,96",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
@@ -896,7 +912,7 @@
     ],
     "http": 200,
     "page_title": "Münze Deutschland | Startseite | Sammler- und Gedenkmünzen",
-    "html_chars": 115006,
+    "html_chars": 115130,
     "skipped_menu": 44,
     "skipped_menu_sample": [
      "Alle Münzen",
@@ -1198,6 +1214,12 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2026-12-29",
+     "http": 200,
+     "items": 220,
+     "relevant": 0
+    },
+    {
      "day": "2026-12-28",
      "http": 200,
      "items": 387,
@@ -1211,12 +1233,6 @@
      "day": "2026-12-26",
      "http": 200,
      "items": 187,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-25",
-     "http": 200,
-     "items": 84,
      "relevant": 0
     }
    ],
@@ -1750,7 +1766,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452677,
+    "html_chars": 451029,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2251,6 +2267,10 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "\"Le logement doit être un droit pour chacun de nos compatriotes\"",
+       "ok": false
+      },
+      {
        "title": "Hëtztwell ass d'Wuert vum Joer 2026",
        "ok": false
       },
@@ -2304,10 +2324,6 @@
       },
       {
        "title": "Veillée de Noël 2026: l'Armée luxembourgeoise revient sur une année d'engagement",
-       "ok": false
-      },
-      {
-       "title": "80 Years of Luxembourg Airport − ANA and Lux-Airport mark eight decades of aviation history at Skypark Busines",
        "ok": false
       }
      ]
@@ -2590,7 +2606,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 713486,
+    "html_chars": 715966,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -4408,7 +4424,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240078,
+    "html_chars": 240079,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4540,14 +4556,14 @@
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
+     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/rss",
      "http": 200,
      "type": "text/html;charset=utf-8",
      "entries": 0,
-     "bozo": "<unknown>:297:35: not well-formed (invalid token)"
+     "bozo": "<unknown>:215:10332: not well-formed (invalid token)"
     },
     {
      "url": "https://www.bnb.bg/atom.xml",
@@ -4566,7 +4582,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 44001
+    "html_chars": 33540
    },
    "method": "scraping",
    "relevant": 0
@@ -4730,7 +4746,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:124: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4748,7 +4764,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 445534,
+    "html_chars": 446345,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4911,7 +4927,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 896408,
+    "html_chars": 897894,
     "coin_filter": "news",
     "skipped_menu": 968
    },
