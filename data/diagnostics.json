@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:24:56.742187+00:00",
+ "generated_at": "2026-12-30T14:28:10.835445+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -10,42 +10,32 @@
    "sparql": [
     {
      "method": "GET",
-     "http": 200,
-     "seconds": 53.5,
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.5,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.6
+       "seconds": 90.5
       }
      ],
-     "query": "por_titulo",
-     "rows": 24,
-     "skipped_sample": [
-      "C/2026/05648 | New national side of euro coins intended for circulation",
-      "C/2026/05635 | New national side of euro coins intended for circulation",
-      "C/2026/05652 | New national side of euro coins intended for circulation",
-      "C/2026/05645 | New national side of euro coins intended for circulation",
-      "C/2026/05644 | New national side of euro coins intended for circulation",
-      "C/2026/05663 | New national side of euro coins intended for circulation",
-      "C/2026/05660 | New national side of euro coins intended for circulation",
-      "C/2026/05642 | New national side of euro coins intended for circulation"
-     ],
-     "relevant": 0,
-     "skipped_not_notice": 24
+     "query": "por_titulo"
     },
     {
      "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
+     "http": 200,
+     "seconds": 56.7,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
+       "seconds": 90.4
       }
      ],
-     "query": "por_celex"
+     "query": "por_celex",
+     "rows": 2,
+     "relevant": 0,
+     "skipped_not_notice": 0
     }
    ],
    "relevant": 0
@@ -57,73 +47,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins/commemorative-coins_en",
-   "scrape": {
-    "anchors": 82,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Euro coins and notes",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156886,
-    "coin_filter": "news",
-    "skipped_menu": 36,
-    "skipped_menu_sample": [
-     "Euro coins and notes",
-     "Euro coins"
-    ]
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -250,9 +244,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.449,38",
-     "€ 1.791,67",
-     "€ 1.719,95"
+     "€ 3.449,43",
+     "€ 1.791,70",
+     "€ 1.701,91"
     ],
     "coin_links": [
      {
@@ -406,24 +400,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.449,38",
+      "t": "€ 3.449,43",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.791,67",
+      "t": "€ 1.791,70",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.719,95",
+      "t": "€ 1.701,91",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157160,
+    "html_chars": 157162,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -569,9 +563,21 @@
      "http": 200,
      "type": "application/rss+xml;charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-29",
+     "newest": "2026-12-30",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Announcement of auction – New 10-year Federal bond issue",
+       "ok": false
+      },
+      {
+       "title": "Announcement of auction – Reopening of Federal Treasury notes",
+       "ok": false
+      },
+      {
+       "title": "Invitation to bid – Federal Treasury discount paper (Bubills)",
+       "ok": false
+      },
       {
        "title": "Announcement – Federal Treasury discount paper (Bubills) |",
        "ok": false
@@ -598,18 +604,6 @@
       },
       {
        "title": "Reopening of Federal Treasury notes – Auction result",
-       "ok": false
-      },
-      {
-       "title": "Reopening Treasury discount paper of the Federal Republic of Germany (“Bubills”) – Auction result",
-       "ok": false
-      },
-      {
-       "title": "Invitation to bid by auction – Reopening of Federal Treasury notes",
-       "ok": false
-      },
-      {
-       "title": "Invitation to bid – Reopening Treasury discount paper of the Federal Republic of Germany (Unverzinsliche Schat",
        "ok": false
       }
      ]
@@ -992,6 +986,14 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "Evolución monetaria de la zona del euro: noviembre de 2026",
+       "ok": false
+      },
+      {
+       "title": "La capacidad de financiación de España fue del 3,6% del PIB en octubre de 2026",
+       "ok": false
+      },
+      {
        "title": "Datos de depósitos (noviembre de 2026)",
        "ok": false
       },
@@ -1004,51 +1006,43 @@
        "ok": false
       },
       {
+       "title": "Estadísticas supervisoras de las entidades de crédito (tercer trimestre de 2026)",
+       "ok": false
+      },
+      {
+       "title": "Cuentas Financieras de la Economía Española (tercer trimestre de 2026)",
+       "ok": false
+      },
+      {
+       "title": "Avance de la balanza de pagos (noviembre de 2026)",
+       "ok": false
+      },
+      {
+       "title": "Deuda de las Administraciones Públicas según el Protocolo de Déficit Excesivo. Avance mensual (noviembre de 20",
+       "ok": false
+      },
+      {
+       "title": "Datos de créditos dudosos (noviembre de 2026)",
+       "ok": false
+      },
+      {
+       "title": "Financiación del Eurosistema (diciembre de 2026)",
+       "ok": false
+      },
+      {
+       "title": "Indicadores de liquidez y financiación de sociedades no financieras y hogares (noviembre de 2026)",
+       "ok": false
+      },
+      {
        "title": "Euríbor hipotecario (septiembre de 2026)",
        "ok": false
       },
       {
+       "title": "Euríbor hipotecario (diciembre de 2026)",
+       "ok": false
+      },
+      {
        "title": "El Banco de España modifica tres circulares contables para facilitar la elaboración de información financiera ",
-       "ok": false
-      },
-      {
-       "title": "La posición de inversión internacional neta deudora continuó en niveles de mínimos históricos y se situó en el",
-       "ok": false
-      },
-      {
-       "title": "Estado financiero consolidado del Eurosistema a 18 de diciembre de 2026",
-       "ok": false
-      },
-      {
-       "title": "Un documento de posición del Eurosistema presenta propuestas concretas relacionadas con la próxima reforma del",
-       "ok": false
-      },
-      {
-       "title": "El BCE actualiza su estrategia de política macroprudencial para el sector bancario centrándose en la acumulaci",
-       "ok": false
-      },
-      {
-       "title": "Decisiones adoptadas por el Consejo de Gobierno del BCE (distintas de las decisiones por las que se establecen",
-       "ok": false
-      },
-      {
-       "title": "El indicador del BCE de seguimiento de los salarios se sitúa en el 2,7 % en 2027",
-       "ok": false
-      },
-      {
-       "title": "Balanza de pagos mensual de la zona del euro: octubre de 2026",
-       "ok": false
-      },
-      {
-       "title": "Información anticipada sobre las solicitudes de autorización de establecimientos financieros de crédito de act",
-       "ok": false
-      },
-      {
-       "title": "La deuda de las Administraciones Públicas se situó en octubre de 2026 en el 98,9 % del PIB",
-       "ok": false
-      },
-      {
-       "title": "Encuesta del Banco de España sobre la Actividad Empresarial (EBAE): cuarto trimestre de 2026",
        "ok": false
       }
      ]
@@ -1156,7 +1150,7 @@
     ],
     "http": 200,
     "page_title": "Banknotes and coins - Banco de España",
-    "html_chars": 399538,
+    "html_chars": 398589,
     "skipped_menu": 411,
     "skipped_menu_sample": [
      "Banknotes and coins",
@@ -1210,7 +1204,9 @@
    "boe": [
     {
      "day": "2026-12-30",
-     "http": 404
+     "http": 200,
+     "items": 126,
+     "relevant": 0
     },
     {
      "day": "2026-12-29",
@@ -1540,7 +1536,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Helsinkimint.com",
-    "html_chars": 318810,
+    "html_chars": 319007,
     "skipped_menu": 22,
     "skipped_menu_sample": [
      "Foreign coins"
@@ -1758,7 +1754,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453124,
+    "html_chars": 453064,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2265,11 +2261,19 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "Nouveautés 2027",
+       "ok": false
+      },
+      {
        "title": "Veille légale du mois de novembre",
        "ok": false
       },
       {
        "title": "Veille légale du mois d'octobre",
+       "ok": false
+      },
+      {
+       "title": "80 ans de l’aéroport de Luxembourg – L’ANA et lux-Airport célèbrent huit décennies d’histoire aéronautique au ",
        "ok": false
       },
       {
@@ -2297,6 +2301,10 @@
        "ok": false
       },
       {
+       "title": "Le Luxembourg étend son programme de dépistage néonatal à 19 maladies",
+       "ok": false
+      },
+      {
        "title": "Indisponibilité de l’application LuxWSP.lu",
        "ok": false
       },
@@ -2310,18 +2318,6 @@
       },
       {
        "title": "Réunion de la Cellule d'évaluation du risque cyber (CERC)",
-       "ok": false
-      },
-      {
-       "title": "Inspections inopinées dans le secteur du transport public de personnes par bus",
-       "ok": false
-      },
-      {
-       "title": "Évolution du chômage en novembre 2026",
-       "ok": false
-      },
-      {
-       "title": "Organisation des gardes des services d'urgence de la région Centre, pendant les fêtes de fin d'année 2026",
        "ok": false
       }
      ]
@@ -2956,7 +2952,7 @@
     }
    ],
    "scrape": {
-    "anchors": 846,
+    "anchors": 847,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3161,7 +3157,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 476126,
+    "html_chars": 476671,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3169,9 +3165,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 821,
-     "no_text": 820,
+     "count": 822,
+     "no_text": 821,
      "sample": [
+      {
+       "t": "",
+       "u": "y-financial-institutions-mfis-deposits-and-loans-statistics-30-12-2026"
+      },
       {
        "t": "",
        "u": "centralbank.cy/en/announcements/portfolio-investment-report-29-12-2026"
@@ -3191,10 +3191,6 @@
       {
        "t": "",
        "u": "ww.centralbank.cy/en/announcements/legal-expenses-extension-24-12-2026"
-      },
-      {
-       "t": "",
-       "u": "https://www.centralbank.cy/en/announcements/cacs-23-12-2026"
       }
      ]
     }
@@ -3267,9 +3263,13 @@
      "http": 200,
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
-     "newest": "2026-12-29",
+     "newest": "2026-12-30",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Ekonomika nie je trojčlenka. Prečo za to Hall a Woodford dostali Nobelovu cenu",
+       "ok": false
+      },
       {
        "title": "Zmena pokladničných hodín dňa 31.12.2026",
        "ok": false
@@ -3304,10 +3304,6 @@
       },
       {
        "title": "Analýza rozpočtu verejnej správy SR na roky 2027 – 2029",
-       "ok": false
-      },
-      {
-       "title": "Komuniké z 23. rokovania Bankovej rady NBS",
        "ok": false
       }
      ]
@@ -3502,7 +3498,7 @@
      },
      {
       "t": "Album na mince - 5€ (2026-2030)",
-      "u": "https://www.mint.sk/index.php/eshop/album-na-mince-5eur-2026-2030",
+      "u": "https://www.mint.sk/eshop/album-na-mince-5eur-2026-2030",
       "ok": true
      },
      {
@@ -3560,7 +3556,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 143260,
+    "html_chars": 143230,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -3614,15 +3610,21 @@
     }
    ],
    "scrape": {
-    "anchors": 38,
+    "anchors": 39,
     "accepted": 25,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
+     "30.12.2026 Eesti Pank is expanding the options for buying coins and is opening a shop in Tartu Eesti Pank is o",
      "01.07.2026 Eesti Pank coins and coin cards are now on sale in the 100kingitust OÜ online store Eesti Pank’s co",
      "19.06.2026 Eesti Pank coins will be on sale temporarily from a different online store It will no longer be pos"
     ],
     "coin_links": [
+     {
+      "t": "30.12.2026 Eesti Pank is expanding the options for buying coins and is opening a shop in T",
+      "u": "https://www.eestipank.ee/en/press/eesti-pank-expanding-options-buying-coins-and-opening-shop-tartu-30122026",
+      "ok": false
+     },
      {
       "t": "22.12.2026 Eesti Pank will dedicate its next two-euro coins to Tammsaare and to Ida-Viruma",
       "u": "https://www.eestipank.ee/en/press/eesti-pank-will-dedicate-its-next-two-euro-coins-tammsaare-and-ida-virumaa-22122026",
@@ -3761,7 +3763,7 @@
     ],
     "http": 200,
     "page_title": "Eesti Pank",
-    "html_chars": 146913,
+    "html_chars": 147787,
     "coin_filter": "news",
     "skipped_menu": 5,
     "child_links": {
@@ -3769,7 +3771,7 @@
      "no_text": 0,
      "sample": [
       {
-       "t": "Pressiteated 96",
+       "t": "Pressiteated 97",
        "u": "https://www.eestipank.ee/en/keyword/meenemunt/press-release"
       },
       {
@@ -4110,6 +4112,10 @@
      "relevant": 0,
      "sample": [
       {
+       "title": "In November 2026, loan portfolios went up and household deposits went down",
+       "ok": false
+      },
+      {
        "title": "International trade in services in Q3 2026",
        "ok": false
       },
@@ -4163,10 +4169,6 @@
       },
       {
        "title": "A global player joins Lithuania’s crypto-asset services market",
-       "ok": false
-      },
-      {
-       "title": "In September 2026, interest rates on household deposits in Lithuania were above the euro area average, while i",
        "ok": false
       }
      ]
@@ -4422,7 +4424,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240249,
+    "html_chars": 240253,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4580,7 +4582,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "(untitled)",
-    "html_chars": 33098
+    "html_chars": 43286
    },
    "method": "scraping",
    "relevant": 0
@@ -4744,7 +4746,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:152: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4762,7 +4764,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 445643,
+    "html_chars": 446396,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4897,7 +4899,7 @@
     }
    ],
    "scrape": {
-    "anchors": 1001,
+    "anchors": 1000,
     "accepted": 0,
     "second_chance": 0,
     "detail_errors": 0,
@@ -4925,9 +4927,9 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 896955,
+    "html_chars": 898342,
     "coin_filter": "news",
-    "skipped_menu": 968
+    "skipped_menu": 967
    },
    "method": "scraping",
    "relevant": 0
