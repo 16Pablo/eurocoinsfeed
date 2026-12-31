@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:34:53.932856+00:00",
+ "generated_at": "2026-12-31T23:37:18.115033+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -11,7 +11,7 @@
     {
      "method": "POST",
      "http": 200,
-     "seconds": 44.3,
+     "seconds": 36.2,
      "query": "por_titulo",
      "rows": 24,
      "skipped_sample": [
@@ -28,16 +28,9 @@
      "skipped_not_notice": 24
     },
     {
-     "method": "GET",
+     "method": "POST",
      "http": 200,
-     "seconds": 23.2,
-     "earlier_attempts": [
-      {
-       "method": "POST",
-       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.1
-      }
-     ],
+     "seconds": 44.8,
      "query": "por_celex",
      "rows": 2,
      "relevant": 0,
@@ -53,75 +46,77 @@
    "feeds_tried": [
     {
      "url": "https://economy-finance.ec.europa.eu/node/2553/rss_en",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/rss",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
-     "entries": 0
-    },
-    {
-     "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
-     "entries": 0
+     "http": 200,
+     "type": "application/rss+xml; charset=utf-8",
+     "entries": 30,
+     "newest": "2026-10-14",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "35 years of the Erasmus programme - Finland",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovakia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Slovenia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Portugal",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Austria",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Netherlands",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Malta",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Luxembourg",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Lithuania",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Latvia",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Cyprus",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Italy",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - France",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Spain",
+       "ok": true
+      },
+      {
+       "title": "35 years of the Erasmus programme - Greece",
+       "ok": true
+      }
+     ],
+     "skipped_old": 30
     }
    ],
-   "section_http": 200,
-   "section_title": "Commemorative coins - Economy and Finance - European Commission",
-   "link_feeds": [],
-   "scrape": {
-    "anchors": 82,
-    "accepted": 0,
-    "second_chance": 0,
-    "detail_errors": 0,
-    "rejected_sample": [],
-    "coin_links": [
-     {
-      "t": "Euro coins and notes",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes_en",
-      "ok": false,
-      "menu": true
-     },
-     {
-      "t": "Euro coins",
-      "u": "https://economy-finance.ec.europa.eu/euro/euro-coins-and-notes/euro-coins_en",
-      "ok": false,
-      "menu": true
-     }
-    ],
-    "http": 200,
-    "page_title": "Commemorative coins - Economy and Finance - European Commission",
-    "html_chars": 156886,
-    "coin_filter": "news",
-    "skipped_menu": 36,
-    "skipped_menu_sample": [
-     "Euro coins and notes",
-     "Euro coins"
-    ]
-   },
-   "method": "scraping",
+   "method": "feeds_a_mano",
    "relevant": 0
   },
   "ecb": {
@@ -248,9 +243,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.493,89",
-     "€ 1.814,79",
-     "€ 1.808,04"
+     "€ 3.503,40",
+     "€ 1.819,74",
+     "€ 1.792,54"
     ],
     "coin_links": [
      {
@@ -404,17 +399,17 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.493,89",
+      "t": "€ 3.503,40",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.814,79",
+      "t": "€ 1.819,74",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.808,04",
+      "t": "€ 1.792,54",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
@@ -1760,7 +1755,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 453446,
+    "html_chars": 452270,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2158,7 +2153,7 @@
     ],
     "http": 200,
     "page_title": "Banca d'Italia - Notizie",
-    "html_chars": 134529,
+    "html_chars": 132208,
     "skipped_menu": 118,
     "skipped_menu_sample": [
      "Emissione euro",
@@ -2243,7 +2238,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 166082,
+    "html_chars": 166057,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2266,6 +2261,14 @@
      "newest": "2026-12-31",
      "relevant": 0,
      "sample": [
+      {
+       "title": "Mise hors ligne temporaire du portail data.public.lu à titre préventif",
+       "ok": false
+      },
+      {
+       "title": "Paramètres sociaux valables au 1er janvier 2027",
+       "ok": false
+      },
       {
        "title": "Message de Nouvel An du Premier ministre Luc Frieden",
        "ok": false
@@ -2316,14 +2319,6 @@
       },
       {
        "title": "Infections respiratoires: rétrospective de la semaine du 14 au 20 décembre 2026",
-       "ok": false
-      },
-      {
-       "title": "DAC Annual Safety Review 2025",
-       "ok": false
-      },
-      {
-       "title": "Réunion de la Cellule d'évaluation du risque cyber (CERC): les services de l'ACT restent fortement impactés",
        "ok": false
       }
      ]
@@ -2606,7 +2601,7 @@
     ],
     "http": 200,
     "page_title": "Home Page - Royal Dutch Mint",
-    "html_chars": 715966,
+    "html_chars": 715988,
     "skipped_menu": 43,
     "skipped_menu_sample": [
      "Dutch coins",
@@ -2958,7 +2953,7 @@
     }
    ],
    "scrape": {
-    "anchors": 849,
+    "anchors": 850,
     "accepted": 23,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3163,7 +3158,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 477879,
+    "html_chars": 478391,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3171,9 +3166,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 824,
-     "no_text": 823,
+     "count": 825,
+     "no_text": 824,
      "sample": [
+      {
+       "t": "",
+       "u": "https://www.centralbank.cy/en/announcements/31-12-2026"
+      },
       {
        "t": "",
        "u": "/www.centralbank.cy/en/announcements/npls-30-september-2026-31-12-2026"
@@ -3193,10 +3192,6 @@
       {
        "t": "",
        "u": "t-institutions-as-other-systemically-important-institutions-29-12-2026"
-      },
-      {
-       "t": "",
-       "u": "s://www.centralbank.cy/en/announcements/rising-energy-costs-28-12-2026"
       }
      ]
     }
@@ -3562,7 +3557,7 @@
     ],
     "http": 200,
     "page_title": "Vitajte na Mincovňa Kremnica | Mincovňa Kremnica",
-    "html_chars": 143231,
+    "html_chars": 143230,
     "skipped_menu": 21,
     "accepted_in_menu": 1,
     "accepted_in_menu_sample": [
@@ -4430,7 +4425,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240332,
+    "html_chars": 240330,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4752,7 +4747,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:82: not well-formed (invalid token)"
+     "bozo": "<unknown>:81:151: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4770,7 +4765,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446176,
+    "html_chars": 446296,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4927,7 +4922,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 899275,
+    "html_chars": 899560,
     "coin_filter": "news",
     "skipped_menu": 968
    },
