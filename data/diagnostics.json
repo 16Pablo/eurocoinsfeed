@@ -1,40 +1,38 @@
 {
- "generated_at": "2026-12-31T23:37:18.115033+00:00",
+ "generated_at": "2027-01-01T06:57:52.665637+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
    "name": "EUR-Lex — Diario Oficial de la UE",
    "country": "EU",
    "section_url": null,
-   "method": "sparql",
+   "method": "sparql_sin_respuesta",
    "sparql": [
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 36.2,
-     "query": "por_titulo",
-     "rows": 24,
-     "skipped_sample": [
-      "C/2026/05648 | New national side of euro coins intended for circulation",
-      "C/2026/05635 | New national side of euro coins intended for circulation",
-      "C/2026/05652 | New national side of euro coins intended for circulation",
-      "C/2026/05645 | New national side of euro coins intended for circulation",
-      "C/2026/05644 | New national side of euro coins intended for circulation",
-      "C/2026/05663 | New national side of euro coins intended for circulation",
-      "C/2026/05660 | New national side of euro coins intended for circulation",
-      "C/2026/05642 | New national side of euro coins intended for circulation"
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.5,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.6
+      }
      ],
-     "relevant": 0,
-     "skipped_not_notice": 24
+     "query": "por_titulo"
     },
     {
-     "method": "POST",
-     "http": 200,
-     "seconds": 44.8,
-     "query": "por_celex",
-     "rows": 2,
-     "relevant": 0,
-     "skipped_not_notice": 0
+     "method": "GET",
+     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+     "seconds": 90.6,
+     "earlier_attempts": [
+      {
+       "method": "POST",
+       "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
+       "seconds": 90.5
+      }
+     ],
+     "query": "por_celex"
     }
    ],
    "relevant": 0
@@ -416,7 +414,7 @@
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157163,
+    "html_chars": 157161,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -707,7 +705,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins | Deutsche Bundesbank",
-    "html_chars": 286030,
+    "html_chars": 286036,
     "skipped_menu": 497,
     "skipped_menu_sample": [
      "Euro pavilion",
@@ -1202,6 +1200,12 @@
    "method": "boe",
    "boe": [
     {
+     "day": "2027-01-01",
+     "http": 200,
+     "items": 105,
+     "relevant": 0
+    },
+    {
      "day": "2026-12-31",
      "http": 200,
      "items": 164,
@@ -1217,12 +1221,6 @@
      "day": "2026-12-29",
      "http": 200,
      "items": 220,
-     "relevant": 0
-    },
-    {
-     "day": "2026-12-28",
-     "http": 200,
-     "items": 387,
      "relevant": 0
     }
    ],
@@ -1295,7 +1293,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 180694,
+    "html_chars": 180693,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1636,7 +1634,7 @@
    ],
    "scrape": {
     "anchors": 365,
-    "accepted": 4,
+    "accepted": 3,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
@@ -1644,6 +1642,7 @@
      "Nouveauté 2025-2026 Histoire de l'automobile L’histoire de l’automobile s’écrit aussi en monnaies. Lancée en 2",
      "Nouveauté 2019-...-2026 UNESCO : Patrimoine Mondial La collection UNESCO Patrimoine Mondial nous fait voyager ",
      "Voir toutes les monnaies",
+     "Semeuse - Les Mythes de l'Or Monnaie de 5 000€ en Or - Crésus - Qualité BU Millésime 2026",
      "de monnaies de collection, de médailles et d’objets d’art ."
     ],
     "coin_links": [
@@ -1729,7 +1728,7 @@
      {
       "t": "Semeuse - Les Mythes de l'Or Monnaie de 5 000€ en Or - Crésus - Qualité BU Millésime 2026",
       "u": "https://www.monnaiedeparis.fr/fr/semeuse-les-mythes-de-l-or-monnaie-de-5-000eur-en-or-cresus-qualite-bu-millesime-2026",
-      "ok": true
+      "ok": false
      },
      {
       "t": "Monet, Essai de figure en plein-air : Femme à l’ombrelle tournée vers la gauche Monnaie de",
@@ -1755,7 +1754,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452270,
+    "html_chars": 452410,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -1799,7 +1798,7 @@
     ]
    },
    "method": "scraping",
-   "relevant": 4
+   "relevant": 3
   },
   "ireland": {
    "name": "Central Bank of Ireland",
@@ -2238,7 +2237,7 @@
     ],
     "http": 200,
     "page_title": "IPZS - Diamo valore all'Italia",
-    "html_chars": 166057,
+    "html_chars": 166032,
     "skipped_menu": 138,
     "skipped_menu_sample": [
      "CNAC – Centro Nazionale di Analisi delle Monete",
@@ -2954,13 +2953,16 @@
    ],
    "scrape": {
     "anchors": 850,
-    "accepted": 23,
+    "accepted": 20,
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
      "A new identity for euro banknotes",
+     "Sales of Cyprus euro coins, mint year 2025 and 2026",
      "The Central Bank of Cyprus welcomes the European Agreement on the Digital Euro",
      "The CBC hosted a successful coin design workshop",
+     "Suspension of Sales of Cyprus Euro Coins, Minted in 2025 and 2026",
+     "Sale of Cyprus euro coins with mint year 2025 and 2026",
      "Παράταση προθεσμίας εκδήλωσης ενδιαφέροντος για συμμετοχή σε μονοήμερο Εργαστήρι Σχεδιασμού Κερμάτων",
      "Πρόσκληση Εκδήλωσης Ενδιαφέροντος για Συμμετοχή σε Μονοήμερο Εργαστήρι Σχεδιασμού Κερμάτων",
      "Νέα ανάρτηση στο The CBC Blog: Από τη Γνώση στη Χρήση - Τι Δείχνει η Έρευνα για το Ψηφιακό Ευρώ",
@@ -2969,10 +2971,7 @@
      "Keynote Speech by the Governor of the Central Bank of Cyprus Nicosia 27 March 2026 – Eurofi High Level Seminar",
      "Annual Bulletin on euro banknote counterfeiting",
      "Introductory Remarks by the Governor of the Central Bank of Cyprus «Presenting The Digital Euro in Cyprus» Nic",
-     "Exchanging Bulgarian lev for euro",
-     "Δημοσιογραφική Διάσκεψη για το ψηφιακό ευρώ",
-     "Focus Session with Payment Service Providers on the Digital Euro",
-     "ECB launches design contest for future euro banknotes"
+     "Exchanging Bulgarian lev for euro"
     ],
     "coin_links": [
      {
@@ -2990,7 +2989,7 @@
      {
       "t": "Sales of Cyprus euro coins, mint year 2025 and 2026",
       "u": "https://www.centralbank.cy/en/announcements/sales-of-cyprus-euro-coins-mint-year-2025-and-2026-11-12-2026",
-      "ok": true,
+      "ok": false,
       "via": "attr"
      },
      {
@@ -3008,7 +3007,7 @@
      {
       "t": "Suspension of Sales of Cyprus Euro Coins, Minted in 2025 and 2026",
       "u": "https://www.centralbank.cy/en/announcements/suspension-of-sales-coins-06-11-2026",
-      "ok": true,
+      "ok": false,
       "via": "attr"
      },
      {
@@ -3020,7 +3019,7 @@
      {
       "t": "Sale of Cyprus euro coins with mint year 2025 and 2026",
       "u": "https://www.centralbank.cy/en/announcements/cyprus-euro-coins-2025-and-2026-16-10-2026",
-      "ok": true,
+      "ok": false,
       "via": "attr"
      },
      {
@@ -3197,7 +3196,7 @@
     }
    },
    "method": "scraping",
-   "relevant": 23
+   "relevant": 20
   },
   "malta": {
    "name": "Central Bank of Malta",
@@ -4425,7 +4424,7 @@
     ],
     "http": 200,
     "page_title": "Euro coins",
-    "html_chars": 240330,
+    "html_chars": 240332,
     "skipped_menu": 507,
     "skipped_menu_sample": [
      "Digital euro",
@@ -4608,7 +4607,7 @@
      "type": "application/rss+xml; charset=UTF-8",
      "entries": 10,
      "newest": "2026-11-27",
-     "relevant": 3,
+     "relevant": 0,
      "sample": [
       {
        "title": "Нов коледен продукт",
@@ -4628,7 +4627,7 @@
       },
       {
        "title": "10 евро “Преображенски манастир”",
-       "ok": true
+       "ok": false
       },
       {
        "title": "Кюлчета от злато 999/1000 за раждане, кръщение и юбилей",
@@ -4640,7 +4639,7 @@
       },
       {
        "title": "Монета “150 години от Априлското въстание”",
-       "ok": true
+       "ok": false
       },
       {
        "title": "Празничен медал “Лазарица – Цветница”",
@@ -4648,14 +4647,107 @@
       },
       {
        "title": "Монета “150 години от рождението на Кръстьо Сарафов”",
-       "ok": true
+       "ok": false
       }
      ]
+    },
+    {
+     "url": "https://mint.bg/feed.xml",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
+    },
+    {
+     "url": "https://mint.bg/rss",
+     "http": 200,
+     "type": "application/rss+xml; charset=UTF-8",
+     "entries": 10,
+     "newest": "2026-11-27",
+     "relevant": 0,
+     "sample": [
+      {
+       "title": "Нов коледен продукт",
+       "ok": false
+      },
+      {
+       "title": "Медал “цар Самуил”",
+       "ok": false
+      },
+      {
+       "title": "Златна монета “Св. Иван Рилски”",
+       "ok": false
+      },
+      {
+       "title": "10 евро “Преображенски манастир” – изчерпана наличност",
+       "ok": false
+      },
+      {
+       "title": "10 евро “Преображенски манастир”",
+       "ok": false
+      },
+      {
+       "title": "Кюлчета от злато 999/1000 за раждане, кръщение и юбилей",
+       "ok": false
+      },
+      {
+       "title": "Медал “Рожден ден”",
+       "ok": false
+      },
+      {
+       "title": "Монета “150 години от Априлското въстание”",
+       "ok": false
+      },
+      {
+       "title": "Празничен медал “Лазарица – Цветница”",
+       "ok": false
+      },
+      {
+       "title": "Монета “150 години от рождението на Кръстьо Сарафов”",
+       "ok": false
+      }
+     ]
+    },
+    {
+     "url": "https://mint.bg/atom.xml",
+     "http": 404,
+     "type": "text/html; charset=UTF-8",
+     "entries": 0
     }
    ],
-   "method": "feed_descubierto",
-   "feed_url": "https://mint.bg/feed",
-   "relevant": 3
+   "scrape": {
+    "anchors": 38,
+    "accepted": 0,
+    "second_chance": 0,
+    "detail_errors": 0,
+    "rejected_sample": [
+     "Златна монета “Св. Иван Рилски”",
+     "10 евро “Преображенски манастир” – изчерпана наличност",
+     "10 евро “Преображенски манастир”"
+    ],
+    "coin_links": [
+     {
+      "t": "Златна монета “Св. Иван Рилски”",
+      "u": "https://mint.bg/zlatna-moneta-sv-ivan-rilski/",
+      "ok": false
+     },
+     {
+      "t": "10 евро “Преображенски манастир” – изчерпана наличност",
+      "u": "https://mint.bg/10-%d0%b5%d0%b2%d1%80%d0%be-%d0%bf%d1%80%d0%b5%d0%be%d0%b1%d1%80%d0%b0%d0%b6%d0%b5%d0%bd%d1%81%d0%ba%d0%b8-%d0%bc%d0%b0%d0%bd%d0%b0%d1%81%d1%82%d0%b8%d1%80-%d0%b8%d0%b7%d1%87%d0%b5%d1%80%d0%bf/",
+      "ok": false
+     },
+     {
+      "t": "10 евро “Преображенски манастир”",
+      "u": "https://mint.bg/10-%d0%b5%d0%b2%d1%80%d0%be-%d0%bf%d1%80%d0%b5%d0%be%d0%b1%d1%80%d0%b0%d0%b6%d0%b5%d0%bd%d1%81%d0%ba%d0%b8-%d0%bc%d0%b0%d0%bd%d0%b0%d1%81%d1%82%d0%b8%d1%80/",
+      "ok": false
+     }
+    ],
+    "http": 200,
+    "page_title": "Монетен двор на БНБ – монети, медали, ордени",
+    "html_chars": 110074,
+    "skipped_menu": 12
+   },
+   "method": "scraping",
+   "relevant": 0
   },
   "monaco": {
    "name": "Gouvernement Princier de Monaco",
@@ -4747,7 +4839,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:151: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4765,7 +4857,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446296,
+    "html_chars": 445555,
     "skipped_menu": 30
    },
    "method": "scraping",
@@ -4922,7 +5014,7 @@
     ],
     "http": 200,
     "page_title": "Portal oficial del Govern d'Andorra - Govern d’Andorra",
-    "html_chars": 899560,
+    "html_chars": 898074,
     "coin_filter": "news",
     "skipped_menu": 968
    },
