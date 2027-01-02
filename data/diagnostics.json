@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:09:46.824873+00:00",
+ "generated_at": "2027-01-02T13:46:00.191519+00:00",
  "feedparser": "6.0.11",
  "sources": {
   "eurlex_sparql": {
@@ -10,21 +10,34 @@
    "sparql": [
     {
      "method": "GET",
-     "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-     "seconds": 90.4,
+     "http": 200,
+     "seconds": 87.9,
      "earlier_attempts": [
       {
        "method": "POST",
        "error": "ReadTimeout: HTTPSConnectionPool(host='publications.europa.eu', port=443): Read timed out. (read timeout=90)",
-       "seconds": 90.5
+       "seconds": 90.4
       }
      ],
-     "query": "por_titulo"
+     "query": "por_titulo",
+     "rows": 24,
+     "skipped_sample": [
+      "C/2026/05648 | New national side of euro coins intended for circulation",
+      "C/2026/05635 | New national side of euro coins intended for circulation",
+      "C/2026/05652 | New national side of euro coins intended for circulation",
+      "C/2026/05645 | New national side of euro coins intended for circulation",
+      "C/2026/05644 | New national side of euro coins intended for circulation",
+      "C/2026/05663 | New national side of euro coins intended for circulation",
+      "C/2026/05660 | New national side of euro coins intended for circulation",
+      "C/2026/05642 | New national side of euro coins intended for circulation"
+     ],
+     "relevant": 0,
+     "skipped_not_notice": 24
     },
     {
      "method": "POST",
      "http": 200,
-     "seconds": 28.6,
+     "seconds": 83.6,
      "query": "por_celex",
      "rows": 1,
      "relevant": 0,
@@ -46,20 +59,20 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/rss.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     },
     {
      "url": "https://economy-finance.ec.europa.eu/feed",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     },
     {
      "url": "https://economy-finance.ec.europa.eu/feed.xml",
-     "http": 404,
-     "type": "text/html; charset=utf-8",
+     "http": 429,
+     "type": "",
      "entries": 0
     },
     {
@@ -70,8 +83,8 @@
     },
     {
      "url": "https://economy-finance.ec.europa.eu/atom.xml",
-     "http": 429,
-     "type": "",
+     "http": 404,
+     "type": "text/html; charset=utf-8",
      "entries": 0
     }
    ],
@@ -235,9 +248,9 @@
     "second_chance": 0,
     "detail_errors": 0,
     "rejected_sample": [
-     "€ 3.514,15",
-     "€ 1.825,32",
-     "€ 1.817,42"
+     "€ 3.447,48",
+     "€ 1.790,69",
+     "€ 1.763,23"
     ],
     "coin_links": [
      {
@@ -391,24 +404,24 @@
       "via": "attr"
      },
      {
-      "t": "€ 3.514,15",
+      "t": "€ 3.447,48",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.825,32",
+      "t": "€ 1.790,69",
       "u": "https://www.muenzeoesterreich.at/produkte/1-2-unze-gold-wiener-philharmoniker",
       "ok": false
      },
      {
-      "t": "€ 1.817,42",
+      "t": "€ 1.763,23",
       "u": "https://www.muenzeoesterreich.at/produkte/1-unze-platin-wiener-philharmoniker",
       "ok": false
      }
     ],
     "http": 200,
     "page_title": "Münze Österreich AG – Staatliche Münzprägestätte Österreichs",
-    "html_chars": 157162,
+    "html_chars": 157163,
     "skipped_menu": 208,
     "skipped_menu_sample": [
      "Ansparkassetten 18 Stück Philharmoniker-Münzen",
@@ -1195,7 +1208,9 @@
    "boe": [
     {
      "day": "2027-01-02",
-     "http": 404
+     "http": 200,
+     "items": 147,
+     "relevant": 0
     },
     {
      "day": "2027-01-01",
@@ -1285,7 +1300,7 @@
     ],
     "http": 200,
     "page_title": "Notas de prensa - FNMT",
-    "html_chars": 182254,
+    "html_chars": 180694,
     "coin_filter": "news",
     "skipped_menu": 92,
     "skipped_menu_sample": [
@@ -1746,7 +1761,7 @@
     ],
     "http": 200,
     "page_title": "Accueil Monnaie de Paris",
-    "html_chars": 452186,
+    "html_chars": 451990,
     "child_links": {
      "count": 308,
      "no_text": 59,
@@ -2980,7 +2995,7 @@
     }
    ],
    "scrape": {
-    "anchors": 850,
+    "anchors": 852,
     "accepted": 20,
     "second_chance": 0,
     "detail_errors": 0,
@@ -3185,7 +3200,7 @@
     ],
     "http": 200,
     "page_title": "Central Bank of Cyprus - Announcements",
-    "html_chars": 478391,
+    "html_chars": 479331,
     "coin_filter": "news",
     "skipped_menu": 26,
     "skipped_menu_sample": [
@@ -3193,9 +3208,13 @@
      "Banknotes & Coins"
     ],
     "child_links": {
-     "count": 825,
-     "no_text": 824,
+     "count": 827,
+     "no_text": 826,
      "sample": [
+      {
+       "t": "",
+       "u": "https://www.centralbank.cy/en/announcements/02-01-27"
+      },
       {
        "t": "",
        "u": "https://www.centralbank.cy/en/announcements/31-12-2026"
@@ -3215,10 +3234,6 @@
       {
        "t": "",
        "u": "centralbank.cy/en/announcements/portfolio-investment-report-29-12-2026"
-      },
-      {
-       "t": "",
-       "u": "t-institutions-as-other-systemically-important-institutions-29-12-2026"
       }
      ]
     }
@@ -4867,7 +4882,7 @@
      "http": 200,
      "type": "text/html; charset=UTF-8",
      "entries": 0,
-     "bozo": "<unknown>:81:167: not well-formed (invalid token)"
+     "bozo": "<unknown>:78:87: not well-formed (invalid token)"
     },
     {
      "url": "https://www.gouv.mc/atom.xml",
@@ -4885,7 +4900,7 @@
     "coin_links": [],
     "http": 200,
     "page_title": "Portail Officiel du Gouvernement Princier de Monaco",
-    "html_chars": 446335,
+    "html_chars": 445506,
     "skipped_menu": 30
    },
    "method": "scraping",
